@@ -46,10 +46,13 @@ for (const file of fs.readdirSync(TARGET).filter((f) => f.endsWith('.json'))) {
   }
 
   const blocks = [];
+  const used = new Set();
   for (const block of before) {
     const source = oldBlocks.get(block.id);
-    const same = source && newBlocks.find((b) => b.text === source.text);
+    // two identical sentences map to the same block: keep the first one
+    const same = source && newBlocks.find((b) => b.text === source.text && !used.has(b.id));
     if (same) {
+      used.add(same.id);
       blocks.push({ ...block, id: same.id, unit: same.unit, from: same.from, to: same.to });
       kept += 1;
       continue;

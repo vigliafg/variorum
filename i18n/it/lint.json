@@ -2,12 +2,12 @@
   "lang": "it",
   "chunks": {
     "C01": {
-      "blocks": 117,
-      "translated": 113,
+      "blocks": 115,
+      "translated": 109,
       "issues": [
         {
           "witness": "1831",
-          "id": "s87",
+          "id": "s86",
           "from": null,
           "problems": [
             "lunghezza anomala (0.28×)"
@@ -15,7 +15,7 @@
         },
         {
           "witness": "1831",
-          "id": "s88",
+          "id": "s87",
           "from": null,
           "problems": [
             "lunghezza anomala (0.49×)"
@@ -23,7 +23,7 @@
         },
         {
           "witness": "1831",
-          "id": "s89",
+          "id": "s88",
           "from": null,
           "problems": [
             "lunghezza anomala (2.17×)"
@@ -31,7 +31,7 @@
         },
         {
           "witness": "1831",
-          "id": "s90",
+          "id": "s89",
           "from": null,
           "problems": [
             "lunghezza anomala (2.64×)"
@@ -39,7 +39,7 @@
         },
         {
           "witness": "1831",
-          "id": "s91",
+          "id": "s90",
           "from": null,
           "problems": [
             "lunghezza anomala (0.17×)"
@@ -47,7 +47,7 @@
         },
         {
           "witness": "1831",
-          "id": "s92",
+          "id": "s91",
           "from": null,
           "problems": [
             "numeri diversi",
@@ -56,7 +56,7 @@
         },
         {
           "witness": "1831",
-          "id": "s93",
+          "id": "s92",
           "from": null,
           "problems": [
             "lunghezza anomala (0.06×)"
@@ -64,7 +64,7 @@
         },
         {
           "witness": "1831",
-          "id": "s94",
+          "id": "s93",
           "from": null,
           "problems": [
             "lunghezza anomala (0.51×)"
@@ -72,7 +72,7 @@
         },
         {
           "witness": "1831",
-          "id": "s95",
+          "id": "s94",
           "from": null,
           "problems": [
             "lunghezza anomala (16.50×)"
@@ -80,7 +80,7 @@
         },
         {
           "witness": "1831",
-          "id": "s96",
+          "id": "s95",
           "from": null,
           "problems": [
             "numeri diversi",
@@ -89,7 +89,7 @@
         },
         {
           "witness": "1831",
-          "id": "s97",
+          "id": "s96",
           "from": null,
           "problems": [
             "lunghezza anomala (15.25×)"
@@ -100,15 +100,7 @@
           "id": "s98",
           "from": null,
           "problems": [
-            "lunghezza anomala (4.42×)"
-          ]
-        },
-        {
-          "witness": "1831",
-          "id": "s99",
-          "from": null,
-          "problems": [
-            "lunghezza anomala (1.73×)"
+            "lunghezza anomala (2.18×)"
           ]
         },
         {
@@ -116,20 +108,12 @@
           "id": "s100",
           "from": null,
           "problems": [
-            "lunghezza anomala (2.18×)"
-          ]
-        },
-        {
-          "witness": "1831",
-          "id": "s102",
-          "from": null,
-          "problems": [
             "lunghezza anomala (0.46×)"
           ]
         },
         {
           "witness": "1831",
-          "id": "s103",
+          "id": "s101",
           "from": "C01_app3",
           "problems": [
             "lunghezza anomala (0.41×)"
@@ -137,7 +121,7 @@
         },
         {
           "witness": "1831",
-          "id": "s104",
+          "id": "s102",
           "from": "C01_app4",
           "problems": [
             "nome mancante: Paradise Lost"
@@ -145,7 +129,7 @@
         },
         {
           "witness": "1831",
-          "id": "s105",
+          "id": "s103",
           "from": "C01_app14",
           "problems": [
             "lunghezza anomala (4.08×)"
@@ -153,7 +137,7 @@
         },
         {
           "witness": "1831",
-          "id": "s106",
+          "id": "s104",
           "from": "C01_app15",
           "problems": [
             "lunghezza anomala (1.80×)"
@@ -161,7 +145,7 @@
         },
         {
           "witness": "1831",
-          "id": "s107",
+          "id": "s105",
           "from": null,
           "problems": [
             "numeri diversi"
@@ -169,7 +153,7 @@
         },
         {
           "witness": "1831",
-          "id": "s108",
+          "id": "s106",
           "from": null,
           "problems": [
             "lunghezza anomala (0.54×)"
@@ -177,7 +161,7 @@
         },
         {
           "witness": "1831",
-          "id": "s109",
+          "id": "s107",
           "from": null,
           "problems": [
             "lunghezza anomala (0.25×)"
@@ -185,7 +169,7 @@
         },
         {
           "witness": "1831",
-          "id": "s111",
+          "id": "s109",
           "from": null,
           "problems": [
             "numeri diversi",
@@ -195,7 +179,7 @@
         },
         {
           "witness": "1831",
-          "id": "s112",
+          "id": "s110",
           "from": null,
           "problems": [
             "lunghezza anomala (0.33×)"
@@ -203,7 +187,7 @@
         },
         {
           "witness": "1831",
-          "id": "s113",
+          "id": "s111",
           "from": null,
           "problems": [
             "numeri diversi",
@@ -213,8 +197,8 @@
       ]
     },
     "C02": {
-      "blocks": 60,
-      "translated": 60,
+      "blocks": 57,
+      "translated": 54,
       "issues": [
         {
           "witness": "1831",
@@ -226,23 +210,7 @@
         },
         {
           "witness": "1831",
-          "id": "s5",
-          "from": null,
-          "problems": [
-            "lunghezza anomala (1.71×)"
-          ]
-        },
-        {
-          "witness": "1831",
-          "id": "s8",
-          "from": null,
-          "problems": [
-            "numeri diversi"
-          ]
-        },
-        {
-          "witness": "1831",
-          "id": "s9",
+          "id": "s7",
           "from": null,
           "problems": [
             "numeri diversi"
@@ -251,20 +219,12 @@
       ]
     },
     "C03": {
-      "blocks": 55,
-      "translated": 48,
+      "blocks": 54,
+      "translated": 46,
       "issues": [
         {
           "witness": "1831",
-          "id": "s2",
-          "from": null,
-          "problems": [
-            "lunghezza anomala (1.71×)"
-          ]
-        },
-        {
-          "witness": "1831",
-          "id": "s41",
+          "id": "s40",
           "from": "C03_app37",
           "problems": [
             "lunghezza anomala (0.49×)"
@@ -272,7 +232,7 @@
         },
         {
           "witness": "1831",
-          "id": "s43",
+          "id": "s42",
           "from": "C03_app38",
           "problems": [
             "lunghezza anomala (0.44×)"
@@ -280,7 +240,7 @@
         },
         {
           "witness": "1831",
-          "id": "s44",
+          "id": "s43",
           "from": null,
           "problems": [
             "lunghezza anomala (2.58×)"
@@ -288,7 +248,7 @@
         },
         {
           "witness": "1831",
-          "id": "s45",
+          "id": "s44",
           "from": null,
           "problems": [
             "lunghezza anomala (0.11×)"
@@ -296,7 +256,7 @@
         },
         {
           "witness": "1831",
-          "id": "s47",
+          "id": "s46",
           "from": null,
           "problems": [
             "lunghezza anomala (0.09×)"
@@ -304,7 +264,7 @@
         },
         {
           "witness": "1831",
-          "id": "s48",
+          "id": "s47",
           "from": "C03_app40",
           "problems": [
             "lunghezza anomala (0.44×)"
@@ -313,34 +273,17 @@
       ]
     },
     "C04": {
-      "blocks": 23,
-      "translated": 23,
-      "issues": [
-        {
-          "witness": "1831",
-          "id": "s2",
-          "from": null,
-          "problems": [
-            "lunghezza anomala (1.71×)"
-          ]
-        }
-      ]
+      "blocks": 22,
+      "translated": 21,
+      "issues": []
     },
     "C05": {
-      "blocks": 62,
-      "translated": 54,
+      "blocks": 61,
+      "translated": 52,
       "issues": [
         {
           "witness": "1831",
-          "id": "s2",
-          "from": null,
-          "problems": [
-            "lunghezza anomala (1.71×)"
-          ]
-        },
-        {
-          "witness": "1831",
-          "id": "s53",
+          "id": "s52",
           "from": "C05_app25",
           "problems": [
             "lunghezza anomala (3.19×)"
@@ -348,7 +291,7 @@
         },
         {
           "witness": "1831",
-          "id": "s54",
+          "id": "s53",
           "from": "C05_app27",
           "problems": [
             "lunghezza anomala (0.52×)"
@@ -552,8 +495,8 @@
       "issues": []
     },
     "C08": {
-      "blocks": 218,
-      "translated": 198,
+      "blocks": 208,
+      "translated": 184,
       "issues": [
         {
           "witness": "1831",
@@ -1168,23 +1111,7 @@
         },
         {
           "witness": "1831",
-          "id": "s148",
-          "from": "C08_app787",
-          "problems": [
-            "lunghezza anomala (0.55×)"
-          ]
-        },
-        {
-          "witness": "1831",
           "id": "s149",
-          "from": "C08_app790",
-          "problems": [
-            "lunghezza anomala (5.42×)"
-          ]
-        },
-        {
-          "witness": "1831",
-          "id": "s150",
           "from": "C08_app791",
           "problems": [
             "lunghezza anomala (0.13×)"
@@ -1192,7 +1119,7 @@
         },
         {
           "witness": "1831",
-          "id": "s154",
+          "id": "s153",
           "from": "C08_app798",
           "problems": [
             "lunghezza anomala (10.28×)"
@@ -1201,22 +1128,6 @@
         {
           "witness": "1831",
           "id": "s155",
-          "from": "C08_app800",
-          "problems": [
-            "lunghezza anomala (2.57×)"
-          ]
-        },
-        {
-          "witness": "1831",
-          "id": "s156",
-          "from": "C08_app803",
-          "problems": [
-            "lunghezza anomala (1.62×)"
-          ]
-        },
-        {
-          "witness": "1831",
-          "id": "s157",
           "from": "C08_app810",
           "problems": [
             "lunghezza anomala (2.17×)"
@@ -1224,7 +1135,7 @@
         },
         {
           "witness": "1831",
-          "id": "s158",
+          "id": "s156",
           "from": "C08_app815",
           "problems": [
             "lunghezza anomala (0.42×)"
@@ -1232,7 +1143,7 @@
         },
         {
           "witness": "1831",
-          "id": "s159",
+          "id": "s157",
           "from": "C08_app843",
           "problems": [
             "lunghezza anomala (1.92×)"
@@ -1240,23 +1151,7 @@
         },
         {
           "witness": "1831",
-          "id": "s161",
-          "from": "C08_app853",
-          "problems": [
-            "lunghezza anomala (0.13×)"
-          ]
-        },
-        {
-          "witness": "1831",
-          "id": "s162",
-          "from": "C08_app874",
-          "problems": [
-            "lunghezza anomala (1.96×)"
-          ]
-        },
-        {
-          "witness": "1831",
-          "id": "s163",
+          "id": "s160",
           "from": "C08_app882",
           "problems": [
             "lunghezza anomala (0.36×)"
@@ -1264,23 +1159,7 @@
         },
         {
           "witness": "1831",
-          "id": "s164",
-          "from": null,
-          "problems": [
-            "lunghezza anomala (50.00×)"
-          ]
-        },
-        {
-          "witness": "1831",
-          "id": "s165",
-          "from": "C08_app893",
-          "problems": [
-            "lunghezza anomala (0.16×)"
-          ]
-        },
-        {
-          "witness": "1831",
-          "id": "s166",
+          "id": "s162",
           "from": null,
           "problems": [
             "lunghezza anomala (0.35×)"
@@ -1288,7 +1167,7 @@
         },
         {
           "witness": "1831",
-          "id": "s167",
+          "id": "s163",
           "from": null,
           "problems": [
             "lunghezza anomala (1.74×)"
@@ -1296,7 +1175,7 @@
         },
         {
           "witness": "1831",
-          "id": "s168",
+          "id": "s164",
           "from": null,
           "problems": [
             "lunghezza anomala (0.40×)"
@@ -1304,7 +1183,7 @@
         },
         {
           "witness": "1831",
-          "id": "s169",
+          "id": "s165",
           "from": "C08_app903",
           "problems": [
             "lunghezza anomala (2.91×)"
@@ -1312,7 +1191,7 @@
         },
         {
           "witness": "1831",
-          "id": "s173",
+          "id": "s169",
           "from": "C08_app928",
           "problems": [
             "nome mancante: Ingolstadt"
@@ -1321,22 +1200,6 @@
         {
           "witness": "1831",
           "id": "s174",
-          "from": "C08_app930",
-          "problems": [
-            "lunghezza anomala (3.10×)"
-          ]
-        },
-        {
-          "witness": "1831",
-          "id": "s179",
-          "from": null,
-          "problems": [
-            "lunghezza anomala (5.00×)"
-          ]
-        },
-        {
-          "witness": "1831",
-          "id": "s181",
           "from": "C08_app959",
           "problems": [
             "lunghezza anomala (0.10×)"
@@ -1344,7 +1207,7 @@
         },
         {
           "witness": "1831",
-          "id": "s182",
+          "id": "s175",
           "from": "C08_app965",
           "problems": [
             "lunghezza anomala (2.52×)"
@@ -1352,7 +1215,7 @@
         },
         {
           "witness": "1831",
-          "id": "s183",
+          "id": "s176",
           "from": "C08_app971",
           "problems": [
             "lunghezza anomala (0.51×)"
@@ -1360,7 +1223,7 @@
         },
         {
           "witness": "1831",
-          "id": "s185",
+          "id": "s178",
           "from": "C08_app987",
           "problems": [
             "lunghezza anomala (0.15×)"
@@ -1368,7 +1231,7 @@
         },
         {
           "witness": "1831",
-          "id": "s188",
+          "id": "s181",
           "from": "C08_app1013",
           "problems": [
             "virgolette chiuse senza apertura"
@@ -1376,7 +1239,7 @@
         },
         {
           "witness": "1831",
-          "id": "s189",
+          "id": "s182",
           "from": "C08_app1026",
           "problems": [
             "lunghezza anomala (4.84×)"
@@ -1384,7 +1247,7 @@
         },
         {
           "witness": "1831",
-          "id": "s190",
+          "id": "s183",
           "from": "C08_app1034",
           "problems": [
             "lunghezza anomala (0.53×)"
@@ -1392,7 +1255,7 @@
         },
         {
           "witness": "1831",
-          "id": "s191",
+          "id": "s184",
           "from": "C08_app1042",
           "problems": [
             "lunghezza anomala (0.17×)"
@@ -1400,7 +1263,7 @@
         },
         {
           "witness": "1831",
-          "id": "s192",
+          "id": "s185",
           "from": "C08_app1057",
           "problems": [
             "virgolette non chiuse"
@@ -1408,7 +1271,7 @@
         },
         {
           "witness": "1831",
-          "id": "s194",
+          "id": "s187",
           "from": null,
           "problems": [
             "lunghezza anomala (0.42×)",
@@ -1417,7 +1280,7 @@
         },
         {
           "witness": "1831",
-          "id": "s195",
+          "id": "s188",
           "from": "C08_app1057",
           "problems": [
             "virgolette chiuse senza apertura",
@@ -1426,7 +1289,7 @@
         },
         {
           "witness": "1831",
-          "id": "s196",
+          "id": "s189",
           "from": null,
           "problems": [
             "lunghezza anomala (1.93×)"
@@ -1435,20 +1298,12 @@
       ]
     },
     "C09": {
-      "blocks": 89,
-      "translated": 64,
+      "blocks": 86,
+      "translated": 58,
       "issues": [
         {
           "witness": "1831",
-          "id": "s6",
-          "from": null,
-          "problems": [
-            "lunghezza anomala (2.00×)"
-          ]
-        },
-        {
-          "witness": "1831",
-          "id": "s34",
+          "id": "s31",
           "from": "C09_app260",
           "problems": [
             "lunghezza anomala (2.08×)"
@@ -1456,7 +1311,7 @@
         },
         {
           "witness": "1831",
-          "id": "s36",
+          "id": "s33",
           "from": "C09_app274",
           "problems": [
             "lunghezza anomala (1.82×)"
@@ -1464,7 +1319,7 @@
         },
         {
           "witness": "1831",
-          "id": "s38",
+          "id": "s35",
           "from": "C09_app284",
           "problems": [
             "lunghezza anomala (2.65×)"
@@ -1472,7 +1327,7 @@
         },
         {
           "witness": "1831",
-          "id": "s40",
+          "id": "s37",
           "from": "C09_app303",
           "problems": [
             "lunghezza anomala (2.05×)"
@@ -1480,7 +1335,7 @@
         },
         {
           "witness": "1831",
-          "id": "s44",
+          "id": "s41",
           "from": "C09_app339",
           "problems": [
             "lunghezza anomala (0.36×)"
@@ -1488,7 +1343,7 @@
         },
         {
           "witness": "1831",
-          "id": "s52",
+          "id": "s49",
           "from": "C09_app430",
           "problems": [
             "lunghezza anomala (2.57×)"
@@ -1496,7 +1351,7 @@
         },
         {
           "witness": "1831",
-          "id": "s56",
+          "id": "s53",
           "from": "C09_app455",
           "problems": [
             "virgolette non chiuse"
@@ -1504,7 +1359,7 @@
         },
         {
           "witness": "1831",
-          "id": "s57",
+          "id": "s54",
           "from": "C09_app460",
           "problems": [
             "virgolette chiuse senza apertura"
@@ -1512,7 +1367,7 @@
         },
         {
           "witness": "1831",
-          "id": "s59",
+          "id": "s56",
           "from": "C09_app470",
           "problems": [
             "lunghezza anomala (1.91×)"
@@ -1520,7 +1375,7 @@
         },
         {
           "witness": "1831",
-          "id": "s61",
+          "id": "s58",
           "from": "C09_app483",
           "problems": [
             "lunghezza anomala (1.88×)"
@@ -1528,7 +1383,7 @@
         },
         {
           "witness": "1831",
-          "id": "s62",
+          "id": "s59",
           "from": "C09_app488",
           "problems": [
             "lunghezza anomala (2.60×)"
@@ -1966,49 +1821,17 @@
       ]
     },
     "C11": {
-      "blocks": 70,
-      "translated": 70,
+      "blocks": 68,
+      "translated": 66,
       "issues": []
     },
     "C12": {
-      "blocks": 62,
-      "translated": 59,
+      "blocks": 55,
+      "translated": 46,
       "issues": [
         {
           "witness": "1831",
-          "id": "s12",
-          "from": "C12_app69",
-          "problems": [
-            "lunghezza anomala (4.50×)"
-          ]
-        },
-        {
-          "witness": "1831",
-          "id": "s22",
-          "from": "C12_app131",
-          "problems": [
-            "lunghezza anomala (4.50×)"
-          ]
-        },
-        {
-          "witness": "1831",
-          "id": "s25",
-          "from": "C12_app145",
-          "problems": [
-            "lunghezza anomala (1.72×)"
-          ]
-        },
-        {
-          "witness": "1831",
-          "id": "s32",
-          "from": "C12_app201",
-          "problems": [
-            "lunghezza anomala (4.50×)"
-          ]
-        },
-        {
-          "witness": "1831",
-          "id": "s58",
+          "id": "s51",
           "from": "C12_app428",
           "problems": [
             "nome mancante: Henry"
@@ -2016,7 +1839,7 @@
         },
         {
           "witness": "1831",
-          "id": "s59",
+          "id": "s52",
           "from": "C12_app443",
           "problems": [
             "lunghezza anomala (0.41×)"
@@ -2026,7 +1849,7 @@
     },
     "C13": {
       "blocks": 194,
-      "translated": 179,
+      "translated": 178,
       "issues": [
         {
           "witness": "1831",
@@ -2320,14 +2143,6 @@
           "from": "C13_app686",
           "problems": [
             "lunghezza anomala (0.24×)"
-          ]
-        },
-        {
-          "witness": "1831",
-          "id": "s114",
-          "from": null,
-          "problems": [
-            "lunghezza anomala (13.40×)"
           ]
         },
         {
@@ -4938,7 +4753,7 @@
       ]
     },
     "C22": {
-      "blocks": 141,
+      "blocks": 140,
       "translated": 0,
       "issues": []
     },
@@ -4953,17 +4768,17 @@
       "issues": []
     },
     "C25": {
-      "blocks": 114,
+      "blocks": 111,
       "translated": 0,
       "issues": []
     },
     "C26": {
-      "blocks": 147,
+      "blocks": 144,
       "translated": 0,
       "issues": []
     },
     "C27": {
-      "blocks": 152,
+      "blocks": 142,
       "translated": 0,
       "issues": []
     },
@@ -4999,8 +4814,8 @@
     }
   },
   "totals": {
-    "blocks": 3404,
-    "translated": 1848,
-    "flagged": 585
+    "blocks": 3357,
+    "translated": 1794,
+    "flagged": 562
   }
 }
