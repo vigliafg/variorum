@@ -1,0 +1,5006 @@
+{
+  "lang": "it",
+  "chunks": {
+    "C01": {
+      "blocks": 117,
+      "translated": 113,
+      "issues": [
+        {
+          "witness": "1831",
+          "id": "s87",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (0.28×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s88",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (0.49×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s89",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (2.17×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s90",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (2.64×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s91",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (0.17×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s92",
+          "from": null,
+          "problems": [
+            "numeri diversi",
+            "lunghezza anomala (0.28×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s93",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (0.06×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s94",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (0.51×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s95",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (16.50×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s96",
+          "from": null,
+          "problems": [
+            "numeri diversi",
+            "lunghezza anomala (9.00×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s97",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (15.25×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s98",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (4.42×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s99",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (1.73×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s100",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (2.18×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s102",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (0.46×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s103",
+          "from": "C01_app3",
+          "problems": [
+            "lunghezza anomala (0.41×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s104",
+          "from": "C01_app4",
+          "problems": [
+            "nome mancante: Paradise Lost"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s105",
+          "from": "C01_app14",
+          "problems": [
+            "lunghezza anomala (4.08×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s106",
+          "from": "C01_app15",
+          "problems": [
+            "lunghezza anomala (1.80×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s107",
+          "from": null,
+          "problems": [
+            "numeri diversi"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s108",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (0.54×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s109",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (0.25×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s111",
+          "from": null,
+          "problems": [
+            "numeri diversi",
+            "lunghezza anomala (3.81×)",
+            "nome mancante: Geneva"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s112",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (0.33×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s113",
+          "from": null,
+          "problems": [
+            "numeri diversi",
+            "lunghezza anomala (0.41×)"
+          ]
+        }
+      ]
+    },
+    "C02": {
+      "blocks": 60,
+      "translated": 60,
+      "issues": [
+        {
+          "witness": "1831",
+          "id": "s2",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (1.75×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s5",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (1.71×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s8",
+          "from": null,
+          "problems": [
+            "numeri diversi"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s9",
+          "from": null,
+          "problems": [
+            "numeri diversi"
+          ]
+        }
+      ]
+    },
+    "C03": {
+      "blocks": 55,
+      "translated": 48,
+      "issues": [
+        {
+          "witness": "1831",
+          "id": "s2",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (1.71×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s41",
+          "from": "C03_app37",
+          "problems": [
+            "lunghezza anomala (0.49×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s43",
+          "from": "C03_app38",
+          "problems": [
+            "lunghezza anomala (0.44×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s44",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (2.58×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s45",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (0.11×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s47",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (0.09×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s48",
+          "from": "C03_app40",
+          "problems": [
+            "lunghezza anomala (0.44×)"
+          ]
+        }
+      ]
+    },
+    "C04": {
+      "blocks": 23,
+      "translated": 23,
+      "issues": [
+        {
+          "witness": "1831",
+          "id": "s2",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (1.71×)"
+          ]
+        }
+      ]
+    },
+    "C05": {
+      "blocks": 62,
+      "translated": 54,
+      "issues": [
+        {
+          "witness": "1831",
+          "id": "s2",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (1.71×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s53",
+          "from": "C05_app25",
+          "problems": [
+            "lunghezza anomala (3.19×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s54",
+          "from": "C05_app27",
+          "problems": [
+            "lunghezza anomala (0.52×)"
+          ]
+        }
+      ]
+    },
+    "C06": {
+      "blocks": 57,
+      "translated": 43,
+      "issues": [
+        {
+          "witness": "1831",
+          "id": "s2",
+          "from": "C06_app1",
+          "problems": [
+            "lunghezza anomala (2.96×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s3",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (1.86×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s6",
+          "from": "C06_app4",
+          "problems": [
+            "lunghezza anomala (2.37×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s9",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (1.64×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s10",
+          "from": null,
+          "problems": [
+            "virgolette non chiuse",
+            "lunghezza anomala (0.25×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s11",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (0.16×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s13",
+          "from": null,
+          "problems": [
+            "virgolette chiuse senza apertura",
+            "lunghezza anomala (0.46×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s14",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (4.49×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s15",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (8.54×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s19",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (0.53×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s22",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (0.14×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s25",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (4.15×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s26",
+          "from": null,
+          "problems": [
+            "numeri diversi",
+            "lunghezza anomala (0.17×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s27",
+          "from": null,
+          "problems": [
+            "numeri diversi",
+            "lunghezza anomala (0.04×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s28",
+          "from": null,
+          "problems": [
+            "virgolette non chiuse",
+            "lunghezza anomala (2.22×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s33",
+          "from": "C06_app19",
+          "problems": [
+            "virgolette chiuse senza apertura",
+            "lunghezza anomala (14.43×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s36",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (0.17×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s37",
+          "from": "C06_app20",
+          "problems": [
+            "numeri diversi",
+            "lunghezza anomala (11.90×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s38",
+          "from": "C06_app22",
+          "problems": [
+            "numeri diversi",
+            "lunghezza anomala (14.25×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s39",
+          "from": "C06_app22",
+          "problems": [
+            "nome mancante: Walton"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s40",
+          "from": "C06_app23",
+          "problems": [
+            "lunghezza anomala (0.45×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s43",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (2.16×)"
+          ]
+        }
+      ]
+    },
+    "C07": {
+      "blocks": 69,
+      "translated": 69,
+      "issues": []
+    },
+    "C08": {
+      "blocks": 218,
+      "translated": 198,
+      "issues": [
+        {
+          "witness": "1831",
+          "id": "s41",
+          "from": "C08_app75",
+          "problems": [
+            "lunghezza anomala (0.38×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s42",
+          "from": "C08_app80",
+          "problems": [
+            "lunghezza anomala (0.46×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s45",
+          "from": "C08_app102",
+          "problems": [
+            "virgolette non chiuse",
+            "lunghezza anomala (0.54×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s46",
+          "from": "C08_app116",
+          "problems": [
+            "lunghezza anomala (0.16×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s48",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (28.83×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s49",
+          "from": "C08_app126",
+          "problems": [
+            "lunghezza anomala (1.82×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s50",
+          "from": "C08_app131",
+          "problems": [
+            "lunghezza anomala (0.34×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s58",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (0.30×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s60",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (3.54×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s61",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (1.76×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s63",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (0.52×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s64",
+          "from": "C08_app190",
+          "problems": [
+            "lunghezza anomala (2.73×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s65",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (1.89×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s66",
+          "from": "C08_app205",
+          "problems": [
+            "nome mancante: Geneva"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s67",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (1.79×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s68",
+          "from": "C08_app219",
+          "problems": [
+            "lunghezza anomala (0.19×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s69",
+          "from": "C08_app231",
+          "problems": [
+            "lunghezza anomala (1.93×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s70",
+          "from": "C08_app249",
+          "problems": [
+            "lunghezza anomala (10.10×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s71",
+          "from": "C08_app251",
+          "problems": [
+            "lunghezza anomala (0.50×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s72",
+          "from": "C08_app262",
+          "problems": [
+            "lunghezza anomala (0.40×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s73",
+          "from": "C08_app297",
+          "problems": [
+            "lunghezza anomala (0.60×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s74",
+          "from": "C08_app308",
+          "problems": [
+            "lunghezza anomala (2.01×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s76",
+          "from": "C08_app325",
+          "problems": [
+            "lunghezza anomala (0.34×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s79",
+          "from": "C08_app352",
+          "problems": [
+            "lunghezza anomala (5.80×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s80",
+          "from": "C08_app431",
+          "problems": [
+            "lunghezza anomala (3.09×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s81",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (0.23×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s82",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (0.42×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s83",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (6.05×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s84",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (2.72×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s85",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (0.34×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s86",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (1.70×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s88",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (0.39×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s89",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (0.44×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s91",
+          "from": "C08_app462",
+          "problems": [
+            "lunghezza anomala (0.19×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s93",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (16.75×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s94",
+          "from": "C08_app485",
+          "problems": [
+            "lunghezza anomala (1.61×)",
+            "nome mancante: Ingolstadt"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s95",
+          "from": "C08_app493",
+          "problems": [
+            "lunghezza anomala (0.54×)",
+            "nome mancante: Geneva"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s97",
+          "from": "C08_app510",
+          "problems": [
+            "nome mancante: Elizabeth"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s98",
+          "from": "C08_app514",
+          "problems": [
+            "lunghezza anomala (1.83×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s100",
+          "from": "C08_app530",
+          "problems": [
+            "lunghezza anomala (0.51×)",
+            "nome mancante: Elizabeth"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s101",
+          "from": "C08_app532",
+          "problems": [
+            "virgolette non chiuse"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s103",
+          "from": "C08_app547",
+          "problems": [
+            "lunghezza anomala (0.56×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s104",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (0.10×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s105",
+          "from": "C08_app549",
+          "problems": [
+            "nome mancante: Elizabeth"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s106",
+          "from": null,
+          "problems": [
+            "virgolette chiuse senza apertura",
+            "lunghezza anomala (31.40×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s108",
+          "from": "C08_app563",
+          "problems": [
+            "lunghezza anomala (0.36×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s109",
+          "from": "C08_app574",
+          "problems": [
+            "lunghezza anomala (1.90×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s110",
+          "from": "C08_app579",
+          "problems": [
+            "lunghezza anomala (0.34×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s111",
+          "from": "C08_app587",
+          "problems": [
+            "lunghezza anomala (0.43×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s112",
+          "from": "C08_app602",
+          "problems": [
+            "lunghezza anomala (0.31×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s113",
+          "from": "C08_app610",
+          "problems": [
+            "lunghezza anomala (0.29×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s115",
+          "from": "C08_app629",
+          "problems": [
+            "lunghezza anomala (0.55×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s116",
+          "from": "C08_app639",
+          "problems": [
+            "nome mancante: Ingolstadt"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s117",
+          "from": "C08_app646",
+          "problems": [
+            "lunghezza anomala (3.70×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s118",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (0.20×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s119",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (1.67×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s120",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (3.17×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s122",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (1.72×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s125",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (2.21×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s126",
+          "from": "C08_app683",
+          "problems": [
+            "lunghezza anomala (3.10×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s127",
+          "from": "C08_app684",
+          "problems": [
+            "nome mancante: Clerval"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s128",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (1.77×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s130",
+          "from": "C08_app699",
+          "problems": [
+            "lunghezza anomala (1.68×)",
+            "nome mancante: Henry"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s131",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (0.41×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s132",
+          "from": "C08_app702",
+          "problems": [
+            "lunghezza anomala (7.83×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s134",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (0.53×)",
+            "nome mancante: Clerval",
+            "nome mancante: Elizabeth"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s135",
+          "from": "C08_app715",
+          "problems": [
+            "lunghezza anomala (0.38×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s136",
+          "from": "C08_app717",
+          "problems": [
+            "lunghezza anomala (0.56×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s139",
+          "from": "C08_app738",
+          "problems": [
+            "nome mancante: Clerval",
+            "nome mancante: Elizabeth"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s140",
+          "from": "C08_app744",
+          "problems": [
+            "lunghezza anomala (0.26×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s142",
+          "from": "C08_app750",
+          "problems": [
+            "virgolette non chiuse",
+            "lunghezza anomala (0.58×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s144",
+          "from": "C08_app771",
+          "problems": [
+            "lunghezza anomala (1.69×)",
+            "nome mancante: Ingolstadt"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s145",
+          "from": "C08_app778",
+          "problems": [
+            "lunghezza anomala (2.02×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s146",
+          "from": "C08_app780",
+          "problems": [
+            "virgolette chiuse senza apertura"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s147",
+          "from": "C08_app784",
+          "problems": [
+            "lunghezza anomala (2.92×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s148",
+          "from": "C08_app787",
+          "problems": [
+            "lunghezza anomala (0.55×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s149",
+          "from": "C08_app790",
+          "problems": [
+            "lunghezza anomala (5.42×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s150",
+          "from": "C08_app791",
+          "problems": [
+            "lunghezza anomala (0.13×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s154",
+          "from": "C08_app798",
+          "problems": [
+            "lunghezza anomala (10.28×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s155",
+          "from": "C08_app800",
+          "problems": [
+            "lunghezza anomala (2.57×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s156",
+          "from": "C08_app803",
+          "problems": [
+            "lunghezza anomala (1.62×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s157",
+          "from": "C08_app810",
+          "problems": [
+            "lunghezza anomala (2.17×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s158",
+          "from": "C08_app815",
+          "problems": [
+            "lunghezza anomala (0.42×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s159",
+          "from": "C08_app843",
+          "problems": [
+            "lunghezza anomala (1.92×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s161",
+          "from": "C08_app853",
+          "problems": [
+            "lunghezza anomala (0.13×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s162",
+          "from": "C08_app874",
+          "problems": [
+            "lunghezza anomala (1.96×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s163",
+          "from": "C08_app882",
+          "problems": [
+            "lunghezza anomala (0.36×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s164",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (50.00×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s165",
+          "from": "C08_app893",
+          "problems": [
+            "lunghezza anomala (0.16×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s166",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (0.35×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s167",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (1.74×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s168",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (0.40×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s169",
+          "from": "C08_app903",
+          "problems": [
+            "lunghezza anomala (2.91×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s173",
+          "from": "C08_app928",
+          "problems": [
+            "nome mancante: Ingolstadt"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s174",
+          "from": "C08_app930",
+          "problems": [
+            "lunghezza anomala (3.10×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s179",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (5.00×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s181",
+          "from": "C08_app959",
+          "problems": [
+            "lunghezza anomala (0.10×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s182",
+          "from": "C08_app965",
+          "problems": [
+            "lunghezza anomala (2.52×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s183",
+          "from": "C08_app971",
+          "problems": [
+            "lunghezza anomala (0.51×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s185",
+          "from": "C08_app987",
+          "problems": [
+            "lunghezza anomala (0.15×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s188",
+          "from": "C08_app1013",
+          "problems": [
+            "virgolette chiuse senza apertura"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s189",
+          "from": "C08_app1026",
+          "problems": [
+            "lunghezza anomala (4.84×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s190",
+          "from": "C08_app1034",
+          "problems": [
+            "lunghezza anomala (0.53×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s191",
+          "from": "C08_app1042",
+          "problems": [
+            "lunghezza anomala (0.17×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s192",
+          "from": "C08_app1057",
+          "problems": [
+            "virgolette non chiuse"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s194",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (0.42×)",
+            "nome mancante: Frankenstein"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s195",
+          "from": "C08_app1057",
+          "problems": [
+            "virgolette chiuse senza apertura",
+            "lunghezza anomala (6.38×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s196",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (1.93×)"
+          ]
+        }
+      ]
+    },
+    "C09": {
+      "blocks": 89,
+      "translated": 64,
+      "issues": [
+        {
+          "witness": "1831",
+          "id": "s6",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (2.00×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s34",
+          "from": "C09_app260",
+          "problems": [
+            "lunghezza anomala (2.08×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s36",
+          "from": "C09_app274",
+          "problems": [
+            "lunghezza anomala (1.82×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s38",
+          "from": "C09_app284",
+          "problems": [
+            "lunghezza anomala (2.65×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s40",
+          "from": "C09_app303",
+          "problems": [
+            "lunghezza anomala (2.05×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s44",
+          "from": "C09_app339",
+          "problems": [
+            "lunghezza anomala (0.36×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s52",
+          "from": "C09_app430",
+          "problems": [
+            "lunghezza anomala (2.57×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s56",
+          "from": "C09_app455",
+          "problems": [
+            "virgolette non chiuse"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s57",
+          "from": "C09_app460",
+          "problems": [
+            "virgolette chiuse senza apertura"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s59",
+          "from": "C09_app470",
+          "problems": [
+            "lunghezza anomala (1.91×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s61",
+          "from": "C09_app483",
+          "problems": [
+            "lunghezza anomala (1.88×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s62",
+          "from": "C09_app488",
+          "problems": [
+            "lunghezza anomala (2.60×)"
+          ]
+        }
+      ]
+    },
+    "C10": {
+      "blocks": 96,
+      "translated": 80,
+      "issues": [
+        {
+          "witness": "1831",
+          "id": "s7",
+          "from": "C10_app39",
+          "problems": [
+            "lunghezza anomala (2.48×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s8",
+          "from": "C10_app41",
+          "problems": [
+            "lunghezza anomala (0.53×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s9",
+          "from": "C10_app59",
+          "problems": [
+            "lunghezza anomala (2.29×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s12",
+          "from": "C10_app64",
+          "problems": [
+            "lunghezza anomala (0.53×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s13",
+          "from": "C10_app66",
+          "problems": [
+            "lunghezza anomala (2.01×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s14",
+          "from": "C10_app74",
+          "problems": [
+            "lunghezza anomala (1.87×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s16",
+          "from": "C10_app92",
+          "problems": [
+            "nome mancante: Elizabeth",
+            "nome mancante: Ingolstadt"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s17",
+          "from": "C10_app98",
+          "problems": [
+            "lunghezza anomala (0.37×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s22",
+          "from": "C10_app167",
+          "problems": [
+            "lunghezza anomala (0.54×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s23",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (4.25×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s24",
+          "from": "C10_app177",
+          "problems": [
+            "lunghezza anomala (2.36×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s26",
+          "from": "C10_app190",
+          "problems": [
+            "lunghezza anomala (2.97×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s28",
+          "from": "C10_app203",
+          "problems": [
+            "lunghezza anomala (0.57×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s29",
+          "from": "C10_app216",
+          "problems": [
+            "nome mancante: Ingolstadt"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s33",
+          "from": "C10_app255",
+          "problems": [
+            "lunghezza anomala (1.81×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s36",
+          "from": "C10_app286",
+          "problems": [
+            "lunghezza anomala (20.13×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s38",
+          "from": "C10_app295",
+          "problems": [
+            "virgolette non chiuse"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s39",
+          "from": "C10_app299",
+          "problems": [
+            "virgolette chiuse senza apertura",
+            "nome mancante: Clerval",
+            "nome mancante: Henry"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s40",
+          "from": "C10_app316",
+          "problems": [
+            "lunghezza anomala (1.91×)",
+            "nome mancante: Frankenstein"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s41",
+          "from": "C10_app329",
+          "problems": [
+            "nome mancante: Clerval",
+            "nome mancante: Elizabeth"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s42",
+          "from": "C10_app333",
+          "problems": [
+            "lunghezza anomala (0.43×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s43",
+          "from": "C10_app339",
+          "problems": [
+            "lunghezza anomala (1.67×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s44",
+          "from": "C10_app345",
+          "problems": [
+            "lunghezza anomala (0.58×)",
+            "nome mancante: Clerval",
+            "nome mancante: Ingolstadt"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s45",
+          "from": "C10_app351",
+          "problems": [
+            "lunghezza anomala (0.18×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s46",
+          "from": "C10_app384",
+          "problems": [
+            "nome mancante: Elizabeth"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s48",
+          "from": "C10_app396",
+          "problems": [
+            "lunghezza anomala (0.54×)",
+            "nome mancante: Frankenstein"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s49",
+          "from": "C10_app422",
+          "problems": [
+            "lunghezza anomala (0.45×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s51",
+          "from": "C10_app456",
+          "problems": [
+            "lunghezza anomala (1.63×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s53",
+          "from": "C10_app468",
+          "problems": [
+            "nome mancante: Henry"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s54",
+          "from": "C10_app474",
+          "problems": [
+            "lunghezza anomala (2.35×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s55",
+          "from": "C10_app475",
+          "problems": [
+            "virgolette non chiuse"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s56",
+          "from": "C10_app479",
+          "problems": [
+            "lunghezza anomala (0.47×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s57",
+          "from": "C10_app481",
+          "problems": [
+            "lunghezza anomala (0.09×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s58",
+          "from": "C10_app485",
+          "problems": [
+            "virgolette chiuse senza apertura",
+            "lunghezza anomala (0.32×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s59",
+          "from": "C10_app493",
+          "problems": [
+            "nome mancante: Clerval"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s61",
+          "from": "C10_app508",
+          "problems": [
+            "lunghezza anomala (0.52×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s63",
+          "from": "C10_app517",
+          "problems": [
+            "lunghezza anomala (0.50×)",
+            "nome mancante: Clerval"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s65",
+          "from": "C10_app541",
+          "problems": [
+            "lunghezza anomala (2.07×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s66",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (14.81×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s67",
+          "from": "C10_app543",
+          "problems": [
+            "lunghezza anomala (8.32×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s68",
+          "from": "C10_app545",
+          "problems": [
+            "virgolette non chiuse",
+            "lunghezza anomala (0.48×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s70",
+          "from": "C10_app565",
+          "problems": [
+            "nome mancante: Clerval"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s71",
+          "from": "C10_app567",
+          "problems": [
+            "virgolette chiuse senza apertura"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s72",
+          "from": "C10_app572",
+          "problems": [
+            "lunghezza anomala (1.69×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s73",
+          "from": "C10_app581",
+          "problems": [
+            "lunghezza anomala (0.08×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s74",
+          "from": "C10_app584",
+          "problems": [
+            "nome mancante: Henry"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s75",
+          "from": "C10_app587",
+          "problems": [
+            "lunghezza anomala (0.34×)",
+            "nome mancante: Elizabeth"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s76",
+          "from": "C10_app602",
+          "problems": [
+            "virgolette non chiuse"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s77",
+          "from": "C10_app612",
+          "problems": [
+            "virgolette chiuse senza apertura"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s78",
+          "from": "C10_app615",
+          "problems": [
+            "virgolette non chiuse",
+            "lunghezza anomala (0.23×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s79",
+          "from": "C10_app620",
+          "problems": [
+            "virgolette chiuse senza apertura",
+            "lunghezza anomala (0.52×)",
+            "nome mancante: Henry"
+          ]
+        }
+      ]
+    },
+    "C11": {
+      "blocks": 70,
+      "translated": 70,
+      "issues": []
+    },
+    "C12": {
+      "blocks": 62,
+      "translated": 59,
+      "issues": [
+        {
+          "witness": "1831",
+          "id": "s12",
+          "from": "C12_app69",
+          "problems": [
+            "lunghezza anomala (4.50×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s22",
+          "from": "C12_app131",
+          "problems": [
+            "lunghezza anomala (4.50×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s25",
+          "from": "C12_app145",
+          "problems": [
+            "lunghezza anomala (1.72×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s32",
+          "from": "C12_app201",
+          "problems": [
+            "lunghezza anomala (4.50×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s58",
+          "from": "C12_app428",
+          "problems": [
+            "nome mancante: Henry"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s59",
+          "from": "C12_app443",
+          "problems": [
+            "lunghezza anomala (0.41×)"
+          ]
+        }
+      ]
+    },
+    "C13": {
+      "blocks": 194,
+      "translated": 179,
+      "issues": [
+        {
+          "witness": "1831",
+          "id": "s62",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (2.00×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s66",
+          "from": "C13_app361",
+          "problems": [
+            "lunghezza anomala (1.84×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s67",
+          "from": "C13_app365",
+          "problems": [
+            "lunghezza anomala (0.12×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s68",
+          "from": "C13_app381",
+          "problems": [
+            "virgolette non chiuse",
+            "lunghezza anomala (0.48×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s70",
+          "from": "C13_app395",
+          "problems": [
+            "virgolette chiuse senza apertura",
+            "lunghezza anomala (0.47×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s71",
+          "from": "C13_app405",
+          "problems": [
+            "nome mancante: Geneva"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s72",
+          "from": "C13_app408",
+          "problems": [
+            "lunghezza anomala (2.11×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s73",
+          "from": "C13_app414",
+          "problems": [
+            "lunghezza anomala (2.11×)",
+            "nome mancante: Mont Blanc"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s74",
+          "from": "C13_app420",
+          "problems": [
+            "lunghezza anomala (6.95×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s76",
+          "from": "C13_app426",
+          "problems": [
+            "lunghezza anomala (1.69×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s77",
+          "from": "C13_app428",
+          "problems": [
+            "lunghezza anomala (1.94×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s80",
+          "from": "C13_app462",
+          "problems": [
+            "lunghezza anomala (4.72×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s83",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (30.20×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s84",
+          "from": "C13_app480",
+          "problems": [
+            "lunghezza anomala (0.57×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s85",
+          "from": "C13_app489",
+          "problems": [
+            "nome mancante: Geneva"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s86",
+          "from": "C13_app509",
+          "problems": [
+            "lunghezza anomala (1.66×)",
+            "nome mancante: William"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s87",
+          "from": "C13_app521",
+          "problems": [
+            "lunghezza anomala (2.51×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s88",
+          "from": "C13_app527",
+          "problems": [
+            "lunghezza anomala (0.17×)",
+            "nome mancante: Mont Blanc"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s91",
+          "from": "C13_app540",
+          "problems": [
+            "lunghezza anomala (0.46×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s92",
+          "from": "C13_app552",
+          "problems": [
+            "lunghezza anomala (0.23×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s93",
+          "from": "C13_app564",
+          "problems": [
+            "lunghezza anomala (0.21×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s94",
+          "from": "C13_app569",
+          "problems": [
+            "lunghezza anomala (0.14×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s95",
+          "from": "C13_app582",
+          "problems": [
+            "lunghezza anomala (0.47×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s96",
+          "from": "C13_app589",
+          "problems": [
+            "lunghezza anomala (2.40×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s97",
+          "from": "C13_app596",
+          "problems": [
+            "lunghezza anomala (0.26×)",
+            "nome mancante: William"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s98",
+          "from": "C13_app604",
+          "problems": [
+            "lunghezza anomala (0.10×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s99",
+          "from": "C13_app615",
+          "problems": [
+            "lunghezza anomala (0.38×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s100",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (12.72×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s101",
+          "from": "C13_app635",
+          "problems": [
+            "lunghezza anomala (1.89×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s102",
+          "from": "C13_app639",
+          "problems": [
+            "lunghezza anomala (0.04×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s103",
+          "from": "C13_app649",
+          "problems": [
+            "lunghezza anomala (2.53×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s105",
+          "from": "C13_app653",
+          "problems": [
+            "lunghezza anomala (3.05×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s106",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (6.14×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s109",
+          "from": "C13_app672",
+          "problems": [
+            "lunghezza anomala (5.09×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s110",
+          "from": "C13_app676",
+          "problems": [
+            "lunghezza anomala (6.09×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s112",
+          "from": "C13_app686",
+          "problems": [
+            "lunghezza anomala (0.24×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s114",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (13.40×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s115",
+          "from": "C13_app708",
+          "problems": [
+            "lunghezza anomala (0.58×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s117",
+          "from": "C13_app727",
+          "problems": [
+            "lunghezza anomala (1.95×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s118",
+          "from": "C13_app738",
+          "problems": [
+            "lunghezza anomala (0.10×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s119",
+          "from": "C13_app755",
+          "problems": [
+            "lunghezza anomala (0.43×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s121",
+          "from": "C13_app763",
+          "problems": [
+            "lunghezza anomala (1.72×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s122",
+          "from": "C13_app766",
+          "problems": [
+            "lunghezza anomala (2.32×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s124",
+          "from": "C13_app775",
+          "problems": [
+            "lunghezza anomala (0.59×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s126",
+          "from": "C13_app791",
+          "problems": [
+            "virgolette non chiuse",
+            "lunghezza anomala (0.03×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s127",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (2.50×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s128",
+          "from": "C13_app799",
+          "problems": [
+            "virgolette chiuse senza apertura",
+            "lunghezza anomala (4.14×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s129",
+          "from": "C13_app806",
+          "problems": [
+            "lunghezza anomala (1.80×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s130",
+          "from": "C13_app808",
+          "problems": [
+            "lunghezza anomala (2.24×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s132",
+          "from": "C13_app813",
+          "problems": [
+            "virgolette non chiuse",
+            "nome mancante: Ingolstadt"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s133",
+          "from": "C13_app817",
+          "problems": [
+            "virgolette chiuse senza apertura"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s134",
+          "from": "C13_app819",
+          "problems": [
+            "virgolette non chiuse"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s137",
+          "from": "C13_app836",
+          "problems": [
+            "virgolette chiuse senza apertura",
+            "lunghezza anomala (0.38×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s138",
+          "from": "C13_app844",
+          "problems": [
+            "virgolette non chiuse",
+            "lunghezza anomala (1.80×)",
+            "nome mancante: William"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s140",
+          "from": "C13_app856",
+          "problems": [
+            "virgolette chiuse senza apertura",
+            "lunghezza anomala (2.34×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s141",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (4.00×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s142",
+          "from": "C13_app862",
+          "problems": [
+            "lunghezza anomala (0.45×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s143",
+          "from": "C13_app868",
+          "problems": [
+            "lunghezza anomala (0.22×)",
+            "nome mancante: Elizabeth",
+            "nome mancante: William"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s144",
+          "from": null,
+          "problems": [
+            "virgolette non chiuse",
+            "lunghezza anomala (2.69×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s145",
+          "from": null,
+          "problems": [
+            "virgolette chiuse senza apertura",
+            "lunghezza anomala (0.43×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s146",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (1.68×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s147",
+          "from": "C13_app887",
+          "problems": [
+            "lunghezza anomala (1.67×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s148",
+          "from": "C13_app895",
+          "problems": [
+            "lunghezza anomala (4.36×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s149",
+          "from": "C13_app897",
+          "problems": [
+            "lunghezza anomala (5.00×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s150",
+          "from": null,
+          "problems": [
+            "virgolette non chiuse",
+            "lunghezza anomala (2.12×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s151",
+          "from": "C13_app899",
+          "problems": [
+            "virgolette chiuse senza apertura",
+            "lunghezza anomala (0.49×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s153",
+          "from": "C13_app907",
+          "problems": [
+            "lunghezza anomala (2.22×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s154",
+          "from": "C13_app909",
+          "problems": [
+            "virgolette chiuse senza apertura",
+            "nome mancante: Elizabeth"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s155",
+          "from": "C13_app916",
+          "problems": [
+            "nome mancante: Justine"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s156",
+          "from": "C13_app928",
+          "problems": [
+            "lunghezza anomala (3.44×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s157",
+          "from": "C13_app930",
+          "problems": [
+            "virgolette non chiuse",
+            "lunghezza anomala (1.83×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s159",
+          "from": "C13_app941",
+          "problems": [
+            "lunghezza anomala (0.11×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s160",
+          "from": "C13_app961",
+          "problems": [
+            "lunghezza anomala (2.07×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s161",
+          "from": "C13_app967",
+          "problems": [
+            "nome mancante: Justine",
+            "nome mancante: William"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s162",
+          "from": "C13_app982",
+          "problems": [
+            "lunghezza anomala (0.55×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s163",
+          "from": "C13_app992",
+          "problems": [
+            "nome mancante: Justine"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s164",
+          "from": "C13_app1000",
+          "problems": [
+            "lunghezza anomala (0.27×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s166",
+          "from": "C13_app1015",
+          "problems": [
+            "lunghezza anomala (3.00×)",
+            "nome mancante: Justine"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s168",
+          "from": "C13_app1019",
+          "problems": [
+            "lunghezza anomala (0.25×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s169",
+          "from": "C13_app1021",
+          "problems": [
+            "nome mancante: William"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s170",
+          "from": "C13_app1025",
+          "problems": [
+            "lunghezza anomala (0.32×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s171",
+          "from": "C13_app1036",
+          "problems": [
+            "nome mancante: Justine"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s172",
+          "from": "C13_app1040",
+          "problems": [
+            "lunghezza anomala (3.45×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s174",
+          "from": null,
+          "problems": [
+            "virgolette chiuse senza apertura",
+            "lunghezza anomala (5.77×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s175",
+          "from": "C13_app1052",
+          "problems": [
+            "nome mancante: Justine"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s176",
+          "from": "C13_app1056",
+          "problems": [
+            "lunghezza anomala (2.26×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s177",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (0.11×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s178",
+          "from": null,
+          "problems": [
+            "virgolette non chiuse",
+            "lunghezza anomala (0.29×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s179",
+          "from": "C13_app1060",
+          "problems": [
+            "virgolette chiuse senza apertura",
+            "lunghezza anomala (4.91×)",
+            "nome mancante: Elizabeth"
+          ]
+        }
+      ]
+    },
+    "C14": {
+      "blocks": 151,
+      "translated": 140,
+      "issues": [
+        {
+          "witness": "1831",
+          "id": "s25",
+          "from": "C14_app194",
+          "problems": [
+            "lunghezza anomala (3.76×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s26",
+          "from": "C14_app198",
+          "problems": [
+            "lunghezza anomala (0.39×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s27",
+          "from": "C14_app217",
+          "problems": [
+            "nome mancante: Elizabeth"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s29",
+          "from": "C14_app236",
+          "problems": [
+            "lunghezza anomala (0.33×)",
+            "nome mancante: Geneva"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s31",
+          "from": "C14_app253",
+          "problems": [
+            "lunghezza anomala (2.11×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s33",
+          "from": "C14_app262",
+          "problems": [
+            "virgolette non chiuse",
+            "lunghezza anomala (1.80×)",
+            "nome mancante: William"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s35",
+          "from": "C14_app277",
+          "problems": [
+            "lunghezza anomala (0.44×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s38",
+          "from": null,
+          "problems": [
+            "virgolette non chiuse",
+            "lunghezza anomala (3.13×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s39",
+          "from": "C14_app301",
+          "problems": [
+            "virgolette chiuse senza apertura",
+            "lunghezza anomala (1.77×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s40",
+          "from": "C14_app312",
+          "problems": [
+            "lunghezza anomala (2.89×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s42",
+          "from": "C14_app326",
+          "problems": [
+            "virgolette non chiuse"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s43",
+          "from": "C14_app340",
+          "problems": [
+            "nome mancante: Elizabeth"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s44",
+          "from": "C14_app350",
+          "problems": [
+            "lunghezza anomala (0.13×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s45",
+          "from": "C14_app373",
+          "problems": [
+            "lunghezza anomala (0.36×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s46",
+          "from": "C14_app382",
+          "problems": [
+            "lunghezza anomala (2.37×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s47",
+          "from": "C14_app386",
+          "problems": [
+            "lunghezza anomala (3.31×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s49",
+          "from": "C14_app398",
+          "problems": [
+            "lunghezza anomala (0.42×)",
+            "nome mancante: Frankenstein"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s50",
+          "from": "C14_app420",
+          "problems": [
+            "virgolette chiuse senza apertura",
+            "lunghezza anomala (2.17×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s51",
+          "from": "C14_app427",
+          "problems": [
+            "lunghezza anomala (1.91×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s52",
+          "from": "C14_app436",
+          "problems": [
+            "lunghezza anomala (0.30×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s53",
+          "from": "C14_app450",
+          "problems": [
+            "lunghezza anomala (0.29×)",
+            "nome mancante: Justine",
+            "nome mancante: Elizabeth"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s54",
+          "from": "C14_app467",
+          "problems": [
+            "nome mancante: Elizabeth"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s55",
+          "from": "C14_app469",
+          "problems": [
+            "lunghezza anomala (2.58×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s56",
+          "from": "C14_app473",
+          "problems": [
+            "lunghezza anomala (5.62×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s58",
+          "from": "C14_app483",
+          "problems": [
+            "lunghezza anomala (0.24×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s59",
+          "from": "C14_app496",
+          "problems": [
+            "lunghezza anomala (0.49×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s60",
+          "from": "C14_app500",
+          "problems": [
+            "lunghezza anomala (2.47×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s62",
+          "from": "C14_app502",
+          "problems": [
+            "lunghezza anomala (0.58×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s63",
+          "from": "C14_app509",
+          "problems": [
+            "lunghezza anomala (2.86×)",
+            "nome mancante: Justine"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s64",
+          "from": "C14_app513",
+          "problems": [
+            "lunghezza anomala (2.09×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s66",
+          "from": "C14_app534",
+          "problems": [
+            "nome mancante: Justine"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s69",
+          "from": null,
+          "problems": [
+            "virgolette non chiuse"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s70",
+          "from": "C14_app553",
+          "problems": [
+            "virgolette chiuse senza apertura",
+            "lunghezza anomala (0.33×)",
+            "nome mancante: Elizabeth"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s72",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (2.91×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s73",
+          "from": "C14_app568",
+          "problems": [
+            "virgolette chiuse senza apertura",
+            "lunghezza anomala (2.33×)",
+            "nome mancante: Elizabeth"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s75",
+          "from": "C14_app577",
+          "problems": [
+            "nome mancante: Justine"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s78",
+          "from": "C14_app594",
+          "problems": [
+            "nome mancante: Elizabeth"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s79",
+          "from": "C14_app606",
+          "problems": [
+            "lunghezza anomala (1.92×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s80",
+          "from": "C14_app608",
+          "problems": [
+            "lunghezza anomala (0.15×)",
+            "nome mancante: Justine"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s81",
+          "from": "C14_app616",
+          "problems": [
+            "virgolette non chiuse",
+            "nome mancante: Elizabeth"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s82",
+          "from": "C14_app623",
+          "problems": [
+            "virgolette chiuse senza apertura",
+            "lunghezza anomala (6.00×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s83",
+          "from": "C14_app624",
+          "problems": [
+            "nome mancante: Justine"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s87",
+          "from": "C14_app645",
+          "problems": [
+            "lunghezza anomala (4.20×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s88",
+          "from": "C14_app647",
+          "problems": [
+            "lunghezza anomala (1.99×)",
+            "nome mancante: Elizabeth"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s89",
+          "from": "C14_app655",
+          "problems": [
+            "virgolette non chiuse",
+            "lunghezza anomala (0.29×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s90",
+          "from": "C14_app661",
+          "problems": [
+            "nome mancante: Justine"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s93",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (3.86×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s95",
+          "from": "C14_app690",
+          "problems": [
+            "lunghezza anomala (0.18×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s96",
+          "from": "C14_app694",
+          "problems": [
+            "virgolette chiuse senza apertura"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s97",
+          "from": null,
+          "problems": [
+            "virgolette non chiuse",
+            "lunghezza anomala (19.13×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s98",
+          "from": "C14_app700",
+          "problems": [
+            "lunghezza anomala (0.59×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s99",
+          "from": "C14_app706",
+          "problems": [
+            "lunghezza anomala (0.45×)",
+            "nome mancante: Justine"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s100",
+          "from": "C14_app727",
+          "problems": [
+            "nome mancante: William"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s101",
+          "from": "C14_app731",
+          "problems": [
+            "lunghezza anomala (0.45×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s102",
+          "from": "C14_app737",
+          "problems": [
+            "nome mancante: Justine"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s103",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (7.90×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s104",
+          "from": "C14_app742",
+          "problems": [
+            "virgolette chiuse senza apertura",
+            "lunghezza anomala (2.86×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s105",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (11.25×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s106",
+          "from": "C14_app747",
+          "problems": [
+            "lunghezza anomala (0.29×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s107",
+          "from": "C14_app751",
+          "problems": [
+            "lunghezza anomala (0.36×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s108",
+          "from": "C14_app754",
+          "problems": [
+            "lunghezza anomala (1.78×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s109",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (16.29×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s110",
+          "from": "C14_app755",
+          "problems": [
+            "lunghezza anomala (0.33×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s111",
+          "from": "C14_app836",
+          "problems": [
+            "lunghezza anomala (4.44×)",
+            "nome mancante: Justine"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s112",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (0.40×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s113",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (2.34×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s114",
+          "from": null,
+          "problems": [
+            "virgolette non chiuse",
+            "lunghezza anomala (0.16×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s116",
+          "from": "C14_app851",
+          "problems": [
+            "lunghezza anomala (0.50×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s117",
+          "from": null,
+          "problems": [
+            "virgolette chiuse senza apertura",
+            "lunghezza anomala (20.75×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s118",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (3.04×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s119",
+          "from": "C14_app855",
+          "problems": [
+            "lunghezza anomala (0.47×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s121",
+          "from": "C14_app871",
+          "problems": [
+            "lunghezza anomala (12.63×)",
+            "nome mancante: Justine"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s123",
+          "from": "C14_app885",
+          "problems": [
+            "lunghezza anomala (5.26×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s124",
+          "from": "C14_app888",
+          "problems": [
+            "lunghezza anomala (0.56×)",
+            "nome mancante: Justine",
+            "nome mancante: Elizabeth"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s125",
+          "from": "C14_app895",
+          "problems": [
+            "lunghezza anomala (4.37×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s126",
+          "from": "C14_app897",
+          "problems": [
+            "virgolette non chiuse",
+            "lunghezza anomala (2.69×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s127",
+          "from": "C14_app902",
+          "problems": [
+            "virgolette chiuse senza apertura"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s128",
+          "from": "C14_app904",
+          "problems": [
+            "lunghezza anomala (0.17×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s129",
+          "from": "C14_app912",
+          "problems": [
+            "lunghezza anomala (2.37×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s132",
+          "from": "C14_app925",
+          "problems": [
+            "lunghezza anomala (0.57×)",
+            "nome mancante: Elizabeth"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s133",
+          "from": "C14_app945",
+          "problems": [
+            "lunghezza anomala (0.35×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s134",
+          "from": "C14_app951",
+          "problems": [
+            "nome mancante: Justine"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s135",
+          "from": "C14_app961",
+          "problems": [
+            "lunghezza anomala (0.30×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s136",
+          "from": "C14_app969",
+          "problems": [
+            "nome mancante: Justine"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s137",
+          "from": "C14_app977",
+          "problems": [
+            "lunghezza anomala (0.28×)",
+            "nome mancante: Elizabeth"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s138",
+          "from": "C14_app986",
+          "problems": [
+            "lunghezza anomala (2.42×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s139",
+          "from": "C14_app993",
+          "problems": [
+            "lunghezza anomala (18.39×)",
+            "nome mancante: Justine"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s140",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (1.77×)",
+            "nome mancante: Elizabeth"
+          ]
+        }
+      ]
+    },
+    "C15": {
+      "blocks": 96,
+      "translated": 90,
+      "issues": [
+        {
+          "witness": "1831",
+          "id": "s65",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (0.56×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s67",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (3.29×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s68",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (1.62×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s69",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (0.24×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s70",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (0.25×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s71",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (1.82×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s74",
+          "from": "C15_app460",
+          "problems": [
+            "lunghezza anomala (2.93×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s76",
+          "from": "C15_app495",
+          "problems": [
+            "lunghezza anomala (2.40×)",
+            "nome mancante: Justine"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s78",
+          "from": "C15_app534",
+          "problems": [
+            "lunghezza anomala (0.54×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s79",
+          "from": "C15_app550",
+          "problems": [
+            "lunghezza anomala (2.33×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s81",
+          "from": "C15_app566",
+          "problems": [
+            "lunghezza anomala (0.21×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s83",
+          "from": "C15_app591",
+          "problems": [
+            "lunghezza anomala (2.36×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s87",
+          "from": "C15_app616",
+          "problems": [
+            "nome mancante: Mont Blanc"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s90",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (2.71×)"
+          ]
+        }
+      ]
+    },
+    "C16": {
+      "blocks": 117,
+      "translated": 102,
+      "issues": [
+        {
+          "witness": "1831",
+          "id": "s41",
+          "from": "C16_app332",
+          "problems": [
+            "lunghezza anomala (0.44×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s42",
+          "from": "C16_app343",
+          "problems": [
+            "virgolette non chiuse"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s44",
+          "from": "C16_app369",
+          "problems": [
+            "lunghezza anomala (0.24×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s45",
+          "from": "C16_app379",
+          "problems": [
+            "lunghezza anomala (0.32×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s46",
+          "from": "C16_app384",
+          "problems": [
+            "lunghezza anomala (0.57×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s47",
+          "from": "C16_app390",
+          "problems": [
+            "virgolette chiuse senza apertura"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s50",
+          "from": "C16_app430",
+          "problems": [
+            "lunghezza anomala (3.41×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s51",
+          "from": "C16_app436",
+          "problems": [
+            "lunghezza anomala (0.38×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s52",
+          "from": "C16_app447",
+          "problems": [
+            "virgolette non chiuse",
+            "lunghezza anomala (0.08×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s53",
+          "from": "C16_app459",
+          "problems": [
+            "lunghezza anomala (3.96×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s54",
+          "from": "C16_app462",
+          "problems": [
+            "lunghezza anomala (2.26×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s56",
+          "from": "C16_app466",
+          "problems": [
+            "lunghezza anomala (0.60×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s57",
+          "from": "C16_app487",
+          "problems": [
+            "lunghezza anomala (0.54×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s60",
+          "from": "C16_app507",
+          "problems": [
+            "lunghezza anomala (4.83×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s61",
+          "from": "C16_app513",
+          "problems": [
+            "lunghezza anomala (9.22×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s63",
+          "from": "C16_app519",
+          "problems": [
+            "virgolette chiuse senza apertura"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s64",
+          "from": "C16_app527",
+          "problems": [
+            "virgolette non chiuse",
+            "lunghezza anomala (0.10×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s65",
+          "from": "C16_app537",
+          "problems": [
+            "lunghezza anomala (0.15×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s67",
+          "from": "C16_app546",
+          "problems": [
+            "virgolette chiuse senza apertura"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s68",
+          "from": "C16_app564",
+          "problems": [
+            "virgolette non chiuse",
+            "lunghezza anomala (0.16×)",
+            "nome mancante: Frankenstein"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s70",
+          "from": "C16_app591",
+          "problems": [
+            "lunghezza anomala (1.79×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s71",
+          "from": "C16_app599",
+          "problems": [
+            "lunghezza anomala (2.58×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s73",
+          "from": "C16_app605",
+          "problems": [
+            "lunghezza anomala (15.50×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s74",
+          "from": "C16_app607",
+          "problems": [
+            "lunghezza anomala (3.85×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s75",
+          "from": "C16_app608",
+          "problems": [
+            "lunghezza anomala (1.85×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s77",
+          "from": "C16_app619",
+          "problems": [
+            "lunghezza anomala (1.71×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s78",
+          "from": "C16_app623",
+          "problems": [
+            "lunghezza anomala (0.47×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s79",
+          "from": "C16_app629",
+          "problems": [
+            "lunghezza anomala (1.72×)",
+            "nome mancante: Frankenstein"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s80",
+          "from": "C16_app640",
+          "problems": [
+            "lunghezza anomala (0.40×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s81",
+          "from": "C16_app651",
+          "problems": [
+            "lunghezza anomala (2.02×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s82",
+          "from": "C16_app657",
+          "problems": [
+            "lunghezza anomala (0.09×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s83",
+          "from": "C16_app667",
+          "problems": [
+            "lunghezza anomala (1.62×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s84",
+          "from": "C16_app674",
+          "problems": [
+            "lunghezza anomala (0.21×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s85",
+          "from": "C16_app684",
+          "problems": [
+            "lunghezza anomala (2.65×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s87",
+          "from": "C16_app692",
+          "problems": [
+            "virgolette chiuse senza apertura",
+            "lunghezza anomala (2.23×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s88",
+          "from": "C16_app696",
+          "problems": [
+            "virgolette non chiuse"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s90",
+          "from": "C16_app710",
+          "problems": [
+            "lunghezza anomala (0.50×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s91",
+          "from": "C16_app719",
+          "problems": [
+            "lunghezza anomala (12.33×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s93",
+          "from": "C16_app732",
+          "problems": [
+            "virgolette chiuse senza apertura",
+            "lunghezza anomala (7.19×)",
+            "nome mancante: Frankenstein"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s95",
+          "from": "C16_app745",
+          "problems": [
+            "lunghezza anomala (4.03×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s98",
+          "from": "C16_app765",
+          "problems": [
+            "lunghezza anomala (2.66×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s101",
+          "from": "C16_app773",
+          "problems": [
+            "lunghezza anomala (2.23×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s102",
+          "from": "C16_app777",
+          "problems": [
+            "lunghezza anomala (2.37×)"
+          ]
+        }
+      ]
+    },
+    "C17": {
+      "blocks": 112,
+      "translated": 99,
+      "issues": [
+        {
+          "witness": "1831",
+          "id": "s13",
+          "from": "C17_app112",
+          "problems": [
+            "lunghezza anomala (0.43×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s14",
+          "from": "C17_app123",
+          "problems": [
+            "lunghezza anomala (0.08×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s15",
+          "from": "C17_app133",
+          "problems": [
+            "lunghezza anomala (0.52×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s17",
+          "from": "C17_app140",
+          "problems": [
+            "lunghezza anomala (9.15×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s18",
+          "from": "C17_app142",
+          "problems": [
+            "lunghezza anomala (2.10×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s19",
+          "from": "C17_app144",
+          "problems": [
+            "lunghezza anomala (2.89×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s20",
+          "from": "C17_app148",
+          "problems": [
+            "virgolette non chiuse"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s21",
+          "from": "C17_app157",
+          "problems": [
+            "lunghezza anomala (2.43×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s26",
+          "from": "C17_app203",
+          "problems": [
+            "virgolette non chiuse"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s28",
+          "from": "C17_app220",
+          "problems": [
+            "lunghezza anomala (0.50×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s31",
+          "from": "C17_app250",
+          "problems": [
+            "lunghezza anomala (0.40×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s35",
+          "from": "C17_app286",
+          "problems": [
+            "lunghezza anomala (1.91×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s36",
+          "from": "C17_app290",
+          "problems": [
+            "virgolette non chiuse",
+            "lunghezza anomala (1.74×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s37",
+          "from": "C17_app292",
+          "problems": [
+            "lunghezza anomala (2.38×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s38",
+          "from": "C17_app296",
+          "problems": [
+            "lunghezza anomala (1.76×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s39",
+          "from": "C17_app300",
+          "problems": [
+            "lunghezza anomala (2.80×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s40",
+          "from": "C17_app307",
+          "problems": [
+            "lunghezza anomala (0.41×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s41",
+          "from": "C17_app324",
+          "problems": [
+            "lunghezza anomala (1.79×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s42",
+          "from": "C17_app330",
+          "problems": [
+            "virgolette non chiuse"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s44",
+          "from": "C17_app351",
+          "problems": [
+            "lunghezza anomala (0.49×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s48",
+          "from": "C17_app388",
+          "problems": [
+            "lunghezza anomala (2.99×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s50",
+          "from": "C17_app398",
+          "problems": [
+            "lunghezza anomala (0.48×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s51",
+          "from": "C17_app406",
+          "problems": [
+            "virgolette non chiuse",
+            "lunghezza anomala (2.34×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s52",
+          "from": "C17_app416",
+          "problems": [
+            "lunghezza anomala (0.58×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s53",
+          "from": "C17_app429",
+          "problems": [
+            "lunghezza anomala (1.66×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s56",
+          "from": "C17_app456",
+          "problems": [
+            "lunghezza anomala (2.04×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s57",
+          "from": "C17_app460",
+          "problems": [
+            "lunghezza anomala (3.12×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s58",
+          "from": "C17_app463",
+          "problems": [
+            "lunghezza anomala (2.77×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s59",
+          "from": "C17_app469",
+          "problems": [
+            "virgolette non chiuse"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s60",
+          "from": "C17_app481",
+          "problems": [
+            "virgolette non chiuse",
+            "lunghezza anomala (1.69×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s61",
+          "from": "C17_app485",
+          "problems": [
+            "lunghezza anomala (0.53×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s62",
+          "from": "C17_app506",
+          "problems": [
+            "lunghezza anomala (1.91×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s63",
+          "from": "C17_app515",
+          "problems": [
+            "virgolette non chiuse",
+            "lunghezza anomala (3.21×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s66",
+          "from": "C17_app554",
+          "problems": [
+            "virgolette non chiuse"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s70",
+          "from": "C17_app602",
+          "problems": [
+            "lunghezza anomala (1.96×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s74",
+          "from": "C17_app639",
+          "problems": [
+            "lunghezza anomala (0.29×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s77",
+          "from": "C17_app690",
+          "problems": [
+            "lunghezza anomala (0.56×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s80",
+          "from": "C17_app724",
+          "problems": [
+            "lunghezza anomala (2.23×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s81",
+          "from": "C17_app734",
+          "problems": [
+            "lunghezza anomala (0.55×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s83",
+          "from": "C17_app755",
+          "problems": [
+            "lunghezza anomala (1.80×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s84",
+          "from": "C17_app766",
+          "problems": [
+            "lunghezza anomala (2.56×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s85",
+          "from": "C17_app775",
+          "problems": [
+            "virgolette non chiuse",
+            "lunghezza anomala (0.60×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s86",
+          "from": "C17_app783",
+          "problems": [
+            "inglese residuo: and",
+            "lunghezza anomala (2.33×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s87",
+          "from": "C17_app792",
+          "problems": [
+            "inglese residuo: and",
+            "lunghezza anomala (2.94×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s90",
+          "from": "C17_app823",
+          "problems": [
+            "virgolette non chiuse"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s91",
+          "from": "C17_app829",
+          "problems": [
+            "lunghezza anomala (0.32×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s93",
+          "from": "C17_app848",
+          "problems": [
+            "lunghezza anomala (0.31×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s94",
+          "from": "C17_app872",
+          "problems": [
+            "lunghezza anomala (3.46×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s96",
+          "from": "C17_app892",
+          "problems": [
+            "virgolette non chiuse"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s98",
+          "from": "C17_app938",
+          "problems": [
+            "lunghezza anomala (3.95×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s99",
+          "from": "C17_app947",
+          "problems": [
+            "virgolette non chiuse",
+            "lunghezza anomala (0.47×)"
+          ]
+        }
+      ]
+    },
+    "C18": {
+      "blocks": 89,
+      "translated": 70,
+      "issues": [
+        {
+          "witness": "1831",
+          "id": "s8",
+          "from": "C18_app51",
+          "problems": [
+            "lunghezza anomala (2.79×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s9",
+          "from": "C18_app56",
+          "problems": [
+            "lunghezza anomala (2.16×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s10",
+          "from": "C18_app59",
+          "problems": [
+            "lunghezza anomala (1.77×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s11",
+          "from": "C18_app69",
+          "problems": [
+            "virgolette non chiuse",
+            "lunghezza anomala (0.44×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s12",
+          "from": "C18_app77",
+          "problems": [
+            "lunghezza anomala (2.09×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s13",
+          "from": "C18_app82",
+          "problems": [
+            "lunghezza anomala (2.67×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s14",
+          "from": "C18_app88",
+          "problems": [
+            "lunghezza anomala (3.90×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s15",
+          "from": "C18_app94",
+          "problems": [
+            "virgolette non chiuse",
+            "lunghezza anomala (2.40×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s17",
+          "from": "C18_app105",
+          "problems": [
+            "inglese residuo: and",
+            "lunghezza anomala (3.17×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s18",
+          "from": "C18_app107",
+          "problems": [
+            "virgolette non chiuse",
+            "lunghezza anomala (0.19×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s19",
+          "from": "C18_app136",
+          "problems": [
+            "lunghezza anomala (5.30×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s20",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (4.90×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s22",
+          "from": "C18_app148",
+          "problems": [
+            "lunghezza anomala (0.33×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s26",
+          "from": "C18_app192",
+          "problems": [
+            "lunghezza anomala (0.41×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s28",
+          "from": "C18_app211",
+          "problems": [
+            "lunghezza anomala (0.51×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s30",
+          "from": "C18_app237",
+          "problems": [
+            "virgolette non chiuse",
+            "lunghezza anomala (0.38×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s32",
+          "from": "C18_app257",
+          "problems": [
+            "lunghezza anomala (3.69×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s35",
+          "from": "C18_app273",
+          "problems": [
+            "lunghezza anomala (2.69×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s36",
+          "from": "C18_app279",
+          "problems": [
+            "lunghezza anomala (0.39×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s38",
+          "from": "C18_app296",
+          "problems": [
+            "lunghezza anomala (0.47×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s39",
+          "from": "C18_app312",
+          "problems": [
+            "virgolette non chiuse",
+            "lunghezza anomala (2.34×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s41",
+          "from": "C18_app323",
+          "problems": [
+            "lunghezza anomala (3.43×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s44",
+          "from": "C18_app349",
+          "problems": [
+            "lunghezza anomala (4.60×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s46",
+          "from": "C18_app362",
+          "problems": [
+            "lunghezza anomala (2.80×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s47",
+          "from": "C18_app370",
+          "problems": [
+            "virgolette non chiuse"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s48",
+          "from": "C18_app380",
+          "problems": [
+            "lunghezza anomala (2.50×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s49",
+          "from": "C18_app387",
+          "problems": [
+            "lunghezza anomala (0.02×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s50",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (3.04×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s51",
+          "from": "C18_app403",
+          "problems": [
+            "virgolette non chiuse"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s55",
+          "from": "C18_app431",
+          "problems": [
+            "virgolette non chiuse",
+            "lunghezza anomala (0.19×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s60",
+          "from": null,
+          "problems": [
+            "virgolette non chiuse",
+            "lunghezza anomala (0.44×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s62",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (0.54×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s63",
+          "from": null,
+          "problems": [
+            "lunghezza anomala (17.60×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s66",
+          "from": "C18_app482",
+          "problems": [
+            "virgolette non chiuse"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s70",
+          "from": null,
+          "problems": [
+            "virgolette chiuse senza apertura",
+            "lunghezza anomala (1.78×)"
+          ]
+        }
+      ]
+    },
+    "C19": {
+      "blocks": 79,
+      "translated": 79,
+      "issues": []
+    },
+    "C20": {
+      "blocks": 65,
+      "translated": 65,
+      "issues": []
+    },
+    "C21": {
+      "blocks": 145,
+      "translated": 143,
+      "issues": [
+        {
+          "witness": "1831",
+          "id": "s9",
+          "from": "C21_app51",
+          "problems": [
+            "nome mancante: Paradise Lost"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s37",
+          "from": "C21_app290",
+          "problems": [
+            "nome mancante: Paradise Lost"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s114",
+          "from": "C21_app889",
+          "problems": [
+            "virgolette non chiuse",
+            "lunghezza anomala (0.46×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s115",
+          "from": "C21_app900",
+          "problems": [
+            "lunghezza anomala (2.50×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s116",
+          "from": "C21_app908",
+          "problems": [
+            "lunghezza anomala (0.30×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s117",
+          "from": "C21_app915",
+          "problems": [
+            "virgolette non chiuse",
+            "lunghezza anomala (0.11×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s118",
+          "from": "C21_app927",
+          "problems": [
+            "lunghezza anomala (4.58×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s119",
+          "from": "C21_app931",
+          "problems": [
+            "lunghezza anomala (7.06×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s121",
+          "from": "C21_app941",
+          "problems": [
+            "virgolette non chiuse",
+            "lunghezza anomala (0.14×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s122",
+          "from": "C21_app949",
+          "problems": [
+            "lunghezza anomala (0.46×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s123",
+          "from": "C21_app959",
+          "problems": [
+            "lunghezza anomala (9.44×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s124",
+          "from": "C21_app961",
+          "problems": [
+            "virgolette non chiuse",
+            "lunghezza anomala (3.57×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s126",
+          "from": "C21_app972",
+          "problems": [
+            "lunghezza anomala (0.47×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s127",
+          "from": "C21_app986",
+          "problems": [
+            "lunghezza anomala (1.63×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s129",
+          "from": "C21_app1000",
+          "problems": [
+            "virgolette non chiuse",
+            "lunghezza anomala (0.05×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s130",
+          "from": "C21_app1008",
+          "problems": [
+            "lunghezza anomala (1.91×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s131",
+          "from": "C21_app1013",
+          "problems": [
+            "lunghezza anomala (16.00×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s132",
+          "from": "C21_app1015",
+          "problems": [
+            "lunghezza anomala (0.60×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s133",
+          "from": "C21_app1023",
+          "problems": [
+            "virgolette non chiuse"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s135",
+          "from": "C21_app1034",
+          "problems": [
+            "virgolette chiuse senza apertura",
+            "lunghezza anomala (0.36×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s136",
+          "from": "C21_app1045",
+          "problems": [
+            "virgolette non chiuse"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s137",
+          "from": "C21_app1047",
+          "problems": [
+            "virgolette non chiuse",
+            "lunghezza anomala (1.98×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s140",
+          "from": "C21_app1067",
+          "problems": [
+            "lunghezza anomala (2.94×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s141",
+          "from": "C21_app1073",
+          "problems": [
+            "nome mancante: Safie"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s142",
+          "from": "C21_app1077",
+          "problems": [
+            "lunghezza anomala (0.39×)"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s143",
+          "from": "C21_app1093",
+          "problems": [
+            "lunghezza anomala (2.30×)"
+          ]
+        }
+      ]
+    },
+    "C22": {
+      "blocks": 141,
+      "translated": 0,
+      "issues": []
+    },
+    "C23": {
+      "blocks": 85,
+      "translated": 0,
+      "issues": []
+    },
+    "C24": {
+      "blocks": 113,
+      "translated": 0,
+      "issues": []
+    },
+    "C25": {
+      "blocks": 114,
+      "translated": 0,
+      "issues": []
+    },
+    "C26": {
+      "blocks": 147,
+      "translated": 0,
+      "issues": []
+    },
+    "C27": {
+      "blocks": 152,
+      "translated": 0,
+      "issues": []
+    },
+    "C28": {
+      "blocks": 34,
+      "translated": 0,
+      "issues": []
+    },
+    "C29": {
+      "blocks": 111,
+      "translated": 0,
+      "issues": []
+    },
+    "C30": {
+      "blocks": 102,
+      "translated": 0,
+      "issues": []
+    },
+    "C31": {
+      "blocks": 114,
+      "translated": 0,
+      "issues": []
+    },
+    "C32": {
+      "blocks": 51,
+      "translated": 0,
+      "issues": []
+    },
+    "C33": {
+      "blocks": 214,
+      "translated": 0,
+      "issues": []
+    }
+  },
+  "totals": {
+    "blocks": 3404,
+    "translated": 1848,
+    "flagged": 585
+  }
+}

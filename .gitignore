@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.cache/
+fv-app/public/data/
+*.log
+i18n/_source/
+i18n/_cache/
+i18n/_draft/
+
+i18n/_source_*/
+shots/

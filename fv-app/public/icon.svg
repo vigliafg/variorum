@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Frankenstein Variorum">
+  <rect width="512" height="512" rx="72" fill="#fdfcf9"/>
+  <rect x="24" y="24" width="464" height="464" rx="56" fill="none" stroke="#e3ded4" stroke-width="6"/>
+  <text x="256" y="232" text-anchor="middle" font-family="Georgia, serif" font-size="150" fill="#1b1a18">FV</text>
+  <g fill="#7a2e1d">
+    <rect x="132" y="292" width="40" height="26" opacity="0.25"/>
+    <rect x="184" y="292" width="52" height="26" opacity="0.45"/>
+    <rect x="248" y="292" width="34" height="26" opacity="0.7"/>
+    <rect x="294" y="292" width="86" height="26" opacity="0.4"/>
+  </g>
+  <text x="256" y="372" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="#6b6760">1816 · 1818 · 1823 · 1831</text>
+</svg>

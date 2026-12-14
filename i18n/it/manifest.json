@@ -1,0 +1,12 @@
+{
+  "id": "it-x",
+  "lang": "it",
+  "base": "1831",
+  "label": "Italiano",
+  "method": "machine",
+  "translator": "anthropic/claude-opus-5",
+  "reviewedBy": null,
+  "licence": "CC BY 4.0",
+  "revision": "2026-12-14",
+  "note": "Bozza automatica del capitolo I, non revisionata da una persona. Gli altri capitoli mancano."
+}

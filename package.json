@@ -1,0 +1,16 @@
+{
+  "name": "variorum",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "data": "node fv-app-data/src/build.mjs",
+    "data:c07": "node fv-app-data/src/build.mjs --chunk C07",
+    "extract": "node fv-app-data/src/extract.mjs",
+    "lint": "node fv-app-data/src/lint.mjs",
+    "translate": "node fv-app-data/src/translate.mjs",
+    "dev": "npm --prefix fv-app run dev",
+    "build": "npm run data && npm --prefix fv-app run build",
+    "typecheck": "npm --prefix fv-app run typecheck"
+  }
+}

@@ -1,0 +1,1026 @@
+{
+ "model": "anthropic/claude-opus-5",
+ "translatedAt": "2026-12-14T11:46:57.852Z",
+ "witnesses": {
+  "1831": [
+   {
+    "id": "s1",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "INTRODUZIONE.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s2",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Gli Editori delle Standard Novels, scegliendo «Frankenstein» per uno dei volumi della loro collana, manifestarono il desiderio che io fornissi loro qualche ragguaglio intorno all'origine del racconto.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s3",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Tanto più volentieri acconsento, in quanto darò così una risposta generale alla domanda che tanto di frequente mi viene rivolta: «Come mai io, allora una giovinetta, giunsi a concepire e a svolgere un'idea così orribile?»",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s4",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "È vero che molto mi ripugna il mettermi innanzi in istampa; ma poiché il mio ragguaglio comparirà soltanto quale appendice a una precedente produzione, e poiché sarà circoscritto a quegli argomenti che hanno attinenza unicamente con la mia attività di scrittrice, difficilmente posso accusarmi di un'intrusione personale.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s5",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Non è cosa singolare che, figlia come sono di due persone di cospicua celebrità letteraria, io abbia assai per tempo pensato di scrivere.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s6",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Fanciulla, scribacchiavo; e il mio passatempo prediletto, nelle ore concessemi di ricreazione, era di “scrivere storie.”",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s7",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Pure avevo un piacere più caro di questo, ed era il fabbricare castelli in aria—l'abbandonarmi a sogni ad occhi aperti—il seguire quelle sequele di pensieri che avevano per soggetto la formazione di una successione di avvenimenti immaginari.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s8",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "I miei sogni erano ad un tempo più fantastici e più gradevoli dei miei scritti.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s9",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "In questi ultimi ero una pedissequa imitatrice—facevo piuttosto quello che altri avevano fatto, che non registrare i suggerimenti della mia propria mente.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s10",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Ciò che scrivevo era destinato almeno ad un altro occhio—la compagna e amica della mia fanciullezza; ma i miei sogni erano tutti miei; a nessuno ne rendevo conto; erano il mio rifugio quando ero contrariata—il mio più caro piacere quando ero libera.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s11",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Da fanciulla vissi per lo più in campagna, e trascorsi un tempo considerevole in Scozia.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s12",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Facevo di tanto in tanto qualche visita alle contrade più pittoresche; ma la mia dimora abituale era sulle spoglie e tetre rive settentrionali del Tay, presso Dundee.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s13",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Spoglie e tetre le chiamo ora, volgendomi indietro; tali non erano allora per me.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s14",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Erano il nido della libertà, e la regione amena dove, inosservata, potevo intrattenermi con le creature della mia fantasia.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s15",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Scrivevo, in quel tempo—ma in uno stile quanto mai comune.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s16",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Fu sotto gli alberi dei terreni appartenenti alla nostra casa, o sui fianchi desolati dei monti privi di boschi lì presso, che le mie vere composizioni, i voli aerei della mia immaginazione, nacquero e furono nutriti.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s17",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Non facevo di me stessa l'eroina dei miei racconti.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s18",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "La vita mi appariva, per quanto riguardava la mia persona, una faccenda troppo comune.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s19",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Non riuscivo a raffigurarmi che romanzeschi dolori o eventi meravigliosi sarebbero mai toccati a me in sorte; ma non ero confinata nella mia propria identità, e potevo popolare le ore di creazioni per me assai più interessanti, a quell'età, delle mie stesse sensazioni.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s20",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Dopo di allora la mia vita divenne più affaccendata, e la realtà prese il posto della finzione.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s21",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Mio marito, tuttavia, fu fin da principio assai desideroso che io mi mostrassi degna della mia stirpe, e che iscrivessi il mio nome nella pagina della fama.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s22",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Egli di continuo mi spronava a conquistarmi una reputazione letteraria, alla quale anch'io allora tenevo, benché in seguito sia divenuta infinitamente indifferente ad essa.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s23",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "In quel tempo egli desiderava che io scrivessi, non tanto nell'idea che potessi produrre alcunché degno di nota, quanto perché potesse giudicare egli stesso fino a qual punto io racchiudessi la promessa di cose migliori per l'avvenire.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s24",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Pure, io non facevo nulla.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s25",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "I viaggi, e le cure di una famiglia, occupavano il mio tempo; e lo studio, nella forma della lettura, o del perfezionare le mie idee in colloquio con la sua mente di gran lunga più coltivata, fu tutta l'occupazione letteraria che impegnò la mia attenzione.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s26",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Nell'estate del 1816 visitammo la Svizzera, e divenimmo vicini di Lord Byron.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s27",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Dapprima trascorremmo le nostre ore piacevoli sul lago, o errando lungo le sue rive; e Lord Byron, che stava scrivendo il terzo canto del Childe Harold, fu il solo fra noi che affidasse i propri pensieri alla carta.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s28",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Questi, via via che egli ce li recava, rivestiti di tutta la luce e l'armonia della poesia, parevano improntare di divinità le glorie del cielo e della terra, i cui influssi godevamo insieme a lui.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s29",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Ma l'estate si rivelò piovosa e inclemente, e la pioggia incessante spesso ci costrinse per giorni in casa.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s30",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Alcuni volumi di storie di fantasmi, tradotti dal tedesco in francese, ci capitarono tra le mani.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s31",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Vi era la Storia dell'Amante Incostante, il quale, quando credeva di stringere a sé la sposa cui aveva giurato i suoi voti, si ritrovò fra le braccia del pallido spettro di colei che aveva abbandonato.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s32",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Vi era il racconto del peccaminoso capostipite della sua stirpe, la cui misera condanna era di deporre il bacio della morte su tutti i figli minori della sua casa votata al fato, proprio quando giungevano all'età delle promesse.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s33",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "La sua forma gigantesca e ombrosa, rivestita come lo spettro nell'Amleto d'una completa armatura, ma con la visiera alzata, si vedeva a mezzanotte, ai raggi incostanti della luna, avanzare lentamente lungo il tetro viale.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s34",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "La figura si perdeva sotto l'ombra delle mura del castello; ma presto un cancello si schiudeva, si udiva un passo, la porta della camera si apriva, ed egli avanzava verso il giaciglio dei fiorenti giovinetti, cullati in un sonno salubre.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s35",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Un dolore eterno gli sedeva in volto mentre si chinava e baciava la fronte dei fanciulli, i quali da quell'ora appassivano come fiori recisi sullo stelo.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s36",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Non ho più riveduto queste storie da allora; ma i loro casi sono tanto freschi nella mia mente come se le avessi lette ieri.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s37",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "«Scriveremo ciascuno un racconto di fantasmi», disse Lord Byron; e la sua proposta fu accolta.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s38",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Eravamo in quattro.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s39",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Il nobile autore cominciò un racconto, un frammento del quale stampò in appendice al suo poema di Mazeppa.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s40",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Shelley, più incline a incarnare idee e sentimenti nello splendore di immagini luminose, e nella musica del verso più melodioso che adorni la nostra lingua, che non a inventare il congegno di una storia, ne iniziò uno fondato sulle esperienze dei suoi primi anni.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s41",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Il povero Polidori ebbe una qualche idea terribile intorno a una dama dalla testa di teschio, così punita per aver spiato attraverso il buco di una serratura—che cosa avesse veduto non rammento—qualcosa di assai sconveniente e scandaloso, s’intende; ma quando ella fu ridotta in condizione peggiore di quella del famoso Tom di Coventry, egli non seppe più che farsene, e fu costretto a spedirla alla tomba dei Capuleti, l’unico luogo che le si confacesse.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s42",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Anche gli illustri poeti, infastiditi dalla piattezza della prosa, abbandonarono ben presto il loro compito poco congeniale.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s43",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Mi diedi d'attorno per immaginare una storia,— una storia che gareggiasse con quelle che ci avevano spronati a tale impresa.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s44",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Una che parlasse alle misteriose paure della nostra natura, e destasse un raccapricciante orrore — una tale da far sì che il lettore temesse di volgersi intorno, da gelare il sangue, e da affrettare i battiti del cuore.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s45",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Se non avessi conseguito tali effetti, la mia storia di fantasmi sarebbe stata indegna del suo nome.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s46",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Pensai e meditai — invano.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s47",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Sentivo quella vuota incapacità d'inventare che è la massima miseria dell'arte dello scrivere, allorché un ottuso Nulla risponde alle nostre ansiose invocazioni.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s48",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Avete pensato a una storia?",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s49",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Mi si domandava ogni mattina, e ogni mattina ero costretta a rispondere con un mortificante diniego.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s50",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Ogni cosa deve avere un principio, per dirla alla maniera di Sancio; e quel principio deve essere congiunto a qualcosa che lo precedette.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s51",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Gli Indù assegnano al mondo un elefante che lo sostenga, ma fanno posare l'elefante sopra una testuggine.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s52",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "L'invenzione, bisogna umilmente ammetterlo, non consiste nel creare dal vuoto, bensì dal caos; i materiali devono, in primo luogo, essere forniti: essa può dar forma a sostanze oscure e informi, ma non può trarre all'essere la sostanza medesima.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s53",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "In ogni faccenda di scoperta e d'invenzione, anche in quelle che appartengono all'immaginazione, ci torna del continuo alla mente la storia di Colombo e del suo uovo.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s54",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "L'invenzione consiste nella capacità di cogliere le possibilità di un soggetto, e nel potere di modellare e foggiare le idee che gli vengono suggerite.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s55",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Molti e lunghi furono i colloqui tra Lord Byron e Shelley, dei quali io ero ascoltatrice devota ma quasi sempre silenziosa.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s56",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Durante uno di questi si discussero varie dottrine filosofiche, e fra le altre la natura del principio vitale, e se vi fosse qualche probabilità che esso venisse mai scoperto e comunicato.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s57",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Parlarono degli esperimenti del dottor",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s58",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Darwin (non parlo di ciò che il Dottore fece realmente, o disse di aver fatto, ma, come più conforme al mio scopo, di ciò che allora si diceva essere stato da lui compiuto), il quale conservò un pezzo di vermicello in una teca di vetro, finché per qualche straordinario mezzo esso prese a muoversi di moto volontario.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s59",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Non così, dopo tutto, sarebbe stata data la vita.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s60",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Forse un cadavere potrebbe essere rianimato; il galvanismo aveva dato indizio di simili cose: forse le parti componenti di una creatura potrebbero essere fabbricate, riunite insieme, e dotate di calore vitale.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s61",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "La notte declinò su questi discorsi, e persino l'ora degli incantesimi era trascorsa, prima che ci ritirassimo a riposare.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s62",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Quando posai il capo sul guanciale, non dormii, né si sarebbe potuto dire che pensassi.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s63",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "La mia immaginazione, non invocata, mi possedette e mi guidò, dotando le immagini che si levavano l'una dopo l'altra nella mia mente di una vividezza di gran lunga superiore ai consueti confini del fantasticare.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s64",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Vidi — con gli occhi chiusi, ma con acuta visione interiore, — vidi il pallido studioso di arti empie inginocchiato accanto alla cosa che aveva messo insieme.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s65",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Vidi l'orrendo fantasma di un uomo disteso, e poi, all'opera di qualche potente congegno, mostrare segni di vita, e agitarsi con un moto inquieto, semivitale.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s66",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Spaventoso doveva essere; poiché supremamente spaventoso sarebbe l'effetto di qualunque umano tentativo di scimmiottare il portentoso meccanismo del Creatore del mondo.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s67",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Il suo successo atterrirebbe l'artefice; egli fuggirebbe via dall'odiosa opera delle sue mani, colpito d'orrore.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s68",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Spererebbe che, lasciata a se stessa, la debole scintilla di vita da lui comunicata si spegnesse; che quella cosa, la quale aveva ricevuto un'animazione tanto imperfetta, ricadesse in materia morta; e potrebbe dormire nella fede che il silenzio della tomba estinguerebbe per sempre la transitoria esistenza dell'orrendo cadavere ch'egli aveva guardato come la culla della vita.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s69",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Egli dorme; ma viene destato; apre gli occhi; ecco, l'orribile cosa sta accanto al suo letto, scostando le cortine, e lo guarda con occhi gialli, acquosi, eppure indagatori.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s70",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Aprii i miei, atterrita.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s71",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "L'idea si impadronì talmente della mia mente, che un brivido di paura mi percorse, e desiderai scambiare la spettrale immagine della mia fantasia con le realtà che mi circondavano.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s72",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Le vedo ancora; la stanza stessa, il parquet scuro, le imposte chiuse, col chiaro di luna che a stento vi penetrava, e la consapevolezza che avevo che al di là vi erano il lago vitreo e le alte Alpi bianche.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s73",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Non potei così facilmente sbarazzarmi del mio orribile fantasma; esso continuava a ossessionarmi.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s74",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Dovevo cercare di pensare a qualcos'altro.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s75",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Tornai al mio racconto di fantasmi, — al mio noioso, sventurato racconto di fantasmi!",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s76",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Oh! se solo fossi riuscita a immaginarne uno che spaventasse il mio lettore come io stessa ero stata spaventata quella notte!",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s77",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Rapida come la luce, e come la luce confortante, fu l'idea che irruppe in me.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s78",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "«L'ho trovata!",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s79",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Ciò che ha terrificato me terrificherà gli altri; e non mi resta che descrivere lo spettro che aveva infestato il mio guanciale a mezzanotte».",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s80",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "L'indomani annunciai che avevo pensato una storia .",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s81",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Cominciai quel giorno con le parole: Era una tetra notte di novembre , non facendo altro che trascrivere i foschi terrori del mio sogno a occhi aperti.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s82",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Dapprima non pensai che a poche pagine — ad un breve racconto; ma Shelley mi esortò a svolgere l'idea più ampiamente.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s83",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Certo non dovetti a mio marito il suggerimento di un solo episodio, né quasi di una sola trama di sentimenti, eppure, senza il suo incitamento, essa non avrebbe mai assunto la forma nella quale fu presentata al mondo.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s84",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Da questa dichiarazione devo eccettuare la prefazione.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s85",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Per quanto io possa ricordare, essa fu interamente scritta da lui.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s86",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Aggiungerò una sola parola intorno alle modificazioni che ho apportato.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s87",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Esse riguardano principalmente lo stile.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s88",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Non ho mutato parte alcuna della storia, né ho introdotto idee o circostanze nuove.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s89",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Ho corretto la lingua là dove era tanto spoglia da nuocere all'interesse della narrazione; e tali mutamenti ricorrono quasi esclusivamente al principio del primo volume.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s90",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Dovunque essi sono interamente ristretti a quelle parti che non sono se non semplici appendici della storia, lasciandone intatti il nucleo e la sostanza.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s91",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "M.W.S.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s92",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Londra, 15 ottobre 1831.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s93",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "PREFAZIONE.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s94",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "L'EVENTO su cui questa finzione si fonda è stato supposto, dal Dott.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s95",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Darwin, e da alcuni degli scrittori di fisiologia della Germania, come non impossibile ad accadere.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s96",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Non si creda che io accordi il più remoto grado di seria fede a una simile immaginazione; eppure, assumendola a fondamento di un'opera di fantasia, non ho ritenuto di tessere semplicemente una serie di terrori soprannaturali.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s97",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "L'evento da cui dipende l'interesse della storia è esente dagli svantaggi di un mero racconto di spettri o di incantesimi.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s98",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Esso mi fu raccomandato dalla novità delle situazioni che sviluppa; e, per quanto impossibile come fatto fisico, offre all'immaginazione un punto di vista per la delineazione delle passioni umane più comprensivo e imperioso di qualunque altro che le ordinarie relazioni degli eventi reali possano fornire.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s99",
+    "unit": "introduction_preface",
+    "from": "C01_app3",
+    "to": "C01_app3",
+    "text": "Mi sono pertanto sforzato di serbare la verità dei principii elementari della natura umana, mentre non ho avuto scrupolo d'innovare nelle loro combinazioni.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s100",
+    "unit": "introduction_preface",
+    "from": "C01_app4",
+    "to": "C01_app14",
+    "text": "L'Iliade, la poesia tragica della Grecia,—Shakespeare, nella Tempesta e nel Sogno d'una notte di mezza estate,—e più specialmente Milton, nel Paradiso perduto, si conformano a questa regola; e il più umile romanziere, il quale cerchi di dare o di ricevere diletto dalle sue fatiche, può, senza presunzione, applicare alla narrativa in prosa una licenza, o piuttosto una regola, dall'adozione della quale sono risultate tante squisite combinazioni del sentimento umano nei più alti esemplari della poesia.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s101",
+    "unit": "introduction_preface",
+    "from": "C01_app14",
+    "to": "C01_app14",
+    "text": "La circostanza su cui si fonda la mia storia mi fu suggerita in una conversazione occasionale.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s102",
+    "unit": "introduction_preface",
+    "from": "C01_app15",
+    "to": "C01_app16",
+    "text": "Fu cominciata in parte come fonte di svago, e in parte come espediente per esercitare qualche risorsa non ancora sperimentata della mente.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s103",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Altri motivi si mescolarono a questi, col procedere dell'opera.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s104",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Non sono in alcun modo indifferente al modo in cui le tendenze morali che esistono nei sentimenti o nei caratteri che essa contiene potranno agire sul lettore; tuttavia la mia principale sollecitudine a tale riguardo si è limitata all'evitare gli effetti snervanti dei romanzi d'oggi, e al mostrare l'amabilità dell'affetto domestico e l'eccellenza della virtù universale.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s105",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Le opinioni che scaturiscono naturalmente dal carattere e dalla situazione dell'eroe non devono affatto intendersi come sempre esistenti nel mio stesso convincimento; né si deve giustamente trarre dalle pagine seguenti alcuna illazione che rechi pregiudizio ad una qualsivoglia dottrina filosofica di qualunque genere.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s106",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "È per l'autore motivo di ulteriore interesse il fatto che questo racconto fu cominciato nella maestosa regione in cui è principalmente collocata la scena, e in una compagnia che non potrà mai cessare d'essere rimpianta.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s107",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Trascorsi l'estate del 1816 nei dintorni di Ginevra.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s108",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "La stagione era fredda e piovosa, e la sera ci stringevamo intorno a un vivo fuoco di legna, divertendoci di quando in quando con certe storie tedesche di fantasmi, che per caso ci erano capitate fra le mani.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s109",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Quei racconti suscitarono in noi un bizzarro desiderio di imitazione.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s110",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Due altri amici (un racconto uscito dalla penna di uno dei quali sarebbe assai più gradito al pubblico di qualunque cosa io possa mai sperare di produrre) ed io convenimmo di scrivere ciascuno una storia, fondata su qualche avvenimento soprannaturale.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s111",
+    "unit": "introduction_preface",
+    "from": "C01_app16",
+    "to": "C01_app16",
+    "text": "Il tempo, tuttavia, si fece d'un tratto sereno; e i miei due amici mi lasciarono per un viaggio fra le Alpi, e smarrirono, nelle magnifiche scene che esse offrono, ogni ricordo delle loro visioni spettrali.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s112",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Il racconto che segue è il solo che sia stato condotto a termine.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s113",
+    "unit": "introduction_preface",
+    "from": null,
+    "to": null,
+    "text": "Marlow, settembre 1817.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   }
+  ]
+ },
+ "glosses": []
+}

@@ -1,0 +1,641 @@
+{
+ "witnesses": {
+  "1831": [
+   {
+    "id": "s1",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "CAPITOLO I.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s2",
+    "unit": "chapter_i",
+    "from": "C07_app1",
+    "to": "C07_app1",
+    "text": "Sono ginevrino di nascita; e la mia famiglia è una delle più ragguardevoli di quella repubblica.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s3",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "I miei antenati furono per molti anni consiglieri e sindaci; e mio padre aveva ricoperto parecchie cariche pubbliche con onore e reputazione.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s4",
+    "unit": "chapter_i",
+    "from": "C07_app2",
+    "to": "C07_app3",
+    "text": "Era rispettato da quanti lo conoscevano, per la sua integrità e per l'instancabile attenzione agli affari pubblici.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s5",
+    "unit": "chapter_i",
+    "from": "C07_app4",
+    "to": "C07_app10",
+    "text": "Trascorse gli anni della giovinezza perpetuamente occupato negli affari del suo paese; una varietà di circostanze gli aveva impedito di sposarsi per tempo, né fu che sul declinare della vita ch'egli divenne marito e padre di famiglia.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s6",
+    "unit": "chapter_i",
+    "from": "C07_app11",
+    "to": "C07_app11",
+    "text": "Poiché le circostanze del suo matrimonio ne illustrano il carattere, non posso astenermi dal narrarle.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s7",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "Uno dei suoi più intimi amici era un mercante, il quale, da uno stato florido, cadde, per numerose sventure, nella povertà.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s8",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "Quest'uomo, il cui nome era Beaufort, era d'indole altera e inflessibile, e non poteva sopportare di vivere nella povertà e nell'oblio in quello stesso paese dove un tempo si era distinto per rango e magnificenza.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s9",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "Pagati dunque i suoi debiti nel modo più onorevole, si ritirò con la figlia nella città di Lucerna, ove visse ignoto e nella miseria.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s10",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "Mio padre amava Beaufort della più verace amicizia, e fu profondamente afflitto da quel suo ritiro in così infelici circostanze.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s11",
+    "unit": "chapter_i",
+    "from": "C07_app12",
+    "to": "C07_app16",
+    "text": "Deplorava amaramente il falso orgoglio che aveva condotto il suo amico a una condotta tanto poco degna dell'affetto che li univa.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s12",
+    "unit": "chapter_i",
+    "from": "C07_app17",
+    "to": "C07_app20",
+    "text": "Non perdette tempo e si adoperò per rintracciarlo, nella speranza di persuaderlo a ricominciare nel mondo mediante il suo credito e il suo aiuto.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s13",
+    "unit": "chapter_i",
+    "from": "C07_app20",
+    "to": "C07_app20",
+    "text": "Beaufort aveva preso efficaci misure per celarsi; e trascorsero dieci mesi prima che mio padre scoprisse la sua dimora.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s14",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "Lieto oltre ogni dire di tale scoperta, si affrettò verso la casa, che era situata in una via meschina, presso la Reuss.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s15",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "Ma quando entrò, soltanto la miseria e la disperazione gli diedero il benvenuto.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s16",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "Beaufort non aveva salvato che una ben piccola somma di denaro dal naufragio delle sue sostanze; ma era sufficiente a provvedere al suo sostentamento per alcuni mesi, e frattanto egli sperava di procurarsi qualche rispettabile impiego presso la casa di un mercante.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s17",
+    "unit": "chapter_i",
+    "from": "C07_app21",
+    "to": "C07_app22",
+    "text": "L'intervallo fu, per conseguenza, trascorso nell'inazione; il suo dolore non fece che divenire più profondo e rodente, quando ebbe agio di riflettere; e alla fine s'impadronì così saldamente della sua mente, che al termine di tre mesi egli giaceva in un letto d'infermità, incapace di ogni sforzo.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s18",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "La figlia lo assisteva con la più grande tenerezza; ma vedeva con disperazione che il loro piccolo fondo andava rapidamente diminuendo, e che non vi era altra prospettiva di sostentamento.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s19",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "Ma Caroline Beaufort possedeva un animo di tempra non comune; e il suo coraggio si levò a sorreggerla nell'avversità.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s20",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "Si procurò lavori di cucito dimesso; intrecciò paglia; e con vari espedienti riuscì a guadagnare una pitanza appena sufficiente a sostenere la vita.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s21",
+    "unit": "chapter_i",
+    "from": "C07_app22",
+    "to": "C07_app22",
+    "text": "Parecchi mesi trascorsero in questo modo.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s22",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "Suo padre peggiorò; il tempo di lei fu più interamente occupato nell'assisterlo; i suoi mezzi di sussistenza diminuirono; e nel decimo mese suo padre le morì fra le braccia, lasciandola orfana e mendica.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s23",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "Quest'ultimo colpo la prostrò; ed ella era inginocchiata presso la bara di Beaufort, piangendo amaramente, allorché mio padre entrò nella stanza.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s24",
+    "unit": "chapter_i",
+    "from": "C07_app23",
+    "to": "C07_app26",
+    "text": "Egli giunse come uno spirito protettore presso la povera fanciulla, la quale si affidò alle sue cure; e dopo la sepoltura dell'amico, la condusse a Ginevra, e la pose sotto la protezione di una parente.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s25",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "Due anni dopo questo avvenimento Caroline divenne sua moglie.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s26",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "Vi era una notevole differenza fra le età dei miei genitori, ma questa circostanza parve unirli soltanto più strettamente in vincoli di devoto affetto.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s27",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "Nell'animo retto di mio padre albergava un tale senso di giustizia, che gli rendeva necessario approvare altamente per amare fortemente.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s28",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "Forse negli anni trascorsi egli aveva sofferto per l'indegnità tardi scoperta di una persona amata, ed era così disposto ad attribuire un valore maggiore al merito già provato.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s29",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "Vi era una sorta di gratitudine e di venerazione nel suo attaccamento a mia madre, del tutto diverso dalla fatua tenerezza dell'età avanzata, poiché era ispirato dal rispetto per le virtù di lei, e dal desiderio di essere il mezzo con cui, in qualche misura, ricompensarla dei dolori che aveva sopportato, e che conferiva una grazia inesprimibile al suo modo di comportarsi con lei.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s30",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "Ogni cosa era fatta cedere ai suoi desideri e alla sua comodità.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s31",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "Egli si sforzava di proteggerla, come una bella pianta esotica è protetta dal giardiniere, da ogni vento più aspro, e di circondarla di tutto ciò che potesse destare emozioni piacevoli nel suo animo dolce e benevolo.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s32",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "La sua salute, e perfino la serenità del suo spirito fino allora costante, erano state scosse da quanto aveva attraversato.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s33",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "Durante i due anni trascorsi prima delle nozze mio padre aveva gradualmente abbandonato tutte le sue funzioni pubbliche; e subito dopo la loro unione essi cercarono il piacevole clima d'Italia, e il mutamento di scena e di interessi che accompagna un viaggio attraverso quella terra di meraviglie, come ristoro per la sua fibra indebolita.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s34",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "Dall’Italia passarono a visitare la Germania e la Francia.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s35",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "Io, loro primogenito, nacqui a Napoli, e ancora in fasce li accompagnai nei loro vagabondaggi.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s36",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "Per parecchi anni rimasi il loro unico figlio.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s37",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "Per quanto fossero l’uno all’altra attaccati, pareva che attingessero inesauribili tesori d’affetto da una vera miniera d’amore, per riversarli su di me.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s38",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "Le tenere carezze di mia madre, e il sorriso di benevolo piacere di mio padre mentre mi guardava, sono i miei primi ricordi.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s39",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "Ero il loro trastullo e il loro idolo, e qualcosa di meglio—il loro figlio, la creatura innocente e inerme ad essi concessa dal Cielo, che spettava loro allevare al bene, e la cui sorte futura era nelle loro mani indirizzare alla felicità o alla sventura, secondo che adempissero i loro doveri verso di me.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s40",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "Con questa profonda coscienza di ciò che dovevano all’essere cui avevano dato la vita, unita all’operoso spirito di tenerezza che animava entrambi, si può immaginare che, mentre in ogni ora della mia infanzia ricevevo una lezione di pazienza, di carità e di dominio di me stesso, io fossi guidato da un filo di seta, sì che ogni cosa non mi apparisse se non una sola catena di godimenti.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s41",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "Per lungo tempo fui la loro unica cura.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s42",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "Mia madre desiderava assai avere una figlia, ma io rimasi la loro sola prole.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s43",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "Quando avevo circa cinque anni, mentre facevano un’escursione oltre i confini dell’Italia, trascorsero una settimana sulle rive del lago di Como.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s44",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "La loro indole benevola li induceva spesso a entrare nelle capanne dei poveri.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s45",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "Questo, per mia madre, era più che un dovere; era una necessità, una passione, — ricordando quanto aveva sofferto, e come era stata soccorsa, — l’essere a sua volta l’angelo custode degli afflitti.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s46",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "Durante una delle loro passeggiate una misera capanna nelle pieghe di una valle attrasse la loro attenzione, poiché appariva singolarmente desolata, mentre il numero dei fanciulli seminudi raccolti intorno ad essa parlava d’indigenza nella sua forma peggiore.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s47",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "Un giorno, essendo mio padre andato da solo a Milano, mia madre, accompagnata da me, visitò quella dimora.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s48",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "Vi trovò un contadino e sua moglie, logorati dal lavoro, curvi sotto gli affanni e la fatica, che distribuivano uno scarso pasto a cinque bimbi affamati.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s49",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "Fra questi ve n’era uno che attrasse mia madre assai più di tutti gli altri.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s50",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "Sembrava di diversa stirpe.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s51",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "Gli altri quattro erano piccoli vagabondi dagli occhi scuri e robusti; questa bimba era esile, e assai bianca.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s52",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "I suoi capelli erano del più vivo e splendente oro, e, nonostante la povertà delle sue vesti, parevano porre sul suo capo una corona di distinzione.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s53",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "La sua fronte era chiara e ampia, i suoi occhi azzurri senza nube, e le sue labbra e il modellato del volto tanto espressivi di sensibilità e di dolcezza, che nessuno poteva mirarla senza considerarla di una specie a parte, una creatura mandata dal cielo, che recava un’impronta celeste in tutti i suoi lineamenti.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s54",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "La contadina, accorgendosi che mia madre fissava occhi di meraviglia e di ammirazione su quella leggiadra fanciulla, si affrettò a narrarne la storia.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s55",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "Non era figlia sua, ma la figlia di un nobile milanese.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s56",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "Sua madre era tedesca, ed era morta nel darla alla luce.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s57",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "La bambina era stata affidata a quella buona gente perché la allattasse: allora essi si trovavano in condizioni migliori.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s58",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "Non erano sposati da molto, e il loro primogenito era appena nato.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s59",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "Il padre della loro protetta era uno di quegli italiani nutriti nella memoria dell'antica gloria d'Italia,—uno fra gli schiavi ognor frementi, che si adoperò per ottenere la libertà del proprio paese.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s60",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "Egli divenne vittima della sua debolezza.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s61",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "Se fosse morto, o languisse ancora nelle prigioni d'Austria, non si sapeva.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s62",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "I suoi beni furono confiscati, la sua bambina divenne orfana e mendicante.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s63",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "Rimase presso i genitori adottivi, e fiorì nella loro rozza dimora, più bella di una rosa da giardino fra i rovi dalle foglie scure.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s64",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "Quando mio padre tornò da Milano, trovò che giocava con me nell'atrio della nostra villa una bambina più bella di un cherubino dipinto,—una creatura che pareva diffondere splendore dai suoi sguardi, e la cui forma e i cui movimenti erano più leggeri del camoscio dei monti.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s65",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "L'apparizione fu presto spiegata.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s66",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "Col suo consenso mia madre persuase i rustici tutori di lei a cederle la loro protetta.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s67",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "Essi amavano la dolce orfanella.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s68",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "La sua presenza era parsa loro una benedizione; ma sarebbe stato ingiusto verso di lei trattenerla nella povertà e nel bisogno, quando la Provvidenza le offriva una protezione così potente.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   },
+   {
+    "id": "s69",
+    "unit": "chapter_i",
+    "from": null,
+    "to": null,
+    "text": "Consultarono il parroco del loro villaggio, e il risultato fu che Elizabeth Lavenza divenne l'ospite della casa dei miei genitori—più che una sorella per me—la bella e adorata compagna di tutte le mie occupazioni e di tutti i miei piaceri.",
+    "status": "draft",
+    "model": "anthropic/claude-opus-5"
+   }
+  ]
+ },
+ "glosses": [
+  {
+   "app": "C07_app12",
+   "rg": "C07_app12_rg1",
+   "text": "deplorava amaramente"
+  },
+  {
+   "app": "C07_app12",
+   "rg": "C07_app12_rg2",
+   "text": "si doleva anche per"
+  }
+ ],
+ "model": "anthropic/claude-opus-5",
+ "translatedAt": "2026-12-14T11:50:37.153Z"
+}
