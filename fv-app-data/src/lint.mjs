@@ -32,10 +32,13 @@ const GLOSSARY = (() => {
 })();
 
 const NAMES = ['Frankenstein', 'Clerval', 'Walton', 'Justine', 'Safie', 'De Lacey', 'Elizabeth', 'Henry', 'William', 'Geneva', 'Ingolstadt', 'Mont Blanc', 'Paradise Lost'];
-const ENGLISH = /\b(the|and|of|with|which|from|that|this|she|his|her|they)\b/gi;
+// a letter boundary, not a word boundary: \b reads «and» inside «andò»
+const ENGLISH = /(?<!\p{L})(the|and|of|with|which|from|that|this|she|his|her|they)(?!\p{L})/giu;
 const NUMBERS = /\d+/g;
-const OPENS = /[“«]/g;
-const CLOSES = /[”»]/g;
+// quotation marks: “ « ‘ open, ” » ’ close. An apostrophe between two letters
+// (father’s, l’anima) is not a quotation mark.
+const OPENS = /[“«‘]/g;
+const CLOSES = /[”»]|(?<!\p{L})’|’(?!\p{L})/gu;
 
 /**
  * How many quotes a sentence opens minus how many it closes.

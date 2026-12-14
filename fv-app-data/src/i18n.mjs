@@ -63,13 +63,19 @@ export function buildPlugins(root, outDir) {
 
     // coverage: every chapter of the source, so a missing one is visible as work to do
     const sourceChunks = chunkIds(sourceDir);
-    const coverage = { total: 0, translated: 0, chunks: {} };
+    const coverage = { total: 0, translated: 0, chunks: {}, units: {} };
+    const unit = (id) => (coverage.units[id] ??= { total: 0, translated: 0 });
     for (const id of sourceChunks.length ? sourceChunks : chunks) {
-      const total = Math.max(blocksOf(sourceDir, id, base).length, blocksOf(chunkDir, id, base).length);
-      const translated = chunks.includes(id) ? blocksOf(chunkDir, id, base).length : 0;
-      coverage.chunks[id] = { total, translated };
+      const sourceBlocks = blocksOf(sourceDir, id, base);
+      const total = Math.max(sourceBlocks.length, blocksOf(chunkDir, id, base).length);
+      const translatedBlocks = chunks.includes(id) ? blocksOf(chunkDir, id, base) : [];
+      coverage.chunks[id] = { total, translated: translatedBlocks.length };
       coverage.total += total;
-      coverage.translated += translated;
+      coverage.translated += translatedBlocks.length;
+      // a chapter can be cut across chunks, and a chunk can hold two chapters:
+      // the count a reader needs is per unit, not per file
+      for (const block of sourceBlocks) unit(block.unit).total += 1;
+      for (const block of translatedBlocks) unit(block.unit).translated += 1;
     }
 
     // review sheet: flagged sentences with both texts, ready for a human pass

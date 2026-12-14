@@ -26,12 +26,19 @@ const arg = (name, def) => {
 };
 const LANG = arg('--lang', 'it');
 const JSON_OUT = argv.includes('--json');
+// --detail prints every suspect sentence with the reason, the English text and
+// the Italian text, so a reader can tell a long period from a line scambiata
+const DETAIL = argv.includes('--detail');
+const ONLY = arg('--chunk', null);
+const details = [];
 const DATA = path.resolve(ROOT, arg('--data', 'fv-app/public/data'));
 const TARGET = path.resolve(ROOT, 'i18n', LANG, 'chunks');
 const BASE = JSON.parse(fs.readFileSync(path.resolve(ROOT, 'i18n', LANG, 'manifest.json'), 'utf8')).base ?? '1831';
 
 const numbers = (text) => (text.match(/\d+/g) ?? []).sort().join(',');
-const quoted = (text) => /[“«"»”]/.test(text);
+// a quote is a double mark, an open single mark, or a close single mark that is
+// not an apostrophe between two letters (father’s, l’anima)
+const quoted = (text) => /[“«"»”‘]|(?<!\p{L})’|’(?!\p{L})/u.test(text);
 
 function correlation(xs, ys) {
   if (xs.length < 3) return 1;
@@ -55,6 +62,7 @@ let allSuspect = 0;
 
 for (const file of fs.readdirSync(TARGET).filter((f) => f.endsWith('.json')).sort()) {
   const chunk = path.parse(file).name;
+  if (ONLY && chunk !== ONLY) continue;
   const source = JSON.parse(fs.readFileSync(path.join(DATA, 'chunks', `${chunk}.json`), 'utf8'));
   const translation = JSON.parse(fs.readFileSync(path.join(TARGET, file), 'utf8'));
   const italian = new Map((translation.witnesses?.[BASE] ?? []).map((b) => [b.id, b]));
@@ -65,7 +73,9 @@ for (const file of fs.readdirSync(TARGET).filter((f) => f.endsWith('.json')).sor
   let suspect = 0;
   let offParagraphs = 0;
 
+  let paragraphNumber = 0;
   for (const paragraph of paragraphsFor(source, BASE)) {
+    paragraphNumber += 1;
     const ids = paragraph.sentences.map(() => `s${++index}`);
     const pairs = [];
     paragraph.sentences.forEach((sentence, at) => {
@@ -83,12 +93,19 @@ for (const file of fs.readdirSync(TARGET).filter((f) => f.endsWith('.json')).sor
     if (wholeParagraphOff) offParagraphs += 1;
 
     for (const pair of pairs) {
-      if (
-        wholeParagraphOff ||
-        numbers(pair.english) !== numbers(pair.italian) ||
-        quoted(pair.english) !== quoted(pair.italian)
-      ) {
+      const reasons = [];
+      if (wholeParagraphOff) reasons.push(`paragrafo sfasato (correlazione ${corr.toFixed(2)})`);
+      if (numbers(pair.english) !== numbers(pair.italian)) {
+        reasons.push(`numeri: inglese ${numbers(pair.english) || 'nessuno'} / italiano ${numbers(pair.italian) || 'nessuno'}`);
+      }
+      if (quoted(pair.english) !== quoted(pair.italian)) {
+        reasons.push(`virgolette: inglese ${quoted(pair.english) ? 'sì' : 'no'} / italiano ${quoted(pair.italian) ? 'sì' : 'no'}`);
+      }
+      if (reasons.length) {
         suspect += 1;
+        if (DETAIL) {
+          details.push({ chunk, paragraph: paragraphNumber, id: ids[pairs.indexOf(pair)], reasons, english: pair.english, italian: pair.italian });
+        }
       }
     }
   }
@@ -98,7 +115,15 @@ for (const file of fs.readdirSync(TARGET).filter((f) => f.endsWith('.json')).sor
   rows.push({ chunk, sentences, suspect, offParagraphs, share: sentences ? suspect / sentences : 0 });
 }
 
-if (JSON_OUT) {
+if (DETAIL) {
+  for (const item of details) {
+    console.log(`\n${item.chunk} paragrafo ${item.paragraph} (${item.id})`);
+    console.log(`  perche: ${item.reasons.join('; ')}`);
+    console.log(`  EN: ${item.english}`);
+    console.log(`  IT: ${item.italian}`);
+  }
+  console.log(`\n${details.length} frasi sospette elencate`);
+} else if (JSON_OUT) {
   console.log(JSON.stringify({ rows, allSentences, allSuspect }, null, 2));
 } else {
   console.log('cap | frasi | sospette | % | paragrafi sfasati');

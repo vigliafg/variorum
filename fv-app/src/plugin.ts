@@ -23,6 +23,8 @@ export type Plugin = {
     total: number;
     translated: number;
     chunks: Record<string, { total: number; translated: number }>;
+    /** the same count per collation unit: a chapter can span several chunks */
+    units?: Record<string, { total: number; translated: number }>;
   } | null;
 };
 

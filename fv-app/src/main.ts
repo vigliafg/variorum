@@ -1,7 +1,7 @@
 import { LitElement, html, nothing } from 'lit';
 import {
-  loadChunk,
   loadIndex,
+  loadUnitChunks,
   variantsById,
   levelMap,
   editionOf,
@@ -13,7 +13,7 @@ import {
 } from './data.js';
 import { downloadPack, packState, registerSW, type PackState } from './offline.js';
 import { enabledLang, loadPlugins, setEnabledLang, translation, type Plugin } from './plugin.js';
-import type { TrBlock, TrChunk } from './translation.js';
+import type { TrBlock, TrChunk, TrGloss } from './translation.js';
 import { covers } from './align.js';
 import { divergentPassages, divergesInside } from './reuse.js';
 import './reader.js';
@@ -107,6 +107,10 @@ export class FvApp extends LitElement {
   index: Index | null = null;
   route: Route = parseHash();
   chunk: Chunk | null = null;
+  /** ids of the chunks joined into this.chunk, in reading order */
+  chunkIds: string[] = [];
+  /** the unit on screen: chunks can hold sentences of two units */
+  unitId = '';
   status = 'loading';
   error = '';
   missingUnit = false;
@@ -199,7 +203,7 @@ export class FvApp extends LitElement {
       target = (this.index.units[fallbackWitness] ?? []).find((u) => u.id === unit);
     }
     if (!target) {
-      const byChunk = units.find((u) => this.chunk && u.chunks.includes(this.chunk.id));
+      const byChunk = units.find((u) => this.chunkIds.some((id) => u.chunks.includes(id)));
       if (byChunk) {
         target = byChunk;
         if (this.route.kind === 'read') this.route = { ...this.route, unit: byChunk.id };
@@ -212,13 +216,16 @@ export class FvApp extends LitElement {
       this.error = '';
       return;
     }
-    const chunkId = target.chunks[0];
-    if (this.chunk?.id !== chunkId) {
+    const chunkIds = target.chunks;
+    this.unitId = target.id;
+    if (this.chunkIds.join('+') !== chunkIds.join('+')) {
       try {
-        this.chunk = await loadChunk(chunkId);
+        this.chunk = await loadUnitChunks(chunkIds, target.id);
+        this.chunkIds = chunkIds;
         this.error = '';
       } catch (error) {
         this.chunk = null;
+        this.chunkIds = [];
         this.error = error instanceof Error ? error.message : String(error);
       }
     }
@@ -234,7 +241,23 @@ export class FvApp extends LitElement {
     this.trBusy = true;
     try {
       const module = await translation();
-      this.trChunk = await module.loadTrChunk(plugin.folder, this.chunk.id);
+      const parts = await Promise.all(this.chunkIds.map((id) => module.loadTrChunk(plugin.folder, id)));
+      const witnesses: Record<string, TrBlock[]> = {};
+      const glosses: TrGloss[] = [];
+      for (const part of parts) {
+        if (!part) continue;
+        for (const [witness, blocks] of Object.entries(part.witnesses ?? {})) {
+          (witnesses[witness] ??= []).push(...blocks);
+        }
+        glosses.push(...(part.glosses ?? []));
+      }
+      // keep only the sentences of the unit on screen: a chunk shared with the
+      // next chapter would otherwise add its lines to this panel
+      const unit = this.unitId;
+      for (const [witness, blocks] of Object.entries(witnesses)) {
+        witnesses[witness] = blocks.filter((block) => block.unit === unit);
+      }
+      this.trChunk = parts.some(Boolean) ? { witnesses, glosses } : null;
     } finally {
       this.trBusy = false;
     }
@@ -282,6 +305,23 @@ export class FvApp extends LitElement {
     this.syncHash();
   };
 
+  private chapterCoverage(): { translated: number; total: number } | null {
+    const plugin = this.plugins.find((item) => item.lang === this.trLang);
+    const perUnit = plugin?.coverage?.units?.[this.unitId];
+    if (perUnit) return perUnit;
+    const coverage = plugin?.coverage?.chunks;
+    if (!coverage) return null;
+    let translated = 0;
+    let total = 0;
+    for (const id of this.chunkIds) {
+      const part = coverage[id];
+      if (!part) continue;
+      translated += part.translated;
+      total += part.total;
+    }
+    return total ? { translated, total } : null;
+  }
+
   private translationBody() {
     const route = this.route;
     if (route.kind !== 'read' || !this.trLang) return nothing;
@@ -292,7 +332,7 @@ export class FvApp extends LitElement {
     const reused = blocks?.filter((block) => !block.diverges).length ?? 0;
     const gaps = (blocks?.length ?? 0) - reused;
     // how much of this chapter is translated, so a gap reads as work to do, not as a bug
-    const chapter = plugin?.coverage?.chunks?.[this.chunk?.id ?? ''] ?? null;
+    const chapter = this.chapterCoverage();
     const untranslated = Boolean(chapter && chapter.translated === 0);
 
     return html`<div class="panel-head">

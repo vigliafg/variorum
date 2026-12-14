@@ -58,6 +58,24 @@ export function loadChunk(id: string): Promise<Chunk> {
   return getJson<Chunk>(`chunks/${id}.json`);
 }
 
+/**
+ * Loads every chunk that holds a unit and joins them into one chunk for that
+ * unit. A chapter can be cut across two or three chunks; reading only the
+ * first one would show a part of the chapter.
+ */
+export async function loadUnitChunks(ids: string[], unit: string): Promise<Chunk> {
+  const parts = await Promise.all(ids.map(loadChunk));
+  const texts: Record<string, TextPiece[]> = {};
+  for (const part of parts) {
+    for (const [witness, pieces] of Object.entries(part.texts)) {
+      const kept = pieces.filter((piece) => piece.unit === unit);
+      if (!kept.length) continue;
+      (texts[witness] ??= []).push(...kept);
+    }
+  }
+  return { id: ids.join('+'), texts, apparatus: parts.flatMap((part) => part.apparatus) };
+}
+
 export function variantsById(chunk: Chunk | null): Map<string, Variant> {
   const map = new Map<string, Variant>();
   for (const v of chunk?.apparatus ?? []) map.set(v.id, v);
