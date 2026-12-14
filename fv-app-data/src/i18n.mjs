@@ -3,8 +3,18 @@
  * writes data/plugins.json and copies the translation files into the bundle.
  * A missing i18n/ folder is normal: the app runs with no plugin at all.
  */
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
+
+/** stable name of a sentence: the text, not the position, which moves */
+const keyOf = (chunk, text, seen) => {
+  const hash = crypto.createHash('sha1').update(text).digest('hex').slice(0, 12);
+  const seenKey = `${chunk}:${hash}`;
+  const count = (seen.get(seenKey) ?? 0) + 1;
+  seen.set(seenKey, count);
+  return `${seenKey}:${count}`;
+};
 
 const chunkIds = (dir) =>
   fs.existsSync(dir)
@@ -67,19 +77,22 @@ export function buildPlugins(root, outDir) {
     if (fs.existsSync(lintPath)) {
       const lint = JSON.parse(fs.readFileSync(lintPath, 'utf8'));
       const items = [];
+      const seen = new Map();
       for (const [chunkId, report] of Object.entries(lint.chunks ?? {})) {
         if (!report.issues?.length) continue;
         const english = new Map(blocksOf(sourceDir, chunkId, base).map((b) => [b.id, b]));
         const italian = new Map(blocksOf(chunkDir, chunkId, base).map((b) => [b.id, b]));
         for (const issue of report.issues) {
           const translated = italian.get(issue.id);
+          const englishText = english.get(issue.id)?.text ?? '';
           items.push({
+            key: keyOf(chunkId, englishText, seen),
             chunk: chunkId,
             id: issue.id,
             unit: english.get(issue.id)?.unit ?? translated?.unit ?? '',
             from: issue.from ?? null,
             problems: issue.problems,
-            en: english.get(issue.id)?.text ?? '',
+            en: englishText,
             it: translated?.text ?? '',
           });
         }

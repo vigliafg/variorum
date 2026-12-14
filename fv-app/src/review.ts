@@ -2,6 +2,8 @@ import { LitElement, html, nothing } from 'lit';
 import type { Plugin } from './plugin.js';
 
 type Item = {
+  /** the same sentence keeps this name when the numbering changes */
+  key: string;
   chunk: string;
   id: string;
   unit: string;
@@ -14,7 +16,9 @@ type Item = {
 type File = { lang: string; base: string; total: number; items: Item[] };
 type Mark = { state?: 'ok' | 'redo'; note: string };
 
-const stateKey = (lang: string) => `fv-review-${lang}`;
+// version 2: the marks follow the text, so the numbering no longer matters
+const stateKey = (lang: string) => `fv-review-${lang}-2`;
+const oldStateKey = (lang: string) => `fv-review-${lang}`;
 
 /** Review sheet: one card per sentence the linter flagged. Nothing is sent anywhere. */
 export class FvReview extends LitElement {
@@ -24,6 +28,8 @@ export class FvReview extends LitElement {
   private file: File | null = null;
   private marks: Record<string, Mark> = {};
   private filter: 'all' | 'open' | 'ok' | 'redo' = 'all';
+  /** the old marks pointed at sentences by number, so they had to go */
+  private cleared = false;
   /** cards are drawn in pages: 700 inputs at once make the page slow */
   private shown = 60;
   private failed = false;
@@ -43,6 +49,12 @@ export class FvReview extends LitElement {
     this.requestUpdate();
     if (!plugin) return;
     this.marks = JSON.parse(localStorage.getItem(stateKey(plugin.lang)) ?? '{}');
+    const old = localStorage.getItem(oldStateKey(plugin.lang));
+    if (old) {
+      // the numbers changed under them: they would point at other sentences
+      localStorage.removeItem(oldStateKey(plugin.lang));
+      this.cleared = true;
+    }
     try {
       const url = new URL(`data/i18n/${plugin.folder}/review.json`, document.baseURI).href;
       const res = await fetch(url, { cache: 'no-cache' });
@@ -55,7 +67,7 @@ export class FvReview extends LitElement {
   }
 
   private key(item: Item) {
-    return `${item.chunk}|${item.id}`;
+    return item.key || `${item.chunk}|${item.id}`;
   }
 
   private save() {
@@ -198,6 +210,14 @@ export class FvReview extends LitElement {
         </div>
         <button class="chip" @click=${() => this.exportCsv()}>Esporta CSV</button>
       </header>
+
+      ${this.cleared
+        ? html`<p class="hint rv-cleared">
+            I segni salvati prima di questo aggiornamento sono stati azzerati: i numeri delle frasi sono
+            cambiati. D'ora in poi il segno segue il testo della frase inglese, non il suo numero.
+            <button class="chip" @click=${() => { this.cleared = false; this.requestUpdate(); }}>Ho capito</button>
+          </p>`
+        : nothing}
 
       <div class="filters">
         ${this.filterButton('all', 'Tutte', counts.all)} ${this.filterButton('open', 'Da rivedere', counts.open)}

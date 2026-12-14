@@ -846,3 +846,14 @@
     background: rgba(217, 164, 65, 0.55);
   }
 }
+
+.rv-cleared {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border: 1px solid #e3d9bf;
+  background: #fdf7e8;
+  border-radius: 8px;
+}

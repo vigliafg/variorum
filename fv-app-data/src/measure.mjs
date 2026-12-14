@@ -1,0 +1,113 @@
+#!/usr/bin/env node
+/**
+ * Measurement only: no file is written.
+ *
+ * Counts the Italian sentences that look attached to the wrong English sentence.
+ * The signals are the ones that passed a check on C07, a chapter read by hand
+ * and found correct:
+ *   1. a number in one text and not in the other
+ *   2. a quote open in one text and not in the other
+ *   3. a paragraph whose Italian lengths do not follow the English ones
+ *
+ * A shift between two sentences of similar length escapes all three: the number
+ * here is a floor, not a ceiling.
+ *
+ *   node fv-app-data/src/measure.mjs --lang it [--json]
+ */
+import fs from 'node:fs';
+import path from 'node:path';
+import { paragraphsFor } from './sentences.mjs';
+
+const ROOT = process.cwd();
+const argv = process.argv.slice(2);
+const arg = (name, def) => {
+  const i = argv.indexOf(name);
+  return i > -1 ? argv[i + 1] : def;
+};
+const LANG = arg('--lang', 'it');
+const JSON_OUT = argv.includes('--json');
+const DATA = path.resolve(ROOT, arg('--data', 'fv-app/public/data'));
+const TARGET = path.resolve(ROOT, 'i18n', LANG, 'chunks');
+const BASE = JSON.parse(fs.readFileSync(path.resolve(ROOT, 'i18n', LANG, 'manifest.json'), 'utf8')).base ?? '1831';
+
+const numbers = (text) => (text.match(/\d+/g) ?? []).sort().join(',');
+const quoted = (text) => /[“«"»”]/.test(text);
+
+function correlation(xs, ys) {
+  if (xs.length < 3) return 1;
+  const mx = xs.reduce((a, b) => a + b, 0) / xs.length;
+  const my = ys.reduce((a, b) => a + b, 0) / ys.length;
+  let sx = 0;
+  let sy = 0;
+  let sxy = 0;
+  for (let i = 0; i < xs.length; i++) {
+    sx += (xs[i] - mx) ** 2;
+    sy += (ys[i] - my) ** 2;
+    sxy += (xs[i] - mx) * (ys[i] - my);
+  }
+  if (sx === 0 || sy === 0) return 1;
+  return sxy / Math.sqrt(sx * sy);
+}
+
+const rows = [];
+let allSentences = 0;
+let allSuspect = 0;
+
+for (const file of fs.readdirSync(TARGET).filter((f) => f.endsWith('.json')).sort()) {
+  const chunk = path.parse(file).name;
+  const source = JSON.parse(fs.readFileSync(path.join(DATA, 'chunks', `${chunk}.json`), 'utf8'));
+  const translation = JSON.parse(fs.readFileSync(path.join(TARGET, file), 'utf8'));
+  const italian = new Map((translation.witnesses?.[BASE] ?? []).map((b) => [b.id, b]));
+  if (!italian.size) continue;
+
+  let index = 0;
+  let sentences = 0;
+  let suspect = 0;
+  let offParagraphs = 0;
+
+  for (const paragraph of paragraphsFor(source, BASE)) {
+    const ids = paragraph.sentences.map(() => `s${++index}`);
+    const pairs = [];
+    paragraph.sentences.forEach((sentence, at) => {
+      const line = italian.get(ids[at]);
+      if (line) pairs.push({ english: sentence.text, italian: line.text });
+    });
+    if (!pairs.length) continue;
+    sentences += pairs.length;
+
+    const corr = correlation(
+      pairs.map((pair) => Math.log(Math.max(pair.english.length, 1))),
+      pairs.map((pair) => Math.log(Math.max(pair.italian.length, 1))),
+    );
+    const wholeParagraphOff = pairs.length >= 4 && corr < 0.35;
+    if (wholeParagraphOff) offParagraphs += 1;
+
+    for (const pair of pairs) {
+      if (
+        wholeParagraphOff ||
+        numbers(pair.english) !== numbers(pair.italian) ||
+        quoted(pair.english) !== quoted(pair.italian)
+      ) {
+        suspect += 1;
+      }
+    }
+  }
+
+  allSentences += sentences;
+  allSuspect += suspect;
+  rows.push({ chunk, sentences, suspect, offParagraphs, share: sentences ? suspect / sentences : 0 });
+}
+
+if (JSON_OUT) {
+  console.log(JSON.stringify({ rows, allSentences, allSuspect }, null, 2));
+} else {
+  console.log('cap | frasi | sospette | % | paragrafi sfasati');
+  for (const row of rows) {
+    console.log(
+      `${row.chunk} | ${String(row.sentences).padStart(4)} | ${String(row.suspect).padStart(4)} | ${(row.share * 100)
+        .toFixed(0)
+        .padStart(3)}% | ${row.offParagraphs}`,
+    );
+  }
+  console.log(`\ntotale: ${allSuspect} sospette su ${allSentences} (${((allSuspect / allSentences) * 100).toFixed(0)}%)`);
+}
