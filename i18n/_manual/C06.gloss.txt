@@ -1,0 +1,26 @@
+# Glosse italiane delle varianti di apparato di C06 (Capitolo I).
+# Una riga per gruppo: <gruppo> = <testo italiano>.
+C06_app2_rg1 = miseria
+C06_app4_rg2 = nella sua lingua natale, che è il francese, benché le sue parole siano scelte con l'arte più squisita, scorrono con rapidità e un'eloquenza senza pari. Ora è molto ristabilito dalla sua malattia, e sta continuamente sul ponte, a osservare, a quanto pare, la slitta che precedeva la sua. Eppure, benché infelice, non è così interamente occupato dalla propria miseria da non interessarsi profondamente ai
+C06_app5_rg1 = occupazioni
+C06_app7_rg1 = Mi ha fatto molte domande intorno al mio progetto; e io gli ho raccontato con franchezza la mia piccola storia. Sembrò contento della confidenza, e suggerì vari cambiamenti al mio piano, che troverò assai utili. Non v'è pedanteria nei suoi modi; ma tutto ciò che fa pare nascere solo dall'interesse che istintivamente prende al bene di chi lo circonda. Spesso è sopraffatto da
+C06_app9_rg2 = oscurità,
+C06_app10_rg1 = e allora si siede in disparte, e cerca di vincere tutto ciò che vi è di cupo o insocievole nel suo umore. Questi parossismi lo attraversano come una nube davanti al sole, benché il suo abbattimento non lo lasci mai. Il quale gli vela il volto come notte profonda — non parla né nota nulla intorno a sé, ma seduto su un cannone fissa il mare, e talvolta ho visto le sue ciglia scure bagnate di una lacrima che cade silenziosamente, silenziosamente nel profondo. Questo dolore discreto suscita in me il più penoso interesse, ed egli a volte ricompensa la mia simpatia gettando via questo velo di miseria mortale, e allora i suoi sguardi ardenti, la sua voce dai toni profondi e la sua potente eloquenza mi rapiscono di piacere.
+C06_app10_rg2 = e allora si siede in disparte, e cerca di vincere tutto ciò che vi è di cupo o insocievole nel suo umore. Questi parossismi lo attraversano come una nube davanti al sole, benché il suo abbattimento non lo lasci mai.
+C06_app11_rg1 = Mi sono adoperato per guadagnarmi la sua fiducia; e confido di esserci riuscito. Un giorno gli parlai del desiderio che avevo sempre avuto di trovare un amico che potesse simpatizzare con me e guidarmi col suo consiglio. Dissi che non appartenevo a quella classe di uomini che si offendono per un consiglio. «Mi sono istruito da solo, e forse non mi affido abbastanza alle mie forze. Desidero, dunque, che il mio compagno sia più saggio e più esperto di me, per confermarmi e sostenermi; né ho mai creduto impossibile trovare un vero amico.»
+C06_app11_rg2 = Mi sono adoperato per guadagnarmi la sua fiducia; e confido di esserci riuscito. Un giorno gli parlai del desiderio che avevo sempre avuto di trovare un amico che potesse simpatizzare con me e guidarmi col suo consiglio. Dissi che non appartenevo a quella classe di uomini che si offendono per un consiglio. «Mi sono istruito da solo, e forse non mi affido abbastanza alle mie forze. Desidero dunque che il mio compagno sia più saggio e più esperto di me, per confermarmi e sostenermi; né ho mai creduto impossibile trovare un vero amico.»
+C06_app13_rg1 = straniero, «nel credere che l'amicizia non sia solo un bene desiderabile, ma un'acquisizione possibile.
+C06_app15_rg1 = ma
+C06_app17_rg1 = ridere
+C06_app19_rg1 = Se lo facessi, avresti certo perduto quella semplicità che un tempo era il tuo fascino caratteristico. Eppure, se vuoi, sorridi del calore delle mie espressioni, mentre ogni giorno trovo nuove ragioni per ripeterle.
+C06_app21_rg2 = 19,
+C06_app23_rg2 = una volta,
+C06_app25_rg2 = sventure
+C06_app27_rg1 = vi,
+C06_app29_rg1 = se volete, ascoltate il mio racconto. Credo che i fatti strani che vi si connettono offriranno una veduta della natura che potrà ampliare le vostre facoltà e la vostra comprensione. Udrete di poteri e di avvenimenti che siete stato abituato a credere impossibili: ma non dubito
+C06_app31_rg1 = concepire
+C06_app33_rg2 = fissato.
+C06_app35_rg1 = impegnato,
+C06_app37_rg1 = piacere impossibile:
+C06_app38_rg2 = ma a me, che lo conosco e che lo odo dalle sue stesse labbra, con quale interesse e quale simpatia lo leggerò in un giorno futuro!
+C06_app40_rg1 = FRANKENSTEIN; OSSIA, IL PROMETEO MODERNO.

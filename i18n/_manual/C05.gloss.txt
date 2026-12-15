@@ -1,0 +1,18 @@
+# Glosse italiane delle varianti di apparato di C05 (Lettera IV).
+# Una riga per gruppo: <gruppo> = <testo italiano>.
+C05_app2_rg2 = Alla signora Saville, Inghilterra.
+C05_app4_rg1 = registrarlo per iscritto,
+C05_app6_rg1 = spazio d'acqua
+C05_app8_rg1 = montagne e pianure di ghiaccio,
+C05_app10_rg1 = che avevamo osservato con la più grande attenzione. Siamo dunque vicini a terra, e questa landa sconosciuta è abitata da giganti, di cui l'essere che abbiamo veduto è un esemplare? Una tale idea è contraria a ogni esperienza, ma se ciò che abbiamo veduto era un'illusione ottica, è stata la più perfetta e meravigliosa registrata nella storia della natura.
+C05_app12_rg1 = diede
+C05_app14_rg2 = vita,
+C05_app16_rg2 = stufa-cucina.
+C05_app18_rg2 = poiché,
+C05_app20_rg1 = disse, «Ho
+C05_app22_rg2 = domande.»
+C05_app24_rg2 = chiese
+C05_app24_rg3 = chiese,
+C05_app26_rg2 = lo straniero sembrava molto ansioso
+C05_app28_rg1 = Ma E
+C05_app28_rg2 = Ma

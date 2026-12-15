@@ -16,8 +16,8 @@ Qualità attesa: paragonabile a una traduzione umana.
 | `lint` | 0 segnalate |
 | `measure` | 0 sospette |
 | Capitoli rifatti a mano | 32 su 32 |
-| Glosse di apparato | C01–C04 fatti (70 gruppi su 12.296); restano 12.226 gruppi e 9.732 testi |
-| Commit | tutto in `main` fino a `70de79b`; le glosse C01–C04 sono committate dopo; vedi `git log` |
+| Glosse di apparato | C01–C06 e C19 fatti (139 gruppi su 12.296); restano 12.157 gruppi e 9.668 testi |
+| Commit | tutto in `main` fino a `70de79b`; le glosse C01–C06 e C19 sono committate dopo; vedi `git log` |
 
 Gli ultimi tre capitoli vecchi, C07 (69 frasi), C19 (79) e C20 (65), sono stati rifatti a mano il 15 dicembre e verificati nell'app.
 I falsi positivi di `lint` (C14 s117) e di `measure` (C07 s69, C31 s93) sono stati corretti nei controlli.
@@ -29,10 +29,10 @@ I falsi positivi di `lint` (C14 s117) e di `measure` (C07 s69, C31 s93) sono sta
 
 ## Glosse dell'apparato
 
-Stato: **C01, C02, C03, C04 fatti e verificati nell'app** (70 gruppi, 68 testi distinti).
+Stato: **C01, C02, C03, C04, C05, C06 e C19 fatti e verificati nell'app** (139 gruppi, 132 testi distinti).
 
-- I testi di variante sono **9.800 distinti** (39.310 parole) in **12.296 gruppi** di apparato. Restano 9.732 testi in 12.226 gruppi.
-- Prossimi tre chunk, in ordine di grandezza: C05 (16 testi), C06 (24), C19 (28). Poi C07 (30), C32 (183), C18 (160).
+- I testi di variante sono **9.800 distinti** (39.310 parole) in **12.296 gruppi** di apparato. Restano 9.668 testi in 12.157 gruppi.
+- Prossimi tre chunk, in ordine di grandezza: C07 (29 gruppi, 30 testi), C20 (156 gruppi, 150 testi), C28 (164 gruppi, 158 testi). Poi C18 (203/198), C32 (239/239), C12 (287/284).
 - Chunk più grossi, in fondo: C08 (955), C33 (734), C13 (706), C14 (631), C27 (628), C21 (592).
 - Stima: circa 10 turni di lavoro in tutto (2 giornate). Il codice delle glosse non è più un costo: fatto.
 - Tempo misurato: C01 2 minuti e 27 secondi (di cui 1 minuto di scrittura); C02–C04 circa 10 minuti in tutto, compresa la verifica in app.
