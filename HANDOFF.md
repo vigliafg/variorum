@@ -16,8 +16,8 @@ Qualità attesa: paragonabile a una traduzione umana.
 | `lint` | 0 segnalate |
 | `measure` | 0 sospette |
 | Capitoli rifatti a mano | 32 su 32 |
-| Glosse di apparato | C01–C07, C19, C20 e C28 fatti (488 gruppi su 12.296); restano 11.808 gruppi e 9.339 testi |
-| Commit | tutto in `main` fino a `70de79b`; le glosse C01–C07, C19, C20 e C28 sono committate dopo; vedi `git log` |
+| Glosse di apparato | C01–C07, C12, C18, C19, C20, C28 e C32 fatti (1.217 gruppi su 12.296); restano 11.079 gruppi e 8.698 testi |
+| Commit | tutto in `main` fino a `70de79b`; le glosse dei batch fatti sono committate dopo; vedi `git log` |
 
 Gli ultimi tre capitoli vecchi, C07 (69 frasi), C19 (79) e C20 (65), sono stati rifatti a mano il 15 dicembre e verificati nell'app.
 I falsi positivi di `lint` (C14 s117) e di `measure` (C07 s69, C31 s93) sono stati corretti nei controlli.
@@ -29,10 +29,10 @@ I falsi positivi di `lint` (C14 s117) e di `measure` (C07 s69, C31 s93) sono sta
 
 ## Glosse dell'apparato
 
-Stato: **C01–C07, C19, C20 e C28 fatti e verificati nell'app** (488 gruppi, 461 testi distinti).
+Stato: **C01–C07, C12, C18, C19, C20, C28 e C32 fatti e verificati nell'app** (1.217 gruppi, 1.102 testi distinti).
 
-- I testi di variante sono **9.800 distinti** (39.310 parole) in **12.296 gruppi** di apparato. Restano 9.339 testi in 11.808 gruppi.
-- Prossimi tre chunk, in ordine di grandezza: C18 (203 gruppi, 198 testi), C32 (239/239), C12 (287/284). Poi C17 (346/328), C24 (388/373), C23 (389/362).
+- I testi di variante sono **9.800 distinti** (39.310 parole) in **12.296 gruppi** di apparato. Restano 8.698 testi in 11.079 gruppi.
+- Prossimi tre chunk, in ordine di grandezza: C17 (346/328), C24 (388/373), C23 (389/362).
 - Chunk più grossi, in fondo: C08 (955), C33 (734), C13 (706), C14 (631), C27 (628), C21 (592).
 - Stima: circa 10 turni di lavoro in tutto (2 giornate). Il codice delle glosse non è più un costo: fatto.
 - Tempo misurato: C01 2 minuti e 27 secondi (di cui 1 minuto di scrittura); C02–C04 circa 10 minuti in tutto, compresa la verifica in app.
