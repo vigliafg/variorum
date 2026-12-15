@@ -1,6 +1,6 @@
 # Handoff — traduzione italiana del Frankenstein Variorum
 
-Ultimo aggiornamento: 14 dicembre 2026.
+Ultimo aggiornamento: 15 dicembre 2026.
 
 ## Obiettivo
 
@@ -15,24 +15,21 @@ Qualità attesa: paragonabile a una traduzione umana.
 | Copertura | 3.357 / 3.357 frasi (100%) |
 | `lint` | 1 segnalata |
 | `measure` | 2 sospette |
-| Capitoli rifatti a mano | 29 su 32 |
-| Capitoli ancora con il vecchio testo | C07, C19, C20 |
+| Capitoli rifatti a mano | 32 su 32 |
+| Capitoli ancora con il vecchio testo | nessuno |
 | Commit | il lavoro è in `freebuff/8b4a1a50cbd62c74c53a22ee` |
+
+Gli ultimi tre capitoli vecchi, C07 (69 frasi), C19 (79) e C20 (65), sono stati rifatti a mano il 15 dicembre e verificati nell'app.
 
 Le 3 segnalate rimaste sono falsi positivi, spiegati sotto.
 
-## Cosa resta da fare domani
+## Cosa resta da fare
 
-1. **Rifare a mano C07, C19, C20.** Sono gli ultimi tre capitoli con il vecchio italiano automatico.
-   - C07: 69 frasi, unità `chapter_i`.
-   - C19: 79 frasi, unità `chapter_xiii`.
-   - C20: 65 frasi, unità `chapter_xiv`.
-   - Totale: 213 frasi.
-
-2. Controllare a schermo i tre capitoli dopo la scrittura, come per gli altri.
-
-3. Decidere se correggere i due falsi positivi di `measure` (C07 s69, C31 s93) o lasciarli:
+1. Revisione umana dei capitoli vecchi non toccati, alla ricerca di scambi tra frasi di lunghezza simile.
+2. Decidere se correggere i due falsi positivi di `measure` (C07 s69, C31 s93) o lasciarli:
    l'apice `’` dentro «parents’ house» e «days’ journey» viene letto come virgoletta.
+3. Decidere se lasciare come falso positivo il lint di C14 s117 («Despair!» / «Disperazione!»).
+4. Aprire una pull request per unire il ramo `freebuff/8b4a1a50cbd62c74c53a22ee` in `main`.
 
 ## Metodo di lavoro (importante)
 
@@ -62,6 +59,11 @@ Per ogni capitolo:
    kill $(lsof -t -i:3000); cd fv-app && npm run dev
    ```
    Il build cancella `fv-app/data/i18n`: senza riavvio l'app mostra i testi vecchi.
+   Dopo un ripristino della macchina, se manca `.cache/fv-data`, clonare `fv-data` con
+   `--sparse` e attivare `2023-variorum-chapters` e `2023-standoff_Spine`.
+   Dopo `npm install` in `fv-app`, ricreare il link con `cloud_show_dev_server`.
+   Nell'app la traduzione si accende con il pulsante «Traduzione: Italiano»: senza
+   quel passaggio compare solo il testo inglese.
 
 Attenzione: `lint.mjs --chunk X` riscrive `i18n/it/lint.json` con il solo capitolo X.
 Per il report completo lanciare sempre senza `--chunk`.
