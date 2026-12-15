@@ -16,7 +16,7 @@ Qualità attesa: paragonabile a una traduzione umana.
 | `lint` | 0 segnalate |
 | `measure` | 0 sospette |
 | Capitoli rifatti a mano | 32 su 32 |
-| Glosse di apparato | C01–C07, C12, C18, C19, C20, C28 e C32 fatti (1.217 gruppi su 12.296); restano 11.079 gruppi e 8.698 testi |
+| Glosse di apparato | C01–C07, C12, C17, C18, C19, C20, C23, C24, C28 e C32 fatti (2.340 gruppi su 12.296); restano 9.956 gruppi e 7.789 testi |
 | Commit | tutto in `main` fino a `70de79b`; le glosse dei batch fatti sono committate dopo; vedi `git log` |
 
 Gli ultimi tre capitoli vecchi, C07 (69 frasi), C19 (79) e C20 (65), sono stati rifatti a mano il 15 dicembre e verificati nell'app.
@@ -29,10 +29,10 @@ I falsi positivi di `lint` (C14 s117) e di `measure` (C07 s69, C31 s93) sono sta
 
 ## Glosse dell'apparato
 
-Stato: **C01–C07, C12, C18, C19, C20, C28 e C32 fatti e verificati nell'app** (1.217 gruppi, 1.102 testi distinti).
+Stato: **C01–C07, C12, C17, C18, C19, C20, C23, C24, C28 e C32 fatti e verificati nell'app** (2.340 gruppi, 2.011 testi distinti).
 
-- I testi di variante sono **9.800 distinti** (39.310 parole) in **12.296 gruppi** di apparato. Restano 8.698 testi in 11.079 gruppi.
-- Prossimi tre chunk, in ordine di grandezza: C17 (346/328), C24 (388/373), C23 (389/362).
+- I testi di variante sono **9.800 distinti** (39.310 parole) in **12.296 gruppi** di apparato. Restano 7.789 testi in 9.956 gruppi.
+- Prossimi tre chunk, in ordine di grandezza: C25 (405), C10 (416), C11 (439). Poi C09 (467), C29 (468), C30 (483).
 - Chunk più grossi, in fondo: C08 (955), C33 (734), C13 (706), C14 (631), C27 (628), C21 (592).
 - Stima: circa 10 turni di lavoro in tutto (2 giornate). Il codice delle glosse non è più un costo: fatto.
 - Tempo misurato: C01 2 minuti e 27 secondi (di cui 1 minuto di scrittura); C02–C04 circa 10 minuti in tutto, compresa la verifica in app.
