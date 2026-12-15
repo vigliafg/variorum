@@ -13,23 +13,38 @@ Qualità attesa: paragonabile a una traduzione umana.
 | Voce | Valore |
 |---|---|
 | Copertura | 3.357 / 3.357 frasi (100%) |
-| `lint` | 1 segnalata |
-| `measure` | 2 sospette |
+| `lint` | 0 segnalate |
+| `measure` | 0 sospette |
 | Capitoli rifatti a mano | 32 su 32 |
-| Capitoli ancora con il vecchio testo | nessuno |
-| Commit | il lavoro è in `freebuff/8b4a1a50cbd62c74c53a22ee` |
+| Glosse di apparato | C01–C04 fatti (70 gruppi su 12.296); restano 12.226 gruppi e 9.732 testi |
+| Commit | tutto in `main` fino a `70de79b`; le glosse C01–C04 sono committate dopo; vedi `git log` |
 
 Gli ultimi tre capitoli vecchi, C07 (69 frasi), C19 (79) e C20 (65), sono stati rifatti a mano il 15 dicembre e verificati nell'app.
-
-Le 3 segnalate rimaste sono falsi positivi, spiegati sotto.
+I falsi positivi di `lint` (C14 s117) e di `measure` (C07 s69, C31 s93) sono stati corretti nei controlli.
 
 ## Cosa resta da fare
 
-1. Revisione umana dei capitoli vecchi non toccati, alla ricerca di scambi tra frasi di lunghezza simile.
-2. Decidere se correggere i due falsi positivi di `measure` (C07 s69, C31 s93) o lasciarli:
-   l'apice `’` dentro «parents’ house» e «days’ journey» viene letto come virgoletta.
-3. Decidere se lasciare come falso positivo il lint di C14 s117 («Despair!» / «Disperazione!»).
-4. Aprire una pull request per unire il ramo `freebuff/8b4a1a50cbd62c74c53a22ee` in `main`.
+1. Glosse di apparato per gli altri chunk, tre alla volta. Piano nella sezione sotto.
+2. Revisione umana dei capitoli vecchi, alla ricerca di scambi tra frasi di lunghezza simile.
+
+## Glosse dell'apparato
+
+Stato: **C01, C02, C03, C04 fatti e verificati nell'app** (70 gruppi, 68 testi distinti).
+
+- I testi di variante sono **9.800 distinti** (39.310 parole) in **12.296 gruppi** di apparato. Restano 9.732 testi in 12.226 gruppi.
+- Prossimi tre chunk, in ordine di grandezza: C05 (16 testi), C06 (24), C19 (28). Poi C07 (30), C32 (183), C18 (160).
+- Chunk più grossi, in fondo: C08 (955), C33 (734), C13 (706), C14 (631), C27 (628), C21 (592).
+- Stima: circa 10 turni di lavoro in tutto (2 giornate). Il codice delle glosse non è più un costo: fatto.
+- Tempo misurato: C01 2 minuti e 27 secondi (di cui 1 minuto di scrittura); C02–C04 circa 10 minuti in tutto, compresa la verifica in app.
+
+Come si scrivono le glosse:
+
+1. `i18n/_manual/Cxx.gloss.txt`: una riga per gruppo, `<gruppo> = <testo italiano>`, per esempio `C01_app4_rg1 = Iliade,`. Righe con `#` sono commenti.
+2. `node fv-app-data/src/manual.mjs --lang it --chunk Cxx` controlla che ogni chiave sia un gruppo con variante e stampa `varianti glossate N/M, restano K`.
+3. Dopo `build.mjs`, la glossa compare in app sotto la lettura della variante (`↳ Iliade,`).
+- Le letture assenti o vuote non vogliono glossa.
+- Lo stesso testo di variante si ripete fra chunk e gruppi: una traduzione vale per tutti.
+- Per i titoli vale la stessa regola del testo base: `Paradise Lost` resta in inglese.
 
 ## Metodo di lavoro (importante)
 
@@ -62,8 +77,11 @@ Per ogni capitolo:
    Dopo un ripristino della macchina, se manca `.cache/fv-data`, clonare `fv-data` con
    `--sparse` e attivare `2023-variorum-chapters` e `2023-standoff_Spine`.
    Dopo `npm install` in `fv-app`, ricreare il link con `cloud_show_dev_server`.
+   Dopo `build.mjs` **riavviare sempre Vite** (kill del PID sulla porta 3000 e `npm run dev`):
+   altrimenti serve i file `data/i18n` vecchi o risponde con la pagina HTML.
    Nell'app la traduzione si accende con il pulsante «Traduzione: Italiano»: senza
-   quel passaggio compare solo il testo inglese.
+   quel passaggio compare solo il testo inglese. Le glosse si vedono nella scheda
+   «Variazione»: se il pannello mostra «Italiano», cliccare la scheda «Variazione».
 
 Attenzione: `lint.mjs --chunk X` riscrive `i18n/it/lint.json` con il solo capitolo X.
 Per il report completo lanciare sempre senza `--chunk`.
@@ -78,11 +96,12 @@ Per il report completo lanciare sempre senza `--chunk`.
 
 ## Problemi noti dei controlli
 
+- Corretti il 15 dicembre: `lint` non controlla il rapporto di lunghezza sotto i 12 caratteri (C14 s117);
+  `measure` non legge più come virgoletta l'apice del possessivo plurale inglese (`parents’ house`).
 - `lint` non conosce i titoli tradotti: «Paradiso perduto» viene letto come nome mancante.
-- `measure` legge l'apice `’` come virgoletta: segnala frasi corrette (C07 s69, C31 s93).
-- `lint` segnala il rapporto di lunghezza su frasi di una parola: C14 s117, «Despair!» contro «Disperazione!».
 - Il misuratore è un minimo: scambi fra frasi di lunghezza simile non si vedono.
   Per questo i capitoli sfasati sono stati rifatti per intero, non solo dove il controllo segnalava.
+- Non c'è ancora un controllo sulle glosse: `manual.mjs` verifica chiavi e conteggio, non la qualità.
 
 ## File utili
 

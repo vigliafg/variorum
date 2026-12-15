@@ -1,0 +1,17 @@
+# Glosse italiane delle varianti di apparato di C02 (Lettera I).
+# Una riga per gruppo: <gruppo> = <testo italiano>.
+C02_app2_rg1 = OSSIA, IL PROMETEO MODERNO.
+C02_app4_rg1 = LETTERA I Alla signora Saville, Inghilterra.
+C02_app4_rg3 = LETTERA I. Alla signora Saville, Inghilterra.
+C02_app6_rg1 = per sempre costantemente visibile per più di metà dell'anno;
+C02_app8_rg2 = fenomeni
+C02_app10_rg1 = di luce eterna? retto da leggi diverse e in cui numerose circostanze impongono di credere che l'aspetto della natura differisca essenzialmente da tutto ciò di cui abbiamo esperienza.
+C02_app12_rg2 = tranquillizzare
+C02_app14_rg1 = di mare
+C02_app16_rg1 = Shakespeare
+C02_app18_rg2 = viaggio;
+C02_app20_rg2 = il loro
+C02_app22_rg2 = avvolti
+C02_app24_rg1 = pellicce, un
+C02_app26_rg2 = giugno;
+C02_app28_rg2 = ottima,

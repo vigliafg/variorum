@@ -1,0 +1,18 @@
+# Glosse italiane delle varianti di apparato di C04 (Lettera III).
+# Una riga per gruppo: <gruppo> = <testo italiano>.
+C04_app2_rg2 = Alla signora Saville, Inghilterra.
+C04_app4_rg1 = MIA CARA SORELLA,
+C04_app6_rg1 = mercantile
+C04_app8_rg1 = uomini d'equipaggio
+C04_app10_rg1 = arditi valorosi compagni, e in apparenza & io sono
+C04_app12_rg2 = L'aspetto del cielo è indicibilmente bello; sereno di giorno, e illuminato di notte dall'aurora boreale, che spande una tinta rosea sui cieli e sul mare che ne riflette lo splendore. Nessun incidente ci è finora occorso
+C04_app13_rg2 = ci,
+C04_app15_rg1 = violente e dure
+C04_app17_rg1 = lo spezzarsi, il portar via
+C04_app17_rg2 = lo spezzarsi
+C04_app19_rg2 = di un albero,
+C04_app21_rg2 = contento,
+C04_app23_rg2 = il tuo,
+C04_app25_rg2 = Ricordami a tutti i miei amici inglesi.
+C04_app27_rg1 = Affettuosamente tuo,
+C04_app29_rg1 = R. W.

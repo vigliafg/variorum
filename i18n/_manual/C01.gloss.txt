@@ -1,0 +1,13 @@
+# Glosse italiane delle varianti di apparato di C01.
+# Una riga per gruppo: <gruppo> = <testo italiano>.
+# Il segno di punteggiatura resta dove sta nell'originale.
+C01_app2_rg2 = PREFAZIONE.
+C01_app4_rg1 = Iliade,
+C01_app6_rg1 = Grecia, — Shakespeare,
+C01_app8_rg1 = Tempesta
+C01_app8_rg2 = Tempesta
+C01_app10_rg1 = Sogno di una notte di mezza estate,
+C01_app10_rg2 = Sogno di una notte di mezza estate,
+C01_app11_rg1 = — e
+C01_app13_rg1 = Paradise Lost,
+C01_app15_rg2 = cominciò,
