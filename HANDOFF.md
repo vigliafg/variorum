@@ -16,7 +16,7 @@ Qualità attesa: paragonabile a una traduzione umana.
 | `lint` | 0 segnalate |
 | `measure` | 0 sospette |
 | Capitoli rifatti a mano | 32 su 32 |
-| Glosse di apparato | Tutti tranne C08 e C33 (31 chunk su 33): 10.527 gruppi su 12.296; restano 1.769 gruppi e 1.732 testi |
+| Glosse di apparato | 33 chunk su 33 (100%): 12.296 gruppi su 12.296; 9.444 testi italiani distinti |
 | Commit | tutto in `main` fino a `70de79b`; le glosse dei batch fatti sono committate dopo; vedi `git log` |
 
 Gli ultimi tre capitoli vecchi, C07 (69 frasi), C19 (79) e C20 (65), sono stati rifatti a mano il 15 dicembre e verificati nell'app.
@@ -24,16 +24,15 @@ I falsi positivi di `lint` (C14 s117) e di `measure` (C07 s69, C31 s93) sono sta
 
 ## Cosa resta da fare
 
-1. Glosse di apparato per gli altri chunk, tre alla volta. Piano nella sezione sotto.
-2. Revisione umana dei capitoli vecchi, alla ricerca di scambi tra frasi di lunghezza simile.
+1. Revisione umana dei capitoli vecchi, alla ricerca di scambi tra frasi di lunghezza simile.
 
 ## Glosse dell'apparato
 
-Stato: **31 chunk su 33 fatti e verificati nell'app** (tutti tranne C08 e C33; 10.527 gruppi, 8.068 testi distinti).
+Stato: **33 chunk su 33 fatti e verificati nell'app** (12.296 gruppi, 9.444 testi italiani distinti).
 
-- I testi di variante sono **9.800 distinti** (39.310 parole) in **12.296 gruppi** di apparato. Restano 1.732 testi in 1.769 gruppi.
-- Prossimi chunk, in ordine di grandezza: C08 (988), C33 (781).
-- Ultimi chunk, in fondo: C08 (988), C33 (781), C13 (744), C27 (682), C14 (678).
+- I testi di variante sono **9.800 distinti** (39.310 parole) in **12.296 gruppi** di apparato: tutti glossati.
+- Le traduzioni sono 9.444 testi italiani distinti.
+- Ultimi chunk glossati: C08 (988), C33 (781), C13 (744), C27 (682), C14 (678).
 - Stima: circa 10 turni di lavoro in tutto (2 giornate). Il codice delle glosse non è più un costo: fatto.
 - Tempo misurato: C01 2 minuti e 27 secondi (di cui 1 minuto di scrittura); C02–C04 circa 10 minuti in tutto, compresa la verifica in app.
 
