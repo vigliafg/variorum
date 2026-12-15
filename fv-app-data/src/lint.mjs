@@ -76,8 +76,12 @@ function lintBlock(source, translated) {
   }
   const leftover = [...new Set((translated.match(ENGLISH) ?? []).map((w) => w.toLowerCase()))];
   if (leftover.length) problems.push(`inglese residuo: ${leftover.join(', ')}`);
+  // the ratio is meaningless on a very short sentence: one Italian word can be
+  // much longer than the English one (Despair! → Disperazione!)
   const ratio = translated.length / Math.max(source.length, 1);
-  if (ratio < 0.6 || ratio > 1.6) problems.push(`lunghezza anomala (${ratio.toFixed(2)}×)`);
+  if (source.length >= 12 && (ratio < 0.6 || ratio > 1.6)) {
+    problems.push(`lunghezza anomala (${ratio.toFixed(2)}×)`);
+  }
   const mentioned = NAMES.filter((name) => source.includes(name));
   for (const name of mentioned) {
     if (translated.includes(name)) continue;

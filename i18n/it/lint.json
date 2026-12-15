@@ -69,16 +69,7 @@
     "C14": {
       "blocks": 151,
       "translated": 151,
-      "issues": [
-        {
-          "witness": "1831",
-          "id": "s117",
-          "from": null,
-          "problems": [
-            "lunghezza anomala (1.63×)"
-          ]
-        }
-      ]
+      "issues": []
     },
     "C15": {
       "blocks": 96,
@@ -179,6 +170,6 @@
   "totals": {
     "blocks": 3357,
     "translated": 3357,
-    "flagged": 1
+    "flagged": 0
   }
 }

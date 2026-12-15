@@ -37,8 +37,9 @@ const BASE = JSON.parse(fs.readFileSync(path.resolve(ROOT, 'i18n', LANG, 'manife
 
 const numbers = (text) => (text.match(/\d+/g) ?? []).sort().join(',');
 // a quote is a double mark, an open single mark, or a close single mark that is
-// not an apostrophe between two letters (father’s, l’anima)
-const quoted = (text) => /[“«"»”‘]|(?<!\p{L})’|’(?!\p{L})/u.test(text);
+// not an apostrophe between two letters (father’s, l’anima) and not a plural
+// possessive before a lowercase word (parents’ house, days’ journey)
+const quoted = (text) => /[“«"»”‘]|(?<!\p{L})’|’(?!\p{L})(?!\s+\p{Ll})/u.test(text);
 
 function correlation(xs, ys) {
   if (xs.length < 3) return 1;
