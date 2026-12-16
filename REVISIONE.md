@@ -36,14 +36,14 @@ Legenda: **Rivisto** = confronto frase per frase concluso; **Da rileggere** = an
 | C25 | chapter_xviii, chapter_xix | 111 | 417 | Rivisto (16 dicembre 2026) |
 | C26 | chapter_xx | 144 | 573 | Rivisto (16 dicembre 2026) |
 | C27 | chapter_xxi | 142 | 638 | Rivisto (16 dicembre 2026) |
-| C28 | chapter_xxii | 34 | 133 | Da rileggere |
-| C29 | chapter_xxii | 111 | 448 | Da rileggere |
-| C30 | chapter_xxiii | 102 | 448 | Da rileggere |
+| C28 | chapter_xxii | 34 | 133 | Rivisto (16 dicembre 2026) |
+| C29 | chapter_xxii | 111 | 448 | Rivisto (16 dicembre 2026) |
+| C30 | chapter_xxiii | 102 | 448 | Rivisto (16 dicembre 2026) |
 | C31 | chapter_xxiv | 114 | 585 | Da rileggere |
 | C32 | chapter_xxiv | 51 | 233 | Da rileggere |
 | C33 | chapter_xxiv | 214 | 740 | Da rileggere |
 
-Totale: 33 chunk, 3.357 frasi. Rivisti 27 chunk su 33; restano 6 chunk.
+Totale: 33 chunk, 3.357 frasi. Rivisti 30 chunk su 33; restano 3 chunk.
 
 ## Correzioni del primo blocco (C01–C03)
 
@@ -89,3 +89,7 @@ Totale: 33 chunk, 3.357 frasi. Rivisti 27 chunk su 33; restano 6 chunk.
 ## Correzioni del nono blocco (C25–C27)
 
 - Nessuna correzione: il «Vattene!» ripetuto in C26 è presente due volte nella fonte.
+
+## Correzioni del decimo blocco (C28–C30)
+
+- Nessuna correzione: conteggi, duplicati, numeri e lunghezze sono a posto.
