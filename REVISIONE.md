@@ -12,9 +12,9 @@ Legenda: **Rivisto** = confronto frase per frase concluso; **Da rileggere** = an
 | C01 | introduction_preface | 115 | 17 | Rivisto (16 dicembre 2026) |
 | C02 | introduction_preface, letter_i | 57 | 31 | Rivisto (16 dicembre 2026) |
 | C03 | letter_ii | 54 | 46 | Rivisto (16 dicembre 2026) |
-| C04 | letter_iii | 22 | 32 | Da rileggere |
-| C05 | letter_iv | 61 | 29 | Da rileggere |
-| C06 | letter_iv | 57 | 40 | Da rileggere |
+| C04 | letter_iii | 22 | 32 | Rivisto (16 dicembre 2026) |
+| C05 | letter_iv | 61 | 29 | Rivisto (16 dicembre 2026) |
+| C06 | letter_iv | 57 | 40 | Rivisto (16 dicembre 2026) |
 | C07 | chapter_i | 69 | 38 | Da rileggere |
 | C08 | chapter_ii, chapter_iii | 208 | 798 | Da rileggere |
 | C09 | chapter_iv | 86 | 439 | Da rileggere |
@@ -43,10 +43,17 @@ Legenda: **Rivisto** = confronto frase per frase concluso; **Da rileggere** = an
 | C32 | chapter_xxiv | 51 | 233 | Da rileggere |
 | C33 | chapter_xxiv | 214 | 740 | Da rileggere |
 
-Totale: 33 chunk, 3.357 frasi. Rivisti 3 chunk su 33; restano 30 chunk.
+Totale: 33 chunk, 3.357 frasi. Rivisti 6 chunk su 33; restano 27 chunk.
 
 ## Correzioni del primo blocco (C01–C03)
 
 - C01: aggiunto «occhi» nella frase 69; corretti «voli aerei» in «voli leggeri», «La notte invecchiava» in «La notte declinava» e la punteggiatura di due frasi.
 - C02: corretti «Animato» in «Animati», «effluvi» in «effusioni», «ordine morente» in «ordine in punto di morte», «primo corso» in «primo indirizzo», «mi assunsi» in «mi feci assumere», «poteva passare» in «avrei potuto trascorrere» e la firma «WALTON».
-- C03: ripristinata la traduzione delle frasi 41 e 45, che erano mancanti, e rimosse due frasi duplicate; corretti «capitano in seconda» in «capitano», «antica promessa» in «antica amata», «mite e pure coraggioso» e la resa di «detracts from».
+- C03: ripristinata la traduzione delle frasi 41 e 45, che erano mancanti, e rimosse due frasi duplicate; corretti «capitano in seconda» in «nostromo», «antica promessa» in «antica amata», «mite e pure coraggioso» e la resa di «detracts from».
+
+## Correzioni del secondo blocco (C04–C06)
+
+- C04: normalizzata l'intestazione «MIA CARA SORELLA,» al posto delle maiuscole spaziate della fonte.
+- C05: resa più chiara la frase 15 («udimmo il mare agitarsi in profondità»).
+- C06: sistemata la punteggiatura delle battute (virgole dopo le virgolette e virgoletta mancante nella frase 50).
+- C03: corretto «capitano» in «nostromo» per coerenza con C05 (la fonte usa «master»).
