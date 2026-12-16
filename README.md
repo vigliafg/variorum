@@ -43,6 +43,9 @@ git -C .cache/fv-data sparse-checkout set \
 node fv-app-data/src/build.mjs
 ```
 
+Il workflow CI usa il commit fissato di `fv-data`
+`2debfb706fbe0c1cc2c90b5a75d41b5591aef9c4`, lo stesso usato per la 0.10.0.
+
 Avviare lo sviluppo:
 
 ```bash
@@ -64,6 +67,22 @@ I percorsi sono relativi, quindi l'app funziona anche in una sottocartella.
 
 Per il preview statico dietro un hostname personalizzato, impostare
 `__VITE_ADDITIONAL_SERVER_ALLOWED_HOSTS=<hostname>` nell'ambiente.
+
+## Integrazione continua e artefatti
+
+Il workflow [`.github/workflows/ci.yml`](.github/workflows/ci.yml) parte con push su `main`,
+tag `v*`, pull request su `main` e avvio manuale. Con Node 22:
+
+- esegue `npm --prefix fv-app ci`, `npm run typecheck` e `npm run build`;
+- scarica i sorgenti `fv-data` al commit fissato
+  `2debfb706fbe0c1cc2c90b5a75d41b5591aef9c4`, con sparse checkout di
+  `2023-variorum-chapters` e `2023-standoff_Spine`;
+- esegue `checkchars`, `lint` (copertura 100%) e `measure` (0 sospette); le 8
+  segnalazioni note di `lint` sono mostrate ma non bloccano la CI;
+- prepara gli artefatti statici della 0.10.0, conservati 30 giorni:
+  - `variorum-0.10.0-static`: contenuto di `fv-app/dist/`;
+  - `variorum-0.10.0-static-tarball`: `variorum-0.10.0-static.tar.gz` e
+    `variorum-0.10.0-static.tar.gz.sha256`.
 
 ## Comandi utili
 

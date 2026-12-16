@@ -17,7 +17,7 @@ Qualità attesa: paragonabile a una traduzione umana.
 | `measure` | 0 sospette |
 | Capitoli rifatti a mano | 32 su 32 |
 | Glosse di apparato | 33 chunk su 33 (100%): 12.296 gruppi su 12.296; 9.444 testi italiani distinti |
-| Commit | tutto in `main` fino a `70de79b`; glosse e correzione della card delle varianti assenti fino a `8729f98`; correzioni end-to-end e pacchetto offline esteso in commit locali successivi, senza push; vedi `git log` |
+| Commit | `main` a `0272809` (workflow CI, icone PWA, cache offline); tag locale `v0.10.0` su `0272809`, non pushato |
 
 Gli ultimi tre capitoli vecchi, C07 (69 frasi), C19 (79) e C20 (65), sono stati rifatti a mano il 15 dicembre e verificati nell'app.
 I falsi positivi di `lint` (C14 s117) e di `measure` (C07 s69, C29 s31, C31 s93, C33 s92 e seguenti con caporale di chiusura a fine frase) sono stati corretti nei controlli.
@@ -50,6 +50,18 @@ Nota offline (16 dicembre 2026): il pacchetto include ora anche `plugins.json`, 
 - Offline, da cache appena scaricata: home con 33 unità e 5 edizioni; lettore 1818 con pannello Traduzione al primo uso (60 frasi riusate, 9 divergenze) e dopo reload; 1831 `chapter_i` con 69 frasi; pagina Revisione con 8 frasi, reload, segno Ok e CSV.
 - 14 controlli superati su 14. Nessuna richiesta di risorsa mancante offline. Unico avviso console: 405 dallo script beacon del preview, non dall'app.
 - Il preview statico resta attivo sulla porta 3000; il server Vite dev è stato fermato per la prova.
+
+## Workflow CI e artefatti statici (16 dicembre 2026)
+
+- Workflow in `.github/workflows/ci.yml`: push su `main`, tag `v*`, pull request su `main` e avvio manuale; Node 22.
+- Passi: `npm --prefix fv-app ci`, `npm run typecheck`, sorgenti `fv-data`, build dati, `extract.mjs`, `checkchars`, `lint` con copertura 100%, `measure` con 0 sospette, `npm run build`.
+- `fv-data` è fissato al commit `2debfb706fbe0c1cc2c90b5a75d41b5591aef9c4`, lo stesso usato per la 0.10.0, con sparse checkout di `2023-variorum-chapters` e `2023-standoff_Spine`. Il fetch usa lo SHA esatto, quindi l'artefatto statico si può ricostruire nel tempo.
+- Le 8 segnalazioni note di `lint` (C33) sono stampate ma non bloccano la CI.
+- Il workflow prepara due artefatti, conservati 30 giorni:
+  - `variorum-0.10.0-static`: contenuto di `fv-app/dist/`;
+  - `variorum-0.10.0-static-tarball`: `variorum-0.10.0-static.tar.gz` e `variorum-0.10.0-static.tar.gz.sha256`.
+- Il doppio `npm run data` è voluto: il secondo, dentro `npm run build`, inserisce in `dist` il report `lint` aggiornato (`review.json`) e la copertura completa.
+- Verifica locale del 16 dicembre 2026: tutti i passi superati (`checkchars` senza caratteri non latini, `lint` 3.357/3.357 frasi con 8 segnalate, `measure` 0 sospette su 3.357, build superata, tarball di 3,0 MB con checksum `OK`). Il workflow non è ancora stato eseguito su GitHub.
 
 ## Revisione del testo base
 
@@ -119,8 +131,15 @@ Per ogni capitolo:
    kill $(lsof -t -i:3000); cd fv-app && npm run dev
    ```
    Il build cancella `fv-app/data/i18n`: senza riavvio l'app mostra i testi vecchi.
-   Dopo un ripristino della macchina, se manca `.cache/fv-data`, clonare `fv-data` con
-   `--sparse` e attivare `2023-variorum-chapters` e `2023-standoff_Spine`.
+   Dopo un ripristino della macchina, se manca `.cache/fv-data`, scaricare il commit fissato:
+   ```
+   git init .cache/fv-data
+   git -C .cache/fv-data remote add origin https://github.com/FrankensteinVariorum/fv-data.git
+   git -C .cache/fv-data fetch --depth 1 --filter=blob:none origin 2debfb706fbe0c1cc2c90b5a75d41b5591aef9c4
+   git -C .cache/fv-data sparse-checkout init --cone
+   git -C .cache/fv-data sparse-checkout set 2023-variorum-chapters 2023-standoff_Spine
+   git -C .cache/fv-data checkout -q FETCH_HEAD
+   ```
    Dopo `npm install` in `fv-app`, ricreare il link con `cloud_show_dev_server`.
    Dopo `build.mjs` **riavviare sempre Vite** (kill del PID sulla porta 3000 e `npm run dev`):
    altrimenti serve i file `data/i18n` vecchi o risponde con la pagina HTML.
