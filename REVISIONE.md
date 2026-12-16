@@ -18,9 +18,9 @@ Legenda: **Riletto frase per frase** = confronto riga per riga con la fonte ingl
 | C07 | chapter_i | 69 | 38 | Riletto frase per frase (16 dicembre 2026) |
 | C08 | chapter_ii, chapter_iii | 208 | 798 | Riletto frase per frase (16 dicembre 2026) |
 | C09 | chapter_iv | 86 | 439 | Riletto frase per frase (16 dicembre 2026) |
-| C10 | chapter_v | 96 | 408 | Solo scansioni automatiche |
-| C11 | chapter_vi | 68 | 354 | Solo scansioni automatiche |
-| C12 | chapter_vi | 55 | 277 | Solo scansioni automatiche |
+| C10 | chapter_v | 96 | 408 | Riletto frase per frase (16 dicembre 2026) |
+| C11 | chapter_vi | 68 | 354 | Riletto frase per frase (16 dicembre 2026) |
+| C12 | chapter_vi | 55 | 277 | Riletto frase per frase (16 dicembre 2026) |
 | C13 | chapter_vii | 194 | 666 | Solo scansioni automatiche |
 | C14 | chapter_viii | 151 | 627 | Solo scansioni automatiche |
 | C15 | chapter_ix | 96 | 443 | Solo scansioni automatiche |
@@ -43,7 +43,7 @@ Legenda: **Riletto frase per frase** = confronto riga per riga con la fonte ingl
 | C32 | chapter_xxiv | 51 | 233 | Solo scansioni automatiche |
 | C33 | chapter_xxiv | 214 | 740 | Solo scansioni automatiche |
 
-Totale: 33 chunk, 3.357 frasi. Riletti frase per frase: 9 chunk su 33. Solo scansioni automatiche: 24 chunk (C10–C33).
+Totale: 33 chunk, 3.357 frasi. Riletti frase per frase: 12 chunk su 33. Solo scansioni automatiche: 21 chunk (C13–C33).
 
 ## Correzioni del primo blocco (C01–C03)
 
@@ -66,7 +66,9 @@ Totale: 33 chunk, 3.357 frasi. Riletti frase per frase: 9 chunk su 33. Solo scan
 
 ## Correzioni del quarto blocco (C10–C12)
 
-- Nessuna correzione: conteggi, duplicati, numeri e lunghezze sono a posto.
+- C10: corretti «fu preso da convulsa» in «fu scosso da convulsioni», «in miseria» in «miseramente», la sintassi di «Ricordo la prima volta...» e la punteggiatura di cinque battute.
+- C11: corretti «ceppo» in «ceppo ai piedi», l'apostrofo di «l'idea», una concordanza e «compiaciuto» in «concederti».
+- C12: corretti l'iniziale di «Esclamai», la punteggiatura di una battuta, l'ordine di «racconti meravigliosi...» e «Il mio animo era alto» in «Ero di ottimo umore...».
 
 ## Correzioni del quinto blocco (C13–C15)
 
