@@ -1,31 +1,68 @@
 # Frankenstein Variorum — edizione portabile
 
-Versione **0.10.0** — base web/PWA.
+Versione **0.10.0** — app web installabile.
 
 Edizione digitale portatile del *Frankenstein Variorum*: confronta cinque versioni del romanzo
 (MS, 1818, Thomas, 1823, 1831), mostra l'apparato critico, la traduzione italiana completa,
 le glosse italiane, la ricerca e la pagina di revisione.
 
-## Stato della release
+## Cosa contiene
 
-Questa è una release **web/PWA**. Non contiene pacchetti nativi per Android, iOS, Windows,
-macOS o Linux. L'app si può ospitare su un sito statico e installare come PWA dal browser.
+- Traduzione italiana completa: 33 parti su 33, 3.357 frasi su 3.357.
+- Glosse dell'apparato: 12.296 gruppi su 12.296, 9.444 testi italiani diversi.
+- Funzionamento senza connessione dopo il download.
+- Icone per telefono, tablet e computer.
 
-- Traduzione: 33 chunk su 33, 3.357 frasi su 3.357.
-- Glosse: 12.296 gruppi su 12.296, 9.444 testi italiani distinti.
-- Offline: il pulsante **Salva offline** scarica indice, ricerca, 33 chunk, 33 chunk italiani
-  con glosse, `review.json`, `plugins.json`, shell, CSS e modulo della traduzione.
-- Dopo il download, lettore, pannello Traduzione e pagina Revisione funzionano senza rete.
-- L'offline richiede **HTTPS o localhost** (service worker e Cache Storage). Non aprire
-  `dist/index.html` con `file://`: l'app non funziona in quel modo.
+Questa versione è pensata per il web. Non contiene programmi da installare da App Store,
+Play Store o altri negozi. Si usa nel browser e si può aggiungere alla schermata iniziale
+come un'app.
 
-## Requisiti
+## Come usare l'app
 
-- Node.js 22 o successivo (verificato con Node 24.22.1 e npm 11.19.1).
-- Git.
-- Per rigenerare i dati: sorgenti TEI/XML `fv-data`.
+### Aprire l'app nel browser
 
-## Avvio rapido
+Apri l'indirizzo del sito nel browser. L'app funziona senza installare nulla.
+
+### Installare l'app sul dispositivo
+
+Puoi aggiungere l'app alla schermata iniziale o al menu delle app:
+
+- **Android, con Chrome**: apri il menu del browser (i tre puntini) e tocca **Installa app**
+  o **Aggiungi a schermata Home**.
+- **iPhone e iPad, con Safari**: tocca **Condividi** e poi **Aggiungi a schermata Home**.
+- **Computer, con Chrome o Edge**: cerca **Installa** nella barra dell'indirizzo o nel menu
+  del browser.
+
+L'installazione funziona solo se il sito usa una connessione sicura (**HTTPS**).
+
+### Usare l'app senza connessione
+
+1. Apri l'app con la connessione attiva.
+2. Premi **Salva offline** e attendi il messaggio **Offline pronto**.
+3. Chiudi la connessione. L'app funziona ancora: lettore, traduzione, revisione e confronto.
+
+Non aprire il file `index.html` con un doppio clic. Il browser non permette il salvataggio
+offline sui file locali. Serve un indirizzo web sicuro (HTTPS) oppure `localhost`.
+
+## Pubblicare l'app
+
+Per pubblicare l'app serve uno spazio web con HTTPS.
+
+1. Prendi il contenuto della cartella `fv-app/dist/`. Lo trovi anche tra i file pronti
+   scaricabili da GitHub Actions (vedi sotto), con il nome `variorum-0.10.0-static`.
+2. Carica tutto il contenuto su uno spazio web con HTTPS. Puoi usare anche una sottocartella.
+3. Apri l'indirizzo nel browser. L'app funziona subito e si può installare.
+
+I collegamenti tra i file sono relativi: l'app funziona anche dentro una sottocartella.
+
+## Preparare l'app dal codice
+
+Per lavorare al codice servono:
+
+- **Node.js 22** o successivo (verificato con Node 24.22.1 e npm 11.19.1).
+- **Git**.
+
+Scarica il codice e installa i componenti:
 
 ```bash
 git clone https://github.com/vigliafg/variorum.git
@@ -33,89 +70,101 @@ cd variorum
 npm --prefix fv-app ci
 ```
 
-I dati generati in `fv-app/public/data/` non sono versionati. Per crearli, clonare i sorgenti
-`fv-data` con sparse checkout:
+I dati dell'app non sono inclusi nel codice. Scarica i testi di partenza di `fv-data` e
+crea i dati con questi comandi:
 
 ```bash
-git clone --sparse https://github.com/FrankensteinVariorum/fv-data.git .cache/fv-data
-git -C .cache/fv-data sparse-checkout set \
-  2023-variorum-chapters 2023-standoff_Spine
+git init .cache/fv-data
+git -C .cache/fv-data remote add origin https://github.com/FrankensteinVariorum/fv-data.git
+git -C .cache/fv-data fetch --depth 1 --filter=blob:none origin 2debfb706fbe0c1cc2c90b5a75d41b5591aef9c4
+git -C .cache/fv-data sparse-checkout init --cone
+git -C .cache/fv-data sparse-checkout set 2023-variorum-chapters 2023-standoff_Spine
+git -C .cache/fv-data checkout -q FETCH_HEAD
 node fv-app-data/src/build.mjs
 ```
 
-Il workflow CI usa il commit fissato di `fv-data`
-`2debfb706fbe0c1cc2c90b5a75d41b5591aef9c4`, lo stesso usato per la 0.10.0.
+Questi comandi usano la versione fissata `2debfb706fbe0c1cc2c90b5a75d41b5591aef9c4` dei
+testi di partenza, la stessa usata per la versione 0.10.0. L'app è pronta all'indirizzo
+`http://localhost:3000`.
 
-Avviare lo sviluppo:
+Avvia l'app in sviluppo:
 
 ```bash
 npm run dev
 ```
 
-Vite ascolta sulla porta 3000.
-
-## Build e preview statica
+### Creare il sito pronto per il web
 
 ```bash
 npm run build
 npm --prefix fv-app run preview
 ```
 
-`npm run build` rigenera i dati e poi crea `fv-app/dist/`. La build di produzione è un sito
-statico autonomo: pubblicare il contenuto di `fv-app/dist/` su qualunque hosting HTTPS.
-I percorsi sono relativi, quindi l'app funziona anche in una sottocartella.
+`npm run build` rigenera i dati e crea la cartella `fv-app/dist/`. Quella cartella è il sito
+pronto da pubblicare. `npm --prefix fv-app run preview` mostra il sito su
+`http://localhost:3000`.
 
-Per il preview statico dietro un hostname personalizzato, impostare
-`__VITE_ADDITIONAL_SERVER_ALLOWED_HOSTS=<hostname>` nell'ambiente.
-
-## Integrazione continua e artefatti
-
-Il workflow [`.github/workflows/ci.yml`](.github/workflows/ci.yml) parte con push su `main`,
-tag `v*`, pull request su `main` e avvio manuale. Con Node 22:
-
-- esegue `npm --prefix fv-app ci`, `npm run typecheck` e `npm run build`;
-- scarica i sorgenti `fv-data` al commit fissato
-  `2debfb706fbe0c1cc2c90b5a75d41b5591aef9c4`, con sparse checkout di
-  `2023-variorum-chapters` e `2023-standoff_Spine`;
-- esegue `checkchars`, `lint` (copertura 100%) e `measure` (0 sospette); le 8
-  segnalazioni note di `lint` sono mostrate ma non bloccano la CI;
-- prepara gli artefatti statici della 0.10.0, conservati 30 giorni:
-  - `variorum-0.10.0-static`: contenuto di `fv-app/dist/`;
-  - `variorum-0.10.0-static-tarball`: `variorum-0.10.0-static.tar.gz` e
-    `variorum-0.10.0-static.tar.gz.sha256`.
+Se usi un nome di sito diverso da `localhost` per la prova, imposta la variabile
+`__VITE_ADDITIONAL_SERVER_ALLOWED_HOSTS` con quel nome.
 
 ## Comandi utili
 
 ```bash
-npm run typecheck                         # controllo TypeScript
-node fv-app-data/src/build.mjs            # rigenera fv-app/public/data/
-node fv-app-data/src/checkchars.mjs       # controllo caratteri
-node fv-app-data/src/lint.mjs --lang it   # controllo traduzione
-node fv-app-data/src/measure.mjs --lang it # controllo lunghezze
+npm run typecheck                          # controllo del codice
+node fv-app-data/src/build.mjs             # rigenera i dati dell'app
+node fv-app-data/src/checkchars.mjs        # controllo dei caratteri
+node fv-app-data/src/lint.mjs --lang it    # controllo della traduzione
+node fv-app-data/src/measure.mjs --lang it # controllo degli allineamenti
 ```
 
-Per modificare la traduzione italiana si usano i file in `i18n/_manual/` e
+Per modificare la traduzione italiana si usano i file in `i18n/_manual/` e il comando
 `fv-app-data/src/manual.mjs --lang it --chunk Cxx`. Dettagli in [HANDOFF.md](HANDOFF.md) e
 [REVISIONE.md](REVISIONE.md).
 
+## File pronti e controlli automatici
+
+A ogni modifica inviata su `main`, a ogni versione contrassegnata con un tag `v*` e a ogni
+proposta di modifica, il servizio GitHub Actions esegue il controllo automatico definito in
+[`.github/workflows/ci.yml`](.github/workflows/ci.yml). Il controllo automatico:
+
+- installa i componenti e controlla il codice;
+- scarica i testi `fv-data` nella versione fissata
+  `2debfb706fbe0c1cc2c90b5a75d41b5591aef9c4`;
+- esegue i controlli dei caratteri, della traduzione e degli allineamenti;
+- crea il sito statico e lo prepara in due file scaricabili:
+  - `variorum-0.10.0-static`: il contenuto di `fv-app/dist/`;
+  - `variorum-0.10.0-static-tarball`: l'archivio
+    `variorum-0.10.0-static.tar.gz` e il file di controllo
+    `variorum-0.10.0-static.tar.gz.sha256`.
+
+I due file restano disponibili per 30 giorni. Si scaricano dalla pagina **Actions** su
+GitHub, aprendo l'ultima esecuzione e poi la sezione **Artifacts**.
+
+Il controllo della traduzione richiede il 100% delle frasi tradotte e zero frasi sospette.
+Le 8 segnalazioni note di `lint` vengono mostrate ma non bloccano il controllo automatico.
+
 ## Struttura
 
-- `fv-app/`: app Lit + Vite, PWA, service worker e CSS.
-- `fv-app-data/`: conversione TEI/XML → JSON, controlli e strumenti di traduzione.
-- `i18n/`: testi inglesi di origine e traduzioni/glosse italiane.
+- `fv-app/`: codice dell'app, immagini e stili.
+- `fv-app-data/`: strumenti per preparare i dati e fare i controlli.
+- `i18n/`: testi inglesi di partenza, traduzione italiana e glosse.
 - `HANDOFF.md`, `REVISIONE.md`: metodo di lavoro e stato della revisione.
 - `CHANGELOG.md`: note di rilascio.
 
 ## Verifiche della release
 
-- Suite end-to-end nel browser: 130 controlli superati su 130.
-- Build di produzione con preview statico: download da cache vuota e controlli offline
-  superati (14 su 14) per home, lettore, Traduzione, Revisione e CSS.
+- 130 controlli nel browser superati su 130.
+- Prova del sito pubblicato: 14 controlli superati su 14, con download da memoria vuota,
+  lettura, traduzione, revisione e stili senza connessione.
+- Prova senza connessione con le icone: 82 risorse nella memoria del browser, comprese
+  le 6 icone, tutte disponibili senza rete.
 - `npm run typecheck` e `npm run build` superati.
+- Controllo automatico GitHub superato su `main`; caricati `variorum-0.10.0-static` e
+  `variorum-0.10.0-static-tarball`.
 
 ## Licenze
 
-- **Codice** (`fv-app/`, `fv-app-data/` e script): GNU Affero General Public License 3.0
+- **Codice** (`fv-app/`, `fv-app-data/` e programmi di supporto): GNU Affero General Public License 3.0
   (AGPL-3.0), testo in [LICENSE](LICENSE).
 - **Contenuti dell'edizione**, incluse traduzioni e glosse: Creative Commons
   Attribution-NonCommercial 4.0 International (CC BY-NC 4.0), testo in
