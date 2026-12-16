@@ -20,7 +20,7 @@ Era mio temperamento evitare la folla, e legarmi con fervore a pochi.
 Ero dunque indifferente ai miei compagni di scuola in generale; ma mi unii con i vincoli della più stretta amicizia a uno di loro.
 Henry Clerval era figlio di un mercante di Ginevra.
 Era un ragazzo di talento e di fantasia singolari.
-Amava l'impresa, la fatica e persino il pericolo per se stessi.
+Amava l'impresa, la fatica e persino il pericolo per il loro stesso valore.
 Aveva letto a fondo i libri di cavalleria e di romanzo.
 Componeva canti eroici, e cominciò a scrivere molti racconti di incantesimi e di avventure cavalleresche.
 Cercava di farci recitare commedie e di farci entrare in mascherate, in cui i personaggi erano presi dagli eroi di Roncisvalle, dalla Tavola Rotonda di re Artù e dalla schiera cavalleresca che versò il suo sangue per riscattare il Santo Sepolcro dalle mani degli infedeli.
@@ -32,7 +32,7 @@ Il mio temperamento era talvolta violento, e le mie passioni impetuose; ma per q
 Confesso che né la struttura delle lingue, né il codice dei governi, né la politica dei vari stati avevano attrattive per me.
 Erano i segreti del cielo e della terra che desideravo imparare; e, che mi occupassi della sostanza esteriore delle cose o dello spirito interiore della natura e dell'anima misteriosa dell'uomo, le mie ricerche erano dirette ai segreti metafisici, o, nel senso più alto, fisici del mondo.
 Intanto Clerval si occupava, per così dire, delle relazioni morali delle cose.
-Il palcoscenico affaccendato della vita, le virtù degli eroi e le azioni degli uomini erano il suo tema; e la sua speranza e il suo sogno era di diventare uno di quelli il cui nome è tramandato dalla storia come benefattore generoso e avventuroso della nostra specie.
+Il palcoscenico affaccendato della vita, le virtù degli eroi e le azioni degli uomini erano il suo tema; e la sua speranza e il suo sogno era di diventare uno di quelli i cui nomi sono tramandati dalla storia come benefattori generosi e avventurosi della nostra specie.
 L'anima santa di Elizabeth splendeva come una lampada votiva nella nostra casa tranquilla.
 La sua simpatia era nostra; il suo sorriso, la sua voce dolce, lo sguardo soave dei suoi occhi celesti erano sempre lì per benedirci e animarci.
 Era lo spirito vivo dell'amore, che ammorbidisce e attrae: sarei potuto diventare cupo nello studio, ruvido per l'ardore della mia natura, se lei non fosse stata lì a piegarmi a una parvenza della sua dolcezza.
@@ -100,7 +100,7 @@ Sul principio aveva ceduto alle nostre preghiere; ma quando seppe che la vita de
 Assistette il suo letto di malata; le sue cure vigili trionfarono sulla malignità del male; Elizabeth fu salvata, ma le conseguenze di questa imprudenza furono fatali a chi l'aveva salvata.
 Il terzo giorno mia madre si ammalò; la sua febbre era accompagnata dai sintomi più allarmanti, e i volti dei medici che la curavano predicevano l'esito peggiore.
 Sul letto di morte la fortezza e la bontà di questa donna, la migliore di tutte, non l'abbandonarono.
-Unì le mani di Elizabeth e le mie: «Figli miei» disse «le mie più ferme speranze di felicità futura erano poste nella prospettiva della vostra unione.
+Unì le mani di Elizabeth e le mie: «Figli miei», disse, «le mie più ferme speranze di felicità futura erano poste nella prospettiva della vostra unione.
 Questa attesa sarà ora la consolazione di vostro padre.
 Elizabeth, amore mio, devi prendere il mio posto presso i miei figli più piccoli.
 Ahimè!
@@ -149,9 +149,9 @@ Il caso — o piuttosto l'influenza malvagia, l'Angelo della Distruzione, che af
 Era un uomo rozzo, ma profondamente imbevuto dei segreti della sua scienza.
 Mi fece varie domande sui miei progressi nei diversi rami della scienza che appartengono alla filosofia naturale.
 Risposi con noncuranza; e, in parte per disprezzo, citai i nomi dei miei alchimisti come i principali autori che avevo studiato.
-Il professore sgranò gli occhi: «Avete» disse «davvero passato il tempo a studiare simili sciocchezze?»
+Il professore sgranò gli occhi: «Avete», disse, «davvero passato il tempo a studiare simili sciocchezze?»
 Risposi affermativamente.
-«Ogni minuto» continuò il signor Krempe con calore «ogni istante che avete sprecato su quei libri è del tutto e interamente perduto.
+«Ogni minuto», continuò il signor Krempe con calore, «ogni istante che avete sprecato su quei libri è del tutto e interamente perduto.
 Avete caricato la memoria di sistemi confutati e di nomi inutili.
 Buon Dio! in quale terra deserta avete vissuto, dove nessuno è stato così gentile da informarvi che queste fantasie, che avete assorbito con tanta avidità, hanno mille anni, e sono tanto stantie quanto antiche?
 Non mi aspettavo certo, in questa età illuminata e scientifica, di trovare un discepolo di Alberto Magno e di Paracelso.
@@ -168,7 +168,7 @@ L'ambizione del ricercatore pareva limitarsi all'annientamento di quelle visioni
 Mi si chiedeva di scambiare chimere di grandezza senza limiti con realtà di poco valore.
 Tali furono le mie riflessioni nei primi due o tre giorni del mio soggiorno a Ingolstadt, passati soprattutto a conoscere i luoghi e i principali abitanti della mia nuova dimora.
 Ma quando cominciò la settimana seguente, pensai alle informazioni che il signor Krempe mi aveva dato sulle lezioni.
-E sebbene non potessi acconsentire ad andare ad ascoltare quel ometto presuntuoso che recitava frasi dal pulpito, ricordai ciò che aveva detto del signor Waldman, che non avevo mai visto, perché fino allora era stato fuori città.
+E sebbene non potessi acconsentire ad andare ad ascoltare quell'ometto presuntuoso che recitava frasi dal pulpito, ricordai ciò che aveva detto del signor Waldman, che non avevo mai visto, perché fino allora era stato fuori città.
 In parte per curiosità, in parte per pigrizia, entrai nell'aula, dove poco dopo entrò il signor Waldman.
 Questo professore era molto diverso dal suo collega.
 Sembrava avere circa cinquant'anni, ma con un aspetto che esprimeva la massima benevolenza; pochi capelli grigi gli coprivano le tempie, ma quelli sulla nuca erano quasi neri.
@@ -176,7 +176,7 @@ La persona era bassa, ma notevolmente eretta; e la voce la più dolce che avessi
 Cominciò la lezione con una ricapitolazione della storia della chimica e dei vari miglioramenti fatti da diversi uomini di scienza, pronunciando con fervore i nomi dei più illustri scopritori.
 Passò poi a una rapida rassegna dello stato presente della scienza, e spiegò molti dei suoi termini elementari.
 Dopo aver fatto alcuni esperimenti preparatori, concluse con un panegirico della chimica moderna, le cui parole non dimenticherò mai: —
-«Gli antichi maestri di questa scienza» disse «promettevano impossibilità, e non facevano nulla.
+«Gli antichi maestri di questa scienza», disse, «promettevano impossibilità, e non facevano nulla.
 I maestri moderni promettono molto poco; sanno che i metalli non si possono trasmutare, e che l'elisir di vita è una chimera.
 Ma questi filosofi, le cui mani sembrano fatte solo per brancolare nel fango, e i cui occhi per fissarsi sul microscopio o sul crogiuolo, hanno davvero compiuto miracoli.
 Penetrano nei recessi della natura, e mostrano come ella opera nei suoi nascondigli.
@@ -199,7 +199,7 @@ Ci avevano lasciato, come compito più facile, il dare nuovi nomi, e il disporre
 Le fatiche degli uomini di genio, per quanto male dirette, non falliscono quasi mai di volgersi alla fine a solido vantaggio dell'umanità.»
 Ascoltai le sue parole, pronunciate senza presunzione né affettazione; e poi aggiunsi che la sua lezione aveva rimosso i miei pregiudizi contro i chimici moderni; mi espressi in termini misurati, con la modestia e il rispetto dovuti da un giovane al suo precettore, senza lasciarmi sfuggire (l'inesperienza della vita me ne avrebbe fatto vergognare) nulla dell'entusiasmo che stimolava i miei futuri lavori.
 Gli chiesi consiglio sui libri che dovevo procurarmi.
-«Sono felice» disse il signor Waldman «di aver guadagnato un discepolo; e se la vostra applicazione uguaglierà il vostro ingegno, non dubito del vostro successo.
+«Sono felice», disse il signor Waldman, «di aver guadagnato un discepolo; e se la vostra applicazione uguaglierà il vostro ingegno, non dubito del vostro successo.
 La chimica è quel ramo della filosofia naturale in cui i maggiori progressi sono stati fatti e possono esser fatti: per questo ne ho fatto il mio studio particolare; ma al tempo stesso non ho trascurato gli altri rami della scienza.
 Un uomo sarebbe ben misero chimico se si occupasse solo di quel dipartimento del sapere umano.
 Se il vostro desiderio è diventare davvero un uomo di scienza, e non solo un piccolo sperimentatore, vi consiglio di applicarvi a ogni ramo della filosofia naturale, compresa la matematica.»

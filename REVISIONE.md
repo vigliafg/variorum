@@ -15,9 +15,9 @@ Legenda: **Rivisto** = confronto frase per frase concluso; **Da rileggere** = an
 | C04 | letter_iii | 22 | 32 | Rivisto (16 dicembre 2026) |
 | C05 | letter_iv | 61 | 29 | Rivisto (16 dicembre 2026) |
 | C06 | letter_iv | 57 | 40 | Rivisto (16 dicembre 2026) |
-| C07 | chapter_i | 69 | 38 | Da rileggere |
-| C08 | chapter_ii, chapter_iii | 208 | 798 | Da rileggere |
-| C09 | chapter_iv | 86 | 439 | Da rileggere |
+| C07 | chapter_i | 69 | 38 | Rivisto (16 dicembre 2026) |
+| C08 | chapter_ii, chapter_iii | 208 | 798 | Rivisto (16 dicembre 2026) |
+| C09 | chapter_iv | 86 | 439 | Rivisto (16 dicembre 2026) |
 | C10 | chapter_v | 96 | 408 | Da rileggere |
 | C11 | chapter_vi | 68 | 354 | Da rileggere |
 | C12 | chapter_vi | 55 | 277 | Da rileggere |
@@ -43,7 +43,7 @@ Legenda: **Rivisto** = confronto frase per frase concluso; **Da rileggere** = an
 | C32 | chapter_xxiv | 51 | 233 | Da rileggere |
 | C33 | chapter_xxiv | 214 | 740 | Da rileggere |
 
-Totale: 33 chunk, 3.357 frasi. Rivisti 6 chunk su 33; restano 27 chunk.
+Totale: 33 chunk, 3.357 frasi. Rivisti 9 chunk su 33; restano 24 chunk.
 
 ## Correzioni del primo blocco (C01–C03)
 
@@ -57,3 +57,9 @@ Totale: 33 chunk, 3.357 frasi. Rivisti 6 chunk su 33; restano 27 chunk.
 - C05: resa più chiara la frase 15 («udimmo il mare agitarsi in profondità»).
 - C06: sistemata la punteggiatura delle battute (virgole dopo le virgolette e virgoletta mancante nella frase 50).
 - C03: corretto «capitano» in «nostromo» per coerenza con C05 (la fonte usa «master»).
+
+## Correzioni del terzo blocco (C07–C09)
+
+- C07: nessuna correzione necessaria.
+- C08: corretti «per se stessi» in «per il loro stesso valore», il singolare/plurale di «nome»/«benefattori», «quel ometto» in «quell'ometto» e la punteggiatura di cinque battute.
+- C09: corretti «si volgeva con disgusto al mio lavoro» in «si ritraeva con disgusto dal mio lavoro» e «avessi riuscito» in «fossi riuscito».
