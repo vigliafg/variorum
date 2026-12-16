@@ -39,11 +39,11 @@ Legenda: **Rivisto** = confronto frase per frase concluso; **Da rileggere** = an
 | C28 | chapter_xxii | 34 | 133 | Rivisto (16 dicembre 2026) |
 | C29 | chapter_xxii | 111 | 448 | Rivisto (16 dicembre 2026) |
 | C30 | chapter_xxiii | 102 | 448 | Rivisto (16 dicembre 2026) |
-| C31 | chapter_xxiv | 114 | 585 | Da rileggere |
-| C32 | chapter_xxiv | 51 | 233 | Da rileggere |
-| C33 | chapter_xxiv | 214 | 740 | Da rileggere |
+| C31 | chapter_xxiv | 114 | 585 | Rivisto (16 dicembre 2026) |
+| C32 | chapter_xxiv | 51 | 233 | Rivisto (16 dicembre 2026) |
+| C33 | chapter_xxiv | 214 | 740 | Rivisto (16 dicembre 2026) |
 
-Totale: 33 chunk, 3.357 frasi. Rivisti 30 chunk su 33; restano 3 chunk.
+Totale: 33 chunk, 3.357 frasi. Tutti i 33 chunk sono rivisti; restano 0 chunk.
 
 ## Correzioni del primo blocco (C01–C03)
 
@@ -93,3 +93,8 @@ Totale: 33 chunk, 3.357 frasi. Rivisti 30 chunk su 33; restano 3 chunk.
 ## Correzioni del decimo blocco (C28–C30)
 
 - Nessuna correzione: conteggi, duplicati, numeri e lunghezze sono a posto.
+
+## Correzioni dell'undicesimo blocco (C31–C33)
+
+- C31 e C32: nessuna correzione.
+- C33: nessuna correzione; i due «Addio.» corrispondono alle due battute della fonte.
