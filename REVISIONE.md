@@ -30,9 +30,9 @@ Legenda: **Riletto frase per frase** = confronto riga per riga con la fonte ingl
 | C19 | chapter_xiii | 79 | 55 | Riletto frase per frase (16 dicembre 2026) |
 | C20 | chapter_xiv | 65 | 169 | Riletto frase per frase (16 dicembre 2026) |
 | C21 | chapter_xv | 145 | 603 | Riletto frase per frase (16 dicembre 2026) |
-| C22 | chapter_xvi | 140 | 568 | Solo scansioni automatiche |
-| C23 | chapter_xvii | 85 | 370 | Solo scansioni automatiche |
-| C24 | chapter_xviii | 113 | 355 | Solo scansioni automatiche |
+| C22 | chapter_xvi | 140 | 568 | Riletto frase per frase (16 dicembre 2026) |
+| C23 | chapter_xvii | 85 | 370 | Riletto frase per frase (16 dicembre 2026) |
+| C24 | chapter_xviii | 113 | 355 | Riletto frase per frase (16 dicembre 2026) |
 | C25 | chapter_xviii, chapter_xix | 111 | 417 | Solo scansioni automatiche |
 | C26 | chapter_xx | 144 | 573 | Solo scansioni automatiche |
 | C27 | chapter_xxi | 142 | 638 | Solo scansioni automatiche |
@@ -43,7 +43,7 @@ Legenda: **Riletto frase per frase** = confronto riga per riga con la fonte ingl
 | C32 | chapter_xxiv | 51 | 233 | Solo scansioni automatiche |
 | C33 | chapter_xxiv | 214 | 740 | Solo scansioni automatiche |
 
-Totale: 33 chunk, 3.357 frasi. Riletti frase per frase: 21 chunk su 33. Solo scansioni automatiche: 12 chunk (C22–C33).
+Totale: 33 chunk, 3.357 frasi. Riletti frase per frase: 24 chunk su 33. Solo scansioni automatiche: 9 chunk (C25–C33).
 
 ## Correzioni del primo blocco (C01–C03)
 
@@ -90,8 +90,9 @@ Totale: 33 chunk, 3.357 frasi. Riletti frase per frase: 21 chunk su 33. Solo sca
 
 ## Correzioni dell'ottavo blocco (C22–C24)
 
-- C22: normalizzate le virgolette annidate: caporali « per il discorso esterno e apici singoli ‘ ’ per le battute interne; restano le virgolette doppie solo per il sussurro della fonte.
-- C23 e C24: nessuna correzione.
+- C22: normalizzate le virgolette annidate; corretti «senza simpatia», «espormi» in «ad espormi», «preghiere» in «parole», «rabbia di collera», «Mezzo sorpreso», «suoni di voci», «riparato», «rive», «godere del piacere», «pensiero», «parole» in «ingiurie», «Potete» in «Puoi» e la dimenticanza di «a me».
+- C23: corretti «Lasciate che viva» in «Lascialo vivere», una frase con «perché... le vedano», «Paradiso» in «Cielo», «distruggeva» in «opprimeva» e la punteggiatura di cinque battute.
+- C24: corretti «l'una per l'altro», «imporre a te», «Rivolsi», «Esprimevo», «era inteso», «reclamare», «invasioni», «senza cura», «ci pensai», «che ad ascoltare», «meriti così eminente», «è decaduta» e la punteggiatura di tre battute.
 
 ## Correzioni del nono blocco (C25–C27)
 

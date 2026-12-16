@@ -24,7 +24,7 @@ I falsi positivi di `lint` (C14 s117) e di `measure` (C07 s69, C31 s93) sono sta
 
 ## Cosa resta da fare
 
-1. Revisione del testo base: C01–C21 riletti frase per frase; C22–C33 solo con scansioni automatiche, rilettura integrale in corso.
+1. Revisione del testo base: C01–C24 riletti frase per frase; C25–C33 solo con scansioni automatiche, rilettura integrale in corso.
    Lista e dettagli: [REVISIONE.md](REVISIONE.md).
 2. Rilettura umana finale, se richiesta.
 
@@ -38,7 +38,7 @@ Il quarto blocco C10–C12 è stato riletto frase per frase il 16 dicembre: corr
 Il quinto blocco C13–C15 è stato riletto frase per frase il 16 dicembre: corrette scelte lessicali, concordanze e punteggiatura delle battute.
 Il sesto blocco C16–C18 è stato riletto frase per frase il 16 dicembre: corrette scelte lessicali, concordanze, un caporale e punteggiatura delle battute.
 Il settimo blocco C19–C21 è stato riletto frase per frase il 16 dicembre: aggiunte 17 caporali di apertura in C21 e corrette scelte lessicali e punteggiatura.
-L'ottavo blocco C22–C24 è stato riletto il 16 dicembre: sistemate le virgolette annidate di C22.
+L'ottavo blocco C22–C24 è stato riletto frase per frase il 16 dicembre: sistemate le virgolette annidate di C22 e corrette scelte lessicali e punteggiatura.
 Il nono blocco C25–C27 è stato riletto il 16 dicembre: nessuna correzione necessaria.
 Il decimo blocco C28–C30 è stato riletto il 16 dicembre: nessuna correzione necessaria.
 L'undicesimo blocco C31–C33 è stato riletto il 16 dicembre: nessuna correzione necessaria.
