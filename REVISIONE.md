@@ -36,14 +36,14 @@ Legenda: **Riletto frase per frase** = confronto riga per riga con la fonte ingl
 | C25 | chapter_xviii, chapter_xix | 111 | 417 | Riletto frase per frase (16 dicembre 2026) |
 | C26 | chapter_xx | 144 | 573 | Riletto frase per frase (16 dicembre 2026) |
 | C27 | chapter_xxi | 142 | 638 | Riletto frase per frase (16 dicembre 2026) |
-| C28 | chapter_xxii | 34 | 133 | Solo scansioni automatiche |
-| C29 | chapter_xxii | 111 | 448 | Solo scansioni automatiche |
-| C30 | chapter_xxiii | 102 | 448 | Solo scansioni automatiche |
+| C28 | chapter_xxii | 34 | 133 | Riletto frase per frase (16 dicembre 2026) |
+| C29 | chapter_xxii | 111 | 448 | Riletto frase per frase (16 dicembre 2026) |
+| C30 | chapter_xxiii | 102 | 448 | Riletto frase per frase (16 dicembre 2026) |
 | C31 | chapter_xxiv | 114 | 585 | Solo scansioni automatiche |
 | C32 | chapter_xxiv | 51 | 233 | Solo scansioni automatiche |
 | C33 | chapter_xxiv | 214 | 740 | Solo scansioni automatiche |
 
-Totale: 33 chunk, 3.357 frasi. Riletti frase per frase: 27 chunk su 33. Solo scansioni automatiche: 6 chunk (C28–C33).
+Totale: 33 chunk, 3.357 frasi. Riletti frase per frase: 30 chunk su 33. Solo scansioni automatiche: 3 chunk (C31–C33).
 
 ## Correzioni del primo blocco (C01–C03)
 
@@ -102,7 +102,9 @@ Totale: 33 chunk, 3.357 frasi. Riletti frase per frase: 27 chunk su 33. Solo sca
 
 ## Correzioni del decimo blocco (C28–C30)
 
-- Nessuna correzione: conteggi, duplicati, numeri e lunghezze sono a posto.
+- C28: corretti «e che dovevo riposare» in «e di dover riposare», «Oh, non l'orrore!» in «Oh, no, non li avevo in orrore!» e la punteggiatura di una battuta.
+- C29: corretti «ansia sospesa», «crescendo» in «nel crescere», la chiusura del caporale dopo la minaccia, «rubarono il cuore» in «entrarono furtivi nel cuore», «gelare di orrore» in «gelare le membra dall'orrore», «vi alludete» in «alludetevi», «magrezza» in «corpo emaciato», un doppio «le», «decorazione» in «decorazioni», «potente» in «onnipotente», «cure» in «inquietudini» e la punteggiatura di due battute.
+- C30: corretti «luce che passava» in «luce fugace», «caduto a sud» in «che era caduto a sud», «curato» in «avuto tanto cara», «aperte» in «spalancate», «l'unico amico» in «i miei soli amici superstiti», «da trovare» in «da procurarsi», «di notte» in «entro la notte», «assicurarmelo» in «catturarlo», «mezzo credere» in «mezza fede», «ritireranno» in «si ribelleranno» e la punteggiatura di quattro battute.
 
 ## Correzioni dell'undicesimo blocco (C31–C33)
 

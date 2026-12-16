@@ -39,7 +39,9 @@ const numbers = (text) => (text.match(/\d+/g) ?? []).sort().join(',');
 // a quote is a double mark, an open single mark, or a close single mark that is
 // not an apostrophe between two letters (father’s, l’anima) and not a plural
 // possessive before a lowercase word (parents’ house, days’ journey)
-const quoted = (text) => /[“«"»”‘]|(?<!\p{L})’|’(?!\p{L})(?!\s+\p{Ll})/u.test(text);
+// a closing mark at the very start of a sentence can come from a quote that
+// the source split across two sentences; it is not an opening mark
+const quoted = (text) => /[“«"»”‘]|(?<!\p{L})’|’(?!\p{L})(?!\s+\p{Ll})/u.test(text.replace(/^\s*[»”]/, ''));
 
 function correlation(xs, ys) {
   if (xs.length < 3) return 1;
