@@ -52,7 +52,6 @@ export function shellUrls(): string[] {
     urls.add(new URL(el.src, document.baseURI).href);
   }
   for (const el of Array.from(document.querySelectorAll<HTMLLinkElement>('link[href]'))) {
-    if (el.rel === 'manifest') continue;
     urls.add(new URL(el.href, document.baseURI).href);
   }
   for (const entry of performance.getEntriesByType('resource') as PerformanceResourceTiming[]) {
@@ -90,6 +89,27 @@ async function cacheShell(): Promise<void> {
         if (res.ok && isCss) await cache.put(url, res.clone());
       } catch {
         // optional resource: the pack can still work without it
+      }
+    }
+    const manifestLink = document.querySelector<HTMLLinkElement>('link[rel="manifest"][href]');
+    if (manifestLink) {
+      try {
+        const manifestUrl = new URL(manifestLink.href, document.baseURI).href;
+        const manifestRes = await cache.match(manifestUrl, { ignoreVary: true });
+        if (manifestRes) {
+          const manifest = (await manifestRes.json()) as { icons?: Array<{ src?: string }> };
+          for (const icon of manifest.icons ?? []) {
+            if (!icon.src) continue;
+            const iconUrl = new URL(icon.src, manifestUrl);
+            if (iconUrl.origin !== location.origin) continue;
+            // HTML-linked icons are already cached by the loop above.
+            if (await cache.match(iconUrl.href)) continue;
+            const res = await fetch(iconUrl.href, { cache: 'no-cache' });
+            if (res.ok) await cache.put(iconUrl.href, res.clone());
+          }
+        }
+      } catch {
+        // optional manifest icons: the pack can still work without them
       }
     }
   } catch {

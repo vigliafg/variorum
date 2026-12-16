@@ -1,0 +1,104 @@
+name: Verifica e artefatto statico
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: fv-app/package-lock.json
+
+      - name: Install dependencies
+        run: npm --prefix fv-app ci
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Checkout fv-data sources
+        env:
+          # Pinned so the static artifact can be rebuilt with the same sources.
+          FV_DATA_COMMIT: 2debfb706fbe0c1cc2c90b5a75d41b5591aef9c4
+        run: |
+          git init -q .cache/fv-data
+          git -C .cache/fv-data remote add origin https://github.com/FrankensteinVariorum/fv-data.git
+          git -C .cache/fv-data fetch --depth 1 --filter=blob:none origin "$FV_DATA_COMMIT"
+          git -C .cache/fv-data sparse-checkout init --cone
+          git -C .cache/fv-data sparse-checkout set 2023-variorum-chapters 2023-standoff_Spine
+          git -C .cache/fv-data checkout -q FETCH_HEAD
+
+      - name: Build data pack
+        run: npm run data
+
+      - name: Extract translation source
+        run: node fv-app-data/src/extract.mjs
+
+      - name: Check translation characters
+        run: |
+          out="$(node fv-app-data/src/checkchars.mjs)"
+          printf '%s\n' "$out"
+          grep -q "nessun carattere non latino" <<< "$out"
+
+      - name: Lint translation
+        run: |
+          node fv-app-data/src/lint.mjs --lang it
+          node -e "const r = JSON.parse(require('node:fs').readFileSync('i18n/it/lint.json', 'utf8')); if (!r.totals.blocks || r.totals.translated !== r.totals.blocks) { console.error('Copertura traduzione incompleta'); process.exit(1); } console.log('Copertura 100%: ' + r.totals.translated + '/' + r.totals.blocks + ' frasi, ' + r.totals.flagged + ' segnalate da rivedere');"
+
+      - name: Measure translation alignment
+        run: |
+          out="$(node fv-app-data/src/measure.mjs --lang it)"
+          printf '%s\n' "$out"
+          grep -q "totale: 0 sospette" <<< "$out"
+
+      - name: Build static site
+        # `npm run build` rebuilds the data pack too, so the review sheet in
+        # `dist` uses the lint report generated in the steps above.
+        run: npm run build
+
+      - name: Prepare static artifacts
+        id: package
+        run: |
+          VERSION="$(node -p "require('./package.json').version")"
+          mkdir -p release
+          tar -czf "release/variorum-${VERSION}-static.tar.gz" -C fv-app/dist .
+          (cd release && sha256sum "variorum-${VERSION}-static.tar.gz" > "variorum-${VERSION}-static.tar.gz.sha256")
+          echo "version=${VERSION}" >> "$GITHUB_OUTPUT"
+          ls -lh release
+
+      - name: Upload static site files
+        uses: actions/upload-artifact@v4
+        with:
+          name: variorum-${{ steps.package.outputs.version }}-static
+          path: fv-app/dist/
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Upload static tarball
+        uses: actions/upload-artifact@v4
+        with:
+          name: variorum-${{ steps.package.outputs.version }}-static-tarball
+          path: |
+            release/variorum-*-static.tar.gz
+            release/variorum-*.sha256
+          if-no-files-found: error
+          retention-days: 30
