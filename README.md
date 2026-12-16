@@ -55,6 +55,20 @@ Per pubblicare l'app serve uno spazio web con HTTPS.
 
 I collegamenti tra i file sono relativi: l'app funziona anche dentro una sottocartella.
 
+### Pubblicare con Cloudflare Pages
+
+Cloudflare Pages può creare e pubblicare il sito direttamente dal repository GitHub:
+
+1. In Cloudflare, collega il repository GitHub e scegli il ramo `main` come ramo di produzione.
+2. Come comando di build scrivi `npm run pages:build`. Lo script scarica i testi fissati di
+   `fv-data`, installa i componenti e crea il sito.
+3. Come cartella di output scrivi `fv-app/dist`.
+4. Avvia la pubblicazione. Il sito è pronto su un indirizzo HTTPS
+   `https://<nome-progetto>.pages.dev`.
+
+Cloudflare usa Node 24 oppure Node 22 e successive, vanno bene. Se vuoi fissare la versione,
+aggiungi la variabile d'ambiente `NODE_VERSION=22`.
+
 ## Preparare l'app dal codice
 
 Per lavorare al codice servono:
@@ -104,6 +118,15 @@ npm --prefix fv-app run preview
 pronto da pubblicare. `npm --prefix fv-app run preview` mostra il sito su
 `http://localhost:3000`.
 
+Per fare tutto in un comando (scaricare i testi fissati di `fv-data`, installare i
+componenti e creare il sito) usa:
+
+```bash
+npm run pages:build
+```
+
+Lo stesso comando è il comando di build per Cloudflare Pages.
+
 Se usi un nome di sito diverso da `localhost` per la prova, imposta la variabile
 `__VITE_ADDITIONAL_SERVER_ALLOWED_HOSTS` con quel nome.
 
@@ -111,6 +134,7 @@ Se usi un nome di sito diverso da `localhost` per la prova, imposta la variabile
 
 ```bash
 npm run typecheck                          # controllo del codice
+npm run pages:build                        # prepara il sito per Cloudflare Pages
 node fv-app-data/src/build.mjs             # rigenera i dati dell'app
 node fv-app-data/src/checkchars.mjs        # controllo dei caratteri
 node fv-app-data/src/lint.mjs --lang it    # controllo della traduzione
