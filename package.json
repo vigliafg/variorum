@@ -1,7 +1,7 @@
 {
   "name": "variorum",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.10.0",
   "type": "module",
   "scripts": {
     "data": "node fv-app-data/src/build.mjs",
