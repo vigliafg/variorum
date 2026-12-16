@@ -55,19 +55,24 @@ Per pubblicare l'app serve uno spazio web con HTTPS.
 
 I collegamenti tra i file sono relativi: l'app funziona anche dentro una sottocartella.
 
-### Pubblicare con Cloudflare Pages
+### Pubblicare con Cloudflare Workers
 
-Cloudflare Pages può creare e pubblicare il sito direttamente dal repository GitHub:
+Il file [`wrangler.jsonc`](wrangler.jsonc) descrive il Worker `frankenstein-variorum-app` e
+indica i file da pubblicare: la cartella `fv-app/dist/`.
 
-1. In Cloudflare, collega il repository GitHub e scegli il ramo `main` come ramo di produzione.
-2. Come comando di build scrivi `npm run build` oppure `npm run pages:build`. Il comando
-   scarica da solo i testi fissati di `fv-data` e i componenti mancanti, poi crea il sito.
-3. Come cartella di output scrivi `fv-app/dist`.
-4. Avvia la pubblicazione. Il sito è pronto su un indirizzo HTTPS
-   `https://<nome-progetto>.pages.dev`.
+1. In Cloudflare, collega il repository GitHub al Worker `frankenstein-variorum-app` e
+   scegli il ramo `main`.
+2. Come comando di build scrivi `npm run build`. Il comando scarica da solo i testi fissati
+   di `fv-data` e i componenti mancanti, poi crea il sito.
+3. Come comando di pubblicazione scrivi `npx wrangler deploy`. Il file `wrangler.jsonc`
+   indica già la cartella `fv-app/dist/`.
+4. Avvia la pubblicazione. Il sito è pronto su
+   `https://frankenstein-variorum-app.vigliafg.workers.dev/`.
 
-Cloudflare usa Node 24 oppure Node 22 e successive, vanno bene. Se vuoi fissare la versione,
-aggiungi la variabile d'ambiente `NODE_VERSION=22`.
+Cloudflare usa Node 24 oppure Node 22 e successive, vanno bene.
+
+Se usi Cloudflare Pages, imposta `npm run build` come comando di build e `fv-app/dist` come
+cartella di output. Il comando `npm run pages:build` prepara anche i componenti.
 
 ## Preparare l'app dal codice
 
