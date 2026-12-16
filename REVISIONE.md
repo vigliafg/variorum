@@ -27,9 +27,9 @@ Legenda: **Riletto frase per frase** = confronto riga per riga con la fonte ingl
 | C16 | chapter_x | 117 | 506 | Riletto frase per frase (16 dicembre 2026) |
 | C17 | chapter_xi | 112 | 608 | Riletto frase per frase (16 dicembre 2026) |
 | C18 | chapter_xii | 89 | 276 | Riletto frase per frase (16 dicembre 2026) |
-| C19 | chapter_xiii | 79 | 55 | Solo scansioni automatiche |
-| C20 | chapter_xiv | 65 | 169 | Solo scansioni automatiche |
-| C21 | chapter_xv | 145 | 603 | Solo scansioni automatiche |
+| C19 | chapter_xiii | 79 | 55 | Riletto frase per frase (16 dicembre 2026) |
+| C20 | chapter_xiv | 65 | 169 | Riletto frase per frase (16 dicembre 2026) |
+| C21 | chapter_xv | 145 | 603 | Riletto frase per frase (16 dicembre 2026) |
 | C22 | chapter_xvi | 140 | 568 | Solo scansioni automatiche |
 | C23 | chapter_xvii | 85 | 370 | Solo scansioni automatiche |
 | C24 | chapter_xviii | 113 | 355 | Solo scansioni automatiche |
@@ -43,7 +43,7 @@ Legenda: **Riletto frase per frase** = confronto riga per riga con la fonte ingl
 | C32 | chapter_xxiv | 51 | 233 | Solo scansioni automatiche |
 | C33 | chapter_xxiv | 214 | 740 | Solo scansioni automatiche |
 
-Totale: 33 chunk, 3.357 frasi. Riletti frase per frase: 18 chunk su 33. Solo scansioni automatiche: 15 chunk (C19–C33).
+Totale: 33 chunk, 3.357 frasi. Riletti frase per frase: 21 chunk su 33. Solo scansioni automatiche: 12 chunk (C22–C33).
 
 ## Correzioni del primo blocco (C01–C03)
 
@@ -84,8 +84,9 @@ Totale: 33 chunk, 3.357 frasi. Riletti frase per frase: 18 chunk su 33. Solo sca
 
 ## Correzioni del settimo blocco (C19–C21)
 
-- C19 e C20: nessuna correzione.
-- C21: aggiunte 17 virgolette caporali di apertura « dove la fonte riapre il discorso diretto esterno.
+- C19: corretti «tramonto tardi», «caduta» in «decadenza», i plurali di «di lui» e «la sua» e «sentivo di nessuno» in «sentivo parlare di nessuno».
+- C20: corretti «allevato» in «educato», «del tutto», «miseria di denaro», «la lasciò adirato» e «emergenza» in «frangente».
+- C21: oltre alle 17 virgolette caporali di apertura, corretti «a ammirare», «nell'agonia», «orridezza», la punteggiatura di tre battute, «umanità presente», «caddi sulla sedia» e «si abbassò dentro».
 
 ## Correzioni dell'ottavo blocco (C22–C24)
 
