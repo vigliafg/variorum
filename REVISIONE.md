@@ -1,0 +1,52 @@
+# Revisione del testo base 1831
+
+Stato al 16 dicembre 2026.
+
+La traduzione è completa. Questa lista serve per la revisione umana della qualità.
+Per ogni chunk si confrontano le frasi italiane con quelle inglesi del 1831, una per una.
+
+Legenda: **Rivisto** = confronto frase per frase concluso; **Da rileggere** = ancora da fare.
+
+| Chunk | Unità | Frasi | Varianti | Stato |
+|---|---|---:|---:|---|
+| C01 | introduction_preface | 115 | 17 | Rivisto (16 dicembre 2026) |
+| C02 | introduction_preface, letter_i | 57 | 31 | Rivisto (16 dicembre 2026) |
+| C03 | letter_ii | 54 | 46 | Rivisto (16 dicembre 2026) |
+| C04 | letter_iii | 22 | 32 | Da rileggere |
+| C05 | letter_iv | 61 | 29 | Da rileggere |
+| C06 | letter_iv | 57 | 40 | Da rileggere |
+| C07 | chapter_i | 69 | 38 | Da rileggere |
+| C08 | chapter_ii, chapter_iii | 208 | 798 | Da rileggere |
+| C09 | chapter_iv | 86 | 439 | Da rileggere |
+| C10 | chapter_v | 96 | 408 | Da rileggere |
+| C11 | chapter_vi | 68 | 354 | Da rileggere |
+| C12 | chapter_vi | 55 | 277 | Da rileggere |
+| C13 | chapter_vii | 194 | 666 | Da rileggere |
+| C14 | chapter_viii | 151 | 627 | Da rileggere |
+| C15 | chapter_ix | 96 | 443 | Da rileggere |
+| C16 | chapter_x | 117 | 506 | Da rileggere |
+| C17 | chapter_xi | 112 | 608 | Da rileggere |
+| C18 | chapter_xii | 89 | 276 | Da rileggere |
+| C19 | chapter_xiii | 79 | 55 | Da rileggere |
+| C20 | chapter_xiv | 65 | 169 | Da rileggere |
+| C21 | chapter_xv | 145 | 603 | Da rileggere |
+| C22 | chapter_xvi | 140 | 568 | Da rileggere |
+| C23 | chapter_xvii | 85 | 370 | Da rileggere |
+| C24 | chapter_xviii | 113 | 355 | Da rileggere |
+| C25 | chapter_xviii, chapter_xix | 111 | 417 | Da rileggere |
+| C26 | chapter_xx | 144 | 573 | Da rileggere |
+| C27 | chapter_xxi | 142 | 638 | Da rileggere |
+| C28 | chapter_xxii | 34 | 133 | Da rileggere |
+| C29 | chapter_xxii | 111 | 448 | Da rileggere |
+| C30 | chapter_xxiii | 102 | 448 | Da rileggere |
+| C31 | chapter_xxiv | 114 | 585 | Da rileggere |
+| C32 | chapter_xxiv | 51 | 233 | Da rileggere |
+| C33 | chapter_xxiv | 214 | 740 | Da rileggere |
+
+Totale: 33 chunk, 3.357 frasi. Rivisti 3 chunk su 33; restano 30 chunk.
+
+## Correzioni del primo blocco (C01–C03)
+
+- C01: aggiunto «occhi» nella frase 69; corretti «voli aerei» in «voli leggeri», «La notte invecchiava» in «La notte declinava» e la punteggiatura di due frasi.
+- C02: corretti «Animato» in «Animati», «effluvi» in «effusioni», «ordine morente» in «ordine in punto di morte», «primo corso» in «primo indirizzo», «mi assunsi» in «mi feci assumere», «poteva passare» in «avrei potuto trascorrere» e la firma «WALTON».
+- C03: ripristinata la traduzione delle frasi 41 e 45, che erano mancanti, e rimosse due frasi duplicate; corretti «capitano in seconda» in «capitano», «antica promessa» in «antica amata», «mite e pure coraggioso» e la resa di «detracts from».

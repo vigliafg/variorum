@@ -1,6 +1,6 @@
 # Handoff — traduzione italiana del Frankenstein Variorum
 
-Ultimo aggiornamento: 15 dicembre 2026.
+Ultimo aggiornamento: 16 dicembre 2026.
 
 ## Obiettivo
 
@@ -17,7 +17,7 @@ Qualità attesa: paragonabile a una traduzione umana.
 | `measure` | 0 sospette |
 | Capitoli rifatti a mano | 32 su 32 |
 | Glosse di apparato | 33 chunk su 33 (100%): 12.296 gruppi su 12.296; 9.444 testi italiani distinti |
-| Commit | tutto in `main` fino a `70de79b`; le glosse dei batch fatti sono committate dopo; vedi `git log` |
+| Commit | tutto in `main` fino a `70de79b`; glosse e correzione della card delle varianti assenti fino a `8729f98`; vedi `git log` |
 
 Gli ultimi tre capitoli vecchi, C07 (69 frasi), C19 (79) e C20 (65), sono stati rifatti a mano il 15 dicembre e verificati nell'app.
 I falsi positivi di `lint` (C14 s117) e di `measure` (C07 s69, C31 s93) sono stati corretti nei controlli.
@@ -25,6 +25,13 @@ I falsi positivi di `lint` (C14 s117) e di `measure` (C07 s69, C31 s93) sono sta
 ## Cosa resta da fare
 
 1. Revisione umana dei capitoli vecchi, alla ricerca di scambi tra frasi di lunghezza simile.
+   Lista dei 33 chunk e stato: [REVISIONE.md](REVISIONE.md).
+   Fatti il 16 dicembre: C01, C02 e C03. Restano 30 chunk.
+
+## Revisione del testo base
+
+La lista dei 33 chunk, con numero di frasi, varianti e stato, è in [REVISIONE.md](REVISIONE.md).
+Il primo blocco C01–C03 è stato riletto il 16 dicembre: in C03 mancavano due frasi e due erano duplicate.
 
 ## Glosse dell'apparato
 
