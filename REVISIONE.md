@@ -33,9 +33,9 @@ Legenda: **Riletto frase per frase** = confronto riga per riga con la fonte ingl
 | C22 | chapter_xvi | 140 | 568 | Riletto frase per frase (16 dicembre 2026) |
 | C23 | chapter_xvii | 85 | 370 | Riletto frase per frase (16 dicembre 2026) |
 | C24 | chapter_xviii | 113 | 355 | Riletto frase per frase (16 dicembre 2026) |
-| C25 | chapter_xviii, chapter_xix | 111 | 417 | Solo scansioni automatiche |
-| C26 | chapter_xx | 144 | 573 | Solo scansioni automatiche |
-| C27 | chapter_xxi | 142 | 638 | Solo scansioni automatiche |
+| C25 | chapter_xviii, chapter_xix | 111 | 417 | Riletto frase per frase (16 dicembre 2026) |
+| C26 | chapter_xx | 144 | 573 | Riletto frase per frase (16 dicembre 2026) |
+| C27 | chapter_xxi | 142 | 638 | Riletto frase per frase (16 dicembre 2026) |
 | C28 | chapter_xxii | 34 | 133 | Solo scansioni automatiche |
 | C29 | chapter_xxii | 111 | 448 | Solo scansioni automatiche |
 | C30 | chapter_xxiii | 102 | 448 | Solo scansioni automatiche |
@@ -43,7 +43,7 @@ Legenda: **Riletto frase per frase** = confronto riga per riga con la fonte ingl
 | C32 | chapter_xxiv | 51 | 233 | Solo scansioni automatiche |
 | C33 | chapter_xxiv | 214 | 740 | Solo scansioni automatiche |
 
-Totale: 33 chunk, 3.357 frasi. Riletti frase per frase: 24 chunk su 33. Solo scansioni automatiche: 9 chunk (C25–C33).
+Totale: 33 chunk, 3.357 frasi. Riletti frase per frase: 27 chunk su 33. Solo scansioni automatiche: 6 chunk (C28–C33).
 
 ## Correzioni del primo blocco (C01–C03)
 
@@ -96,7 +96,9 @@ Totale: 33 chunk, 3.357 frasi. Riletti frase per frase: 24 chunk su 33. Solo sca
 
 ## Correzioni del nono blocco (C25–C27)
 
-- Nessuna correzione: il «Vattene!» ripetuto in C26 è presente due volte nella fonte.
+- C25: corretti «non me ne dolsi», «sporcizia» in «squallore», «sporca povertà» in «squallida povertà», «spiriti disuguali» in «umore instabile», la frase su «non venisse» e la punteggiatura di tre battute.
+- C26: corretti «istinti» in «indole», «uno la cui avidità», «Devi essere felice» in «Dovresti», «codardo da piegarmi», «avesse trovato» in «visto», «gettarli» in «gettare i resti», «meandri della terra» in «della costa», «presa per timore» e la punteggiatura di sei battute.
+- C27: corretti «segno» in «marchio», «Cercai l'aria con un sospiro», «Giacevo da due mesi», «sporcizia» in «squallore», «Come le immagini», «adatto a nessuna agitazione», «Come la malattia», «conservavano una vita» in «mi conservavano in vita», «visse la prima volta» e la punteggiatura di quattro battute.
 
 ## Correzioni del decimo blocco (C28–C30)
 
