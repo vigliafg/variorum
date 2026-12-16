@@ -43,6 +43,12 @@ Il nono blocco C25–C27 è stato riletto frase per frase il 16 dicembre: corret
 Il decimo blocco C28–C30 è stato riletto frase per frase il 16 dicembre: corrette scelte lessicali e punteggiatura delle battute.
 L'undicesimo blocco C31–C33 è stato riletto frase per frase il 16 dicembre: corrette scelte lessicali, punteggiatura delle battute e caporali mancanti alla fine dei discorsi.
 
+Controllo di coerenza terminologica (16 dicembre 2026): uniformati nomi e termini ricorrenti in 24 chunk.
+- «Mont Blanc» in «Monte Bianco» (C15) e «Monte Salêve» (C29); «Madame Frankenstein» (C14); «professore Krempe» (C09).
+- «dæmon» e «fiend» in «demone» (C05, C16, C25, C33); «cottage» in «casa» e «cottagers»/«villagers» in «contadini» (C07, C15, C18–C21, C31).
+- «knowledge» in «conoscenza» e «wisdom» in «sapienza» (C08–C10, C19, C21, C33); «vessel» in «vascello» (C02, C03, C05, C06, C33); «forest» in «foresta» (C17, C18); «murder» in «assassinio» (C14, C16, C22, C26–C28); «Natura» con la maiuscola (C22, C25).
+Elenco completo in [REVISIONE.md](REVISIONE.md).
+
 ## Glosse dell'apparato
 
 Stato: **33 chunk su 33 fatti e verificati nell'app** (12.296 gruppi, 9.444 testi italiani distinti).

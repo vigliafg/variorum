@@ -111,3 +111,23 @@ Totale: 33 chunk, 3.357 frasi. Riletti frase per frase: 33 chunk su 33. Solo sca
 - C31: corretti «calcolatore e freddo» in «calcolatore e calmo», «per aiutarmi e guidarmi» in «perché mi aiutiate e guidiate», «suonò... con peso» in «risuonò... gravemente», «assumere il mio pellegrinaggio» in «intraprendere il mio pellegrinaggio», «eruzione» in «fiotto», «sparso» in «isolato», un tempo verbale, il punto e virgola dopo «soddisfatto» e la virgola dopo la parentesi di s 55.
 - C32: corretti «dolore chino» in «tristezza abbattuta», «nella pace» in «alla pace», «abitudine e affetto» in «abitudine e consuetudine» e la punteggiatura di tre battute.
 - C33: corretti «è in pericolo» in «sia in pericolo», «a che punto» in «quale», «sentirai della mia rovina» in «avrai notizia della mia distruzione», «visite» in «accessi», «monticelli di talpe» in «monticelli di terra», «attesa delusa» in «attesa rinviata», «scosso» in «riscosso», «deputazione» in «delegazione», «in possibilità» in «come possibilità», «accidente» in «caso», «chiamata in causa» in «messa alla prova», «immaginazione di un pericolo» in «sola idea di un pericolo», «materiale» in «sostanza», «crepavano» in «fendevano», «assumere» in «intraprendere», «buon peso» in «giusta ponderazione», «stabilii» in «stabilì», «condivisione» in «comprensione», «disprezzo» in «obbrobrio», «falsamente» in «a torto», «malvagio» in «maligno», «struttura» in «spoglia», «sensi» in «senso», «perso» in «perduto», la punteggiatura di sei battute e i caporali mancanti alla fine dei discorsi (s 92, 95, 139, 170, 181, 187, 199, 205).
+
+## Controllo di coerenza terminologica (16 dicembre 2026)
+
+Controllo sui 33 chunk italiani, confrontando le rese dello stesso termine inglese.
+
+Nomi, luoghi e titoli:
+
+- «Mont Blanc» reso ovunque «Monte Bianco» (corretti C15 s87 e s95); «Mont Salêve» in C29 s97 corretto in «Monte Salêve», come in C13.
+- «Madame Frankenstein» in C14 s49 con la maiuscola; «professore Krempe» in C09 s11.
+
+Termini ricorrenti:
+
+- «fiend» e «dæmon»: «demone» (corretti «demonio» in C16 s57, s71, s116 e C33 s155, «dèmone» in C05 s46 e «mostro» in C25 s65); «monster» resta «mostro», «devil» «diavolo».
+- «cottage»: «casa» (corrette «casetta» e «capanna» in C07 s44, C15 s80, C19 s18 e s21, C20 s48, s62 e s65, C21 s9, s32, s61, s83, s87, s92, s94, s139 e s141); «hut» resta «capanna», «hovel» «tugurio» (corretto C31 s63).
+- «cottagers»: «contadini» (C21 s2, s56 e s75); «villagers» e «rustics»: «contadini» (C07 s66, C18 s5, C31 s77).
+- «knowledge»: «conoscenza» (corrette le rese con «sapere» in C08 s12, s67, s72, s141, s164, s197 e s204, C09 s7, s43 e s77, C10 s45, C19 s62, s64 e s72, C21 s65); «wisdom»: «sapienza» (C33 s89).
+- «vessel»: «vascello» (corrette le rese con «nave» o «bastimento» in C02 s38, C03 s6, C05 s18, s20 e s25, C06 s57, C33 s4, s29, s192 e s212); «ship» resta «nave». Restano «baleniera» per «whale vessel» e «barche da pesca» per «fishing vessels».
+- «forest»: «foresta» (C17 s9, s29 e s80, C18 s31); «woods» resta «bosco».
+- «murder»: «assassinio» (corrette le rese con «omicidio» in C14 s5, C16 s94, C22 s123 e s130, C26 s5, C27 s22 e s71, C28 s13); «murderer» resta «assassino».
+- «Nature» personificata: «Natura» con la maiuscola (C22 s68, C25 s27).
