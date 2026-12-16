@@ -21,7 +21,7 @@ async function networkFirst(request) {
     if (res.ok) await cache.put(request, res.clone());
     return res;
   } catch (error) {
-    const hit = await cache.match(request);
+    const hit = await cache.match(request, { ignoreVary: true });
     if (hit) return hit;
     throw error;
   }
@@ -30,9 +30,7 @@ async function networkFirst(request) {
 self.addEventListener('fetch', (event) => {
   const url = new URL(event.request.url);
   if (event.request.method !== 'GET' || url.origin !== self.location.origin) return;
-  const shell =
-    event.request.mode === 'navigate' || /\.(m?js|tsx?|jsx|css|svg|webmanifest)$/.test(url.pathname);
-  if (!shell && !url.pathname.includes('/data/')) return;
+  // Handle every same-origin GET, including Vite's client and lazy modules.
   event.respondWith(networkFirst(event.request));
 });
 
@@ -61,5 +59,6 @@ async function download(urls) {
 
 self.addEventListener('message', (event) => {
   const data = event.data || {};
+  if (data.type === 'fv-claim') event.waitUntil(self.clients.claim());
   if (data.type === 'fv-pack') event.waitUntil(download(data.urls || []));
 });

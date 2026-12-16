@@ -17,7 +17,7 @@ Qualità attesa: paragonabile a una traduzione umana.
 | `measure` | 0 sospette |
 | Capitoli rifatti a mano | 32 su 32 |
 | Glosse di apparato | 33 chunk su 33 (100%): 12.296 gruppi su 12.296; 9.444 testi italiani distinti |
-| Commit | tutto in `main` fino a `70de79b`; glosse e correzione della card delle varianti assenti fino a `8729f98`; correzioni end-to-end in commit locale successivo, senza push; vedi `git log` |
+| Commit | tutto in `main` fino a `70de79b`; glosse e correzione della card delle varianti assenti fino a `8729f98`; correzioni end-to-end e pacchetto offline esteso in commit locali successivi, senza push; vedi `git log` |
 
 Gli ultimi tre capitoli vecchi, C07 (69 frasi), C19 (79) e C20 (65), sono stati rifatti a mano il 15 dicembre e verificati nell'app.
 I falsi positivi di `lint` (C14 s117) e di `measure` (C07 s69, C29 s31, C31 s93, C33 s92 e seguenti con caporale di chiusura a fine frase) sono stati corretti nei controlli.
@@ -39,7 +39,7 @@ Corretti quattro difetti dell'app trovati dalla suite end-to-end:
 
 Verifica del 16 dicembre 2026: `npm run typecheck` e `npm run build` superati; suite end-to-end intensiva rilanciata nel browser con **130 controlli superati e 0 falliti**.
 
-Nota: il pacchetto offline scaricato da zero contiene solo indice, ricerca e chunk; traduzione, glosse e revisione offline restano non incluse. Non era nel perimetro delle correzioni. Con cache riscaldata la navigazione offline funziona.
+Nota offline (16 dicembre 2026): il pacchetto include ora anche `plugins.json`, i 33 chunk della traduzione con le glosse, `review.json`, il modulo della traduzione e la shell dell'app. Verificato in browser dopo cache vuota e solo download: lettore 1818, pannello Traduzione al primo uso offline (60 frasi riusate e 9 divergenze), reload completo offline, Revisione con 8 frasi, segno Ok, CSV e 1831 con 69 frasi. Il service worker prende il controllo della pagina, ignora `Vary` nel match della cache e gestisce tutte le GET dello stesso sito; `shellUrls`/`cacheShell` salvano shell e modulo traduzione.
 
 ## Revisione del testo base
 

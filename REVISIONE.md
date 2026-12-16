@@ -56,7 +56,7 @@ Corretti i quattro difetti trovati dalla suite end-to-end dell'app.
 
 Verifica: `npm run typecheck` e `npm run build` superati; suite end-to-end intensiva rilanciata nel browser il 16 dicembre 2026 con 130 controlli superati e 0 falliti.
 
-Nota: resta noto che un pacchetto offline scaricato da zero contiene solo indice, ricerca e 33 chunk, senza traduzione, glosse e revisione. Non era nel perimetro di queste correzioni. Con cache riscaldata la navigazione offline funziona.
+Nota offline (16 dicembre 2026): il pacchetto offline include anche `plugins.json`, i 33 chunk italiani con le glosse, `review.json`, il modulo della traduzione e la shell dell'app. Dopo un solo download da cache vuota, lettore, pannello Traduzione e pagina Revisione funzionano senza rete. Verificato in browser: 10 controlli superati su 10, compreso il reload completo offline.
 
 ## Correzioni del primo blocco (C01–C03)
 

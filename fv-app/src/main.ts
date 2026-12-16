@@ -553,7 +553,7 @@ export class FvApp extends LitElement {
 
   private async refreshPack() {
     if (!this.index) return;
-    this.pack = await packState(this.index.chunks.map((c) => c.id));
+    this.pack = await packState(this.index.chunks.map((c) => c.id), this.plugins);
   }
 
   private onOffline = async () => {
@@ -561,7 +561,10 @@ export class FvApp extends LitElement {
     if (this.pack === 'complete') return;
     this.packBusy = true;
     this.packProgress = '0%';
-    const ok = await downloadPack(this.index.chunks.map((c) => c.id), (done, total) => {
+    // Carica il modulo della traduzione prima del pacchetto: il service worker
+    // lo mette in cache cosi il pannello Traduzione funziona offline al primo uso.
+    await translation().catch(() => null);
+    const ok = await downloadPack(this.index.chunks.map((c) => c.id), this.plugins, (done, total) => {
       this.packProgress = `${Math.round((done / total) * 100)}%`;
     });
     this.packBusy = false;
