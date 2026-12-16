@@ -10,7 +10,7 @@
     "lint": "node fv-app-data/src/lint.mjs",
     "translate": "node fv-app-data/src/translate.mjs",
     "dev": "npm --prefix fv-app run dev",
-    "build": "npm run data && npm --prefix fv-app run build",
+    "build": "bash scripts/ensure-build-env.sh && npm run data && npm --prefix fv-app run build",
     "pages:build": "bash scripts/pages-build.sh",
     "typecheck": "npm --prefix fv-app run typecheck"
   }

@@ -60,8 +60,8 @@ I collegamenti tra i file sono relativi: l'app funziona anche dentro una sottoca
 Cloudflare Pages può creare e pubblicare il sito direttamente dal repository GitHub:
 
 1. In Cloudflare, collega il repository GitHub e scegli il ramo `main` come ramo di produzione.
-2. Come comando di build scrivi `npm run pages:build`. Lo script scarica i testi fissati di
-   `fv-data`, installa i componenti e crea il sito.
+2. Come comando di build scrivi `npm run build` oppure `npm run pages:build`. Il comando
+   scarica da solo i testi fissati di `fv-data` e i componenti mancanti, poi crea il sito.
 3. Come cartella di output scrivi `fv-app/dist`.
 4. Avvia la pubblicazione. Il sito è pronto su un indirizzo HTTPS
    `https://<nome-progetto>.pages.dev`.
@@ -84,8 +84,9 @@ cd variorum
 npm --prefix fv-app ci
 ```
 
-I dati dell'app non sono inclusi nel codice. Scarica i testi di partenza di `fv-data` e
-crea i dati con questi comandi:
+I dati dell'app non sono inclusi nel codice. `npm run build` li prepara da solo: se
+mancano, scarica i testi di partenza di `fv-data` alla versione fissata e installa i
+componenti dell'app. Per farlo a mano, usa questi comandi:
 
 ```bash
 git init .cache/fv-data
@@ -114,18 +115,12 @@ npm run build
 npm --prefix fv-app run preview
 ```
 
-`npm run build` rigenera i dati e crea la cartella `fv-app/dist/`. Quella cartella è il sito
-pronto da pubblicare. `npm --prefix fv-app run preview` mostra il sito su
-`http://localhost:3000`.
+`npm run build` prepara i testi fissati di `fv-data` e i componenti se mancano, rigenera i
+dati e crea la cartella `fv-app/dist/`. Quella cartella è il sito pronto da pubblicare.
+`npm --prefix fv-app run preview` mostra il sito su `http://localhost:3000`.
 
-Per fare tutto in un comando (scaricare i testi fissati di `fv-data`, installare i
-componenti e creare il sito) usa:
-
-```bash
-npm run pages:build
-```
-
-Lo stesso comando è il comando di build per Cloudflare Pages.
+`npm run pages:build` fa la stessa cosa per Cloudflare Pages e reinstalla sempre i
+componenti con `npm ci`. Va bene anche `npm run build`.
 
 Se usi un nome di sito diverso da `localhost` per la prova, imposta la variabile
 `__VITE_ADDITIONAL_SERVER_ALLOWED_HOSTS` con quel nome.
