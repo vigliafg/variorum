@@ -24,9 +24,9 @@ Legenda: **Riletto frase per frase** = confronto riga per riga con la fonte ingl
 | C13 | chapter_vii | 194 | 666 | Riletto frase per frase (16 dicembre 2026) |
 | C14 | chapter_viii | 151 | 627 | Riletto frase per frase (16 dicembre 2026) |
 | C15 | chapter_ix | 96 | 443 | Riletto frase per frase (16 dicembre 2026) |
-| C16 | chapter_x | 117 | 506 | Solo scansioni automatiche |
-| C17 | chapter_xi | 112 | 608 | Solo scansioni automatiche |
-| C18 | chapter_xii | 89 | 276 | Solo scansioni automatiche |
+| C16 | chapter_x | 117 | 506 | Riletto frase per frase (16 dicembre 2026) |
+| C17 | chapter_xi | 112 | 608 | Riletto frase per frase (16 dicembre 2026) |
+| C18 | chapter_xii | 89 | 276 | Riletto frase per frase (16 dicembre 2026) |
 | C19 | chapter_xiii | 79 | 55 | Solo scansioni automatiche |
 | C20 | chapter_xiv | 65 | 169 | Solo scansioni automatiche |
 | C21 | chapter_xv | 145 | 603 | Solo scansioni automatiche |
@@ -43,7 +43,7 @@ Legenda: **Riletto frase per frase** = confronto riga per riga con la fonte ingl
 | C32 | chapter_xxiv | 51 | 233 | Solo scansioni automatiche |
 | C33 | chapter_xxiv | 214 | 740 | Solo scansioni automatiche |
 
-Totale: 33 chunk, 3.357 frasi. Riletti frase per frase: 15 chunk su 33. Solo scansioni automatiche: 18 chunk (C16–C33).
+Totale: 33 chunk, 3.357 frasi. Riletti frase per frase: 18 chunk su 33. Solo scansioni automatiche: 15 chunk (C19–C33).
 
 ## Correzioni del primo blocco (C01–C03)
 
@@ -78,7 +78,9 @@ Totale: 33 chunk, 3.357 frasi. Riletti frase per frase: 15 chunk su 33. Solo sca
 
 ## Correzioni del sesto blocco (C16–C18)
 
-- Nessuna correzione: conteggi, duplicati, numeri e lunghezze sono a posto.
+- C16: corretta la frase sulle parole e sulle scene, «culle» in «stretti letti», «appena lo osservai», la concordanza di «a te legata», «il misero origine» e la punteggiatura di tre battute.
+- C17: corretti «ricevere ombra», «saporito», «emigrazione», una forma verbale, «chiusi con legno», «di cui» in «delle quali» e il caporale finale mancante.
+- C18: corretti «stabilii», «ritmo», «fatiche dentro», «molte cose», un doppio «che», un ordine di parole, «udii chiamarli», «mezzogiorno», «coltivavano», «udii» in «scoprii» e «anticipazioni» in «presentimenti».
 
 ## Correzioni del settimo blocco (C19–C21)
 
