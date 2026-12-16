@@ -41,6 +41,16 @@ Verifica del 16 dicembre 2026: `npm run typecheck` e `npm run build` superati; s
 
 Nota offline (16 dicembre 2026): il pacchetto include ora anche `plugins.json`, i 33 chunk della traduzione con le glosse, `review.json`, il modulo della traduzione e la shell dell'app. Verificato in browser dopo cache vuota e solo download: lettore 1818, pannello Traduzione al primo uso offline (60 frasi riusate e 9 divergenze), reload completo offline, Revisione con 8 frasi, segno Ok, CSV e 1831 con 69 frasi. Il service worker prende il controllo della pagina, ignora `Vary` nel match della cache e gestisce tutte le GET dello stesso sito; `shellUrls`/`cacheShell` salvano shell e modulo traduzione.
 
+### Verifica sulla build di produzione (16 dicembre 2026)
+
+- `npm run build` superato; `vite preview` statico sulla porta 3000 con asset con hash (`/assets/index-*.js`, `/assets/index-*.css`) e nessun modulo Vite dev.
+- Cache e service worker azzerati; download completato in 22,5 s con pulsante «Offline pronto».
+- Cache: 77 voci. Contiene 70 file dati (33 chunk, 33 chunk italiani, `review.json`, `plugins.json`, indice e ricerca), la shell, il CSS e il modulo traduzione (`/assets/translation-*.js`).
+- CSS in cache: `/assets/index-CyaYrS6y.css`, tipo `text/css`, 15.679 caratteri. Offline restano attive 174 regole, l'header ha display `flex` e il body ha margine 0, anche dopo reload.
+- Offline, da cache appena scaricata: home con 33 unità e 5 edizioni; lettore 1818 con pannello Traduzione al primo uso (60 frasi riusate, 9 divergenze) e dopo reload; 1831 `chapter_i` con 69 frasi; pagina Revisione con 8 frasi, reload, segno Ok e CSV.
+- 14 controlli superati su 14. Nessuna richiesta di risorsa mancante offline. Unico avviso console: 405 dallo script beacon del preview, non dall'app.
+- Il preview statico resta attivo sulla porta 3000; il server Vite dev è stato fermato per la prova.
+
 ## Revisione del testo base
 
 La lista dei 33 chunk, con numero di frasi, varianti e stato, è in [REVISIONE.md](REVISIONE.md).
