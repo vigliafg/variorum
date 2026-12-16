@@ -18,9 +18,9 @@ Legenda: **Rivisto** = confronto frase per frase concluso; **Da rileggere** = an
 | C07 | chapter_i | 69 | 38 | Rivisto (16 dicembre 2026) |
 | C08 | chapter_ii, chapter_iii | 208 | 798 | Rivisto (16 dicembre 2026) |
 | C09 | chapter_iv | 86 | 439 | Rivisto (16 dicembre 2026) |
-| C10 | chapter_v | 96 | 408 | Da rileggere |
-| C11 | chapter_vi | 68 | 354 | Da rileggere |
-| C12 | chapter_vi | 55 | 277 | Da rileggere |
+| C10 | chapter_v | 96 | 408 | Rivisto (16 dicembre 2026) |
+| C11 | chapter_vi | 68 | 354 | Rivisto (16 dicembre 2026) |
+| C12 | chapter_vi | 55 | 277 | Rivisto (16 dicembre 2026) |
 | C13 | chapter_vii | 194 | 666 | Da rileggere |
 | C14 | chapter_viii | 151 | 627 | Da rileggere |
 | C15 | chapter_ix | 96 | 443 | Da rileggere |
@@ -43,7 +43,7 @@ Legenda: **Rivisto** = confronto frase per frase concluso; **Da rileggere** = an
 | C32 | chapter_xxiv | 51 | 233 | Da rileggere |
 | C33 | chapter_xxiv | 214 | 740 | Da rileggere |
 
-Totale: 33 chunk, 3.357 frasi. Rivisti 9 chunk su 33; restano 24 chunk.
+Totale: 33 chunk, 3.357 frasi. Rivisti 12 chunk su 33; restano 21 chunk.
 
 ## Correzioni del primo blocco (C01–C03)
 
@@ -63,3 +63,7 @@ Totale: 33 chunk, 3.357 frasi. Rivisti 9 chunk su 33; restano 24 chunk.
 - C07: nessuna correzione necessaria.
 - C08: corretti «per se stessi» in «per il loro stesso valore», il singolare/plurale di «nome»/«benefattori», «quel ometto» in «quell'ometto» e la punteggiatura di cinque battute.
 - C09: corretti «si volgeva con disgusto al mio lavoro» in «si ritraeva con disgusto dal mio lavoro» e «avessi riuscito» in «fossi riuscito».
+
+## Correzioni del quarto blocco (C10–C12)
+
+- Nessuna correzione: conteggi, duplicati, numeri e lunghezze sono a posto.
