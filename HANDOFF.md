@@ -20,11 +20,11 @@ Qualità attesa: paragonabile a una traduzione umana.
 | Commit | tutto in `main` fino a `70de79b`; glosse e correzione della card delle varianti assenti fino a `8729f98`; vedi `git log` |
 
 Gli ultimi tre capitoli vecchi, C07 (69 frasi), C19 (79) e C20 (65), sono stati rifatti a mano il 15 dicembre e verificati nell'app.
-I falsi positivi di `lint` (C14 s117) e di `measure` (C07 s69, C31 s93) sono stati corretti nei controlli.
+I falsi positivi di `lint` (C14 s117) e di `measure` (C07 s69, C29 s31, C31 s93, C33 s92 e seguenti con caporale di chiusura a fine frase) sono stati corretti nei controlli.
 
 ## Cosa resta da fare
 
-1. Revisione del testo base: C01–C30 riletti frase per frase; C31–C33 solo con scansioni automatiche, rilettura integrale in corso.
+1. Revisione del testo base: C01–C33 riletti frase per frase.
    Lista e dettagli: [REVISIONE.md](REVISIONE.md).
 2. Rilettura umana finale, se richiesta.
 
@@ -41,7 +41,7 @@ Il settimo blocco C19–C21 è stato riletto frase per frase il 16 dicembre: agg
 L'ottavo blocco C22–C24 è stato riletto frase per frase il 16 dicembre: sistemate le virgolette annidate di C22 e corrette scelte lessicali e punteggiatura.
 Il nono blocco C25–C27 è stato riletto frase per frase il 16 dicembre: corrette scelte lessicali e punteggiatura delle battute.
 Il decimo blocco C28–C30 è stato riletto frase per frase il 16 dicembre: corrette scelte lessicali e punteggiatura delle battute.
-L'undicesimo blocco C31–C33 è stato riletto il 16 dicembre: nessuna correzione necessaria.
+L'undicesimo blocco C31–C33 è stato riletto frase per frase il 16 dicembre: corrette scelte lessicali, punteggiatura delle battute e caporali mancanti alla fine dei discorsi.
 
 ## Glosse dell'apparato
 

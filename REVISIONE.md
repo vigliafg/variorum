@@ -39,11 +39,11 @@ Legenda: **Riletto frase per frase** = confronto riga per riga con la fonte ingl
 | C28 | chapter_xxii | 34 | 133 | Riletto frase per frase (16 dicembre 2026) |
 | C29 | chapter_xxii | 111 | 448 | Riletto frase per frase (16 dicembre 2026) |
 | C30 | chapter_xxiii | 102 | 448 | Riletto frase per frase (16 dicembre 2026) |
-| C31 | chapter_xxiv | 114 | 585 | Solo scansioni automatiche |
-| C32 | chapter_xxiv | 51 | 233 | Solo scansioni automatiche |
-| C33 | chapter_xxiv | 214 | 740 | Solo scansioni automatiche |
+| C31 | chapter_xxiv | 114 | 585 | Riletto frase per frase (16 dicembre 2026) |
+| C32 | chapter_xxiv | 51 | 233 | Riletto frase per frase (16 dicembre 2026) |
+| C33 | chapter_xxiv | 214 | 740 | Riletto frase per frase (16 dicembre 2026) |
 
-Totale: 33 chunk, 3.357 frasi. Riletti frase per frase: 30 chunk su 33. Solo scansioni automatiche: 3 chunk (C31–C33).
+Totale: 33 chunk, 3.357 frasi. Riletti frase per frase: 33 chunk su 33. Solo scansioni automatiche: 0 chunk.
 
 ## Correzioni del primo blocco (C01–C03)
 
@@ -108,5 +108,6 @@ Totale: 33 chunk, 3.357 frasi. Riletti frase per frase: 30 chunk su 33. Solo sca
 
 ## Correzioni dell'undicesimo blocco (C31–C33)
 
-- C31 e C32: nessuna correzione.
-- C33: nessuna correzione; i due «Addio.» corrispondono alle due battute della fonte.
+- C31: corretti «calcolatore e freddo» in «calcolatore e calmo», «per aiutarmi e guidarmi» in «perché mi aiutiate e guidiate», «suonò... con peso» in «risuonò... gravemente», «assumere il mio pellegrinaggio» in «intraprendere il mio pellegrinaggio», «eruzione» in «fiotto», «sparso» in «isolato», un tempo verbale, il punto e virgola dopo «soddisfatto» e la virgola dopo la parentesi di s 55.
+- C32: corretti «dolore chino» in «tristezza abbattuta», «nella pace» in «alla pace», «abitudine e affetto» in «abitudine e consuetudine» e la punteggiatura di tre battute.
+- C33: corretti «è in pericolo» in «sia in pericolo», «a che punto» in «quale», «sentirai della mia rovina» in «avrai notizia della mia distruzione», «visite» in «accessi», «monticelli di talpe» in «monticelli di terra», «attesa delusa» in «attesa rinviata», «scosso» in «riscosso», «deputazione» in «delegazione», «in possibilità» in «come possibilità», «accidente» in «caso», «chiamata in causa» in «messa alla prova», «immaginazione di un pericolo» in «sola idea di un pericolo», «materiale» in «sostanza», «crepavano» in «fendevano», «assumere» in «intraprendere», «buon peso» in «giusta ponderazione», «stabilii» in «stabilì», «condivisione» in «comprensione», «disprezzo» in «obbrobrio», «falsamente» in «a torto», «malvagio» in «maligno», «struttura» in «spoglia», «sensi» in «senso», «perso» in «perduto», la punteggiatura di sei battute e i caporali mancanti alla fine dei discorsi (s 92, 95, 139, 170, 181, 187, 199, 205).

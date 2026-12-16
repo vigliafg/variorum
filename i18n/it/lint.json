@@ -164,12 +164,77 @@
     "C33": {
       "blocks": 214,
       "translated": 214,
-      "issues": []
+      "issues": [
+        {
+          "witness": "1831",
+          "id": "s92",
+          "from": "C33_app663",
+          "problems": [
+            "virgolette chiuse senza apertura"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s95",
+          "from": "C33_app698",
+          "problems": [
+            "virgolette chiuse senza apertura"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s139",
+          "from": "C33_app921",
+          "problems": [
+            "virgolette chiuse senza apertura"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s170",
+          "from": "C33_app1126",
+          "problems": [
+            "virgolette chiuse senza apertura"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s181",
+          "from": "C33_app1190",
+          "problems": [
+            "virgolette chiuse senza apertura"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s187",
+          "from": "C33_app1220",
+          "problems": [
+            "virgolette chiuse senza apertura"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s199",
+          "from": "C33_app1307",
+          "problems": [
+            "virgolette chiuse senza apertura"
+          ]
+        },
+        {
+          "witness": "1831",
+          "id": "s205",
+          "from": "C33_app1339",
+          "problems": [
+            "virgolette chiuse senza apertura"
+          ]
+        }
+      ]
     }
   },
   "totals": {
     "blocks": 3357,
     "translated": 3357,
-    "flagged": 0
+    "flagged": 8
   }
 }
