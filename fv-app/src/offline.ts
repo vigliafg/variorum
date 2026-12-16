@@ -70,12 +70,24 @@ export function shellUrls(): string[] {
 
 async function cacheShell(): Promise<void> {
   if (!('caches' in window)) return;
+  // In development Vite serves a CSS file as a JS module if the request does
+  // not ask for CSS. Without this header the stylesheet in cache would be
+  // JavaScript and the page would lose its styles offline.
+  const stylesheets = new Set(
+    Array.from(document.querySelectorAll<HTMLLinkElement>('link[rel~="stylesheet"][href]')).map((el) =>
+      new URL(el.href, document.baseURI).href,
+    ),
+  );
   try {
     const cache = await caches.open(CACHE);
     for (const url of shellUrls()) {
       try {
-        const res = await fetch(url, { cache: 'no-cache' });
-        if (res.ok) await cache.put(url, res.clone());
+        const res = await fetch(url, {
+          cache: 'no-cache',
+          headers: stylesheets.has(url) ? { Accept: 'text/css,*/*;q=0.1' } : undefined,
+        });
+        const isCss = !stylesheets.has(url) || /text\/css/i.test(res.headers.get('content-type') ?? '');
+        if (res.ok && isCss) await cache.put(url, res.clone());
       } catch {
         // optional resource: the pack can still work without it
       }
