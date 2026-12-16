@@ -30,9 +30,9 @@ Legenda: **Rivisto** = confronto frase per frase concluso; **Da rileggere** = an
 | C19 | chapter_xiii | 79 | 55 | Rivisto (16 dicembre 2026) |
 | C20 | chapter_xiv | 65 | 169 | Rivisto (16 dicembre 2026) |
 | C21 | chapter_xv | 145 | 603 | Rivisto (16 dicembre 2026) |
-| C22 | chapter_xvi | 140 | 568 | Da rileggere |
-| C23 | chapter_xvii | 85 | 370 | Da rileggere |
-| C24 | chapter_xviii | 113 | 355 | Da rileggere |
+| C22 | chapter_xvi | 140 | 568 | Rivisto (16 dicembre 2026) |
+| C23 | chapter_xvii | 85 | 370 | Rivisto (16 dicembre 2026) |
+| C24 | chapter_xviii | 113 | 355 | Rivisto (16 dicembre 2026) |
 | C25 | chapter_xviii, chapter_xix | 111 | 417 | Da rileggere |
 | C26 | chapter_xx | 144 | 573 | Da rileggere |
 | C27 | chapter_xxi | 142 | 638 | Da rileggere |
@@ -43,7 +43,7 @@ Legenda: **Rivisto** = confronto frase per frase concluso; **Da rileggere** = an
 | C32 | chapter_xxiv | 51 | 233 | Da rileggere |
 | C33 | chapter_xxiv | 214 | 740 | Da rileggere |
 
-Totale: 33 chunk, 3.357 frasi. Rivisti 21 chunk su 33; restano 12 chunk.
+Totale: 33 chunk, 3.357 frasi. Rivisti 24 chunk su 33; restano 9 chunk.
 
 ## Correzioni del primo blocco (C01–C03)
 
@@ -80,3 +80,8 @@ Totale: 33 chunk, 3.357 frasi. Rivisti 21 chunk su 33; restano 12 chunk.
 
 - C19 e C20: nessuna correzione.
 - C21: aggiunte 17 virgolette caporali di apertura « dove la fonte riapre il discorso diretto esterno.
+
+## Correzioni dell'ottavo blocco (C22–C24)
+
+- C22: normalizzate le virgolette annidate: caporali « per il discorso esterno e apici singoli ‘ ’ per le battute interne; restano le virgolette doppie solo per il sussurro della fonte.
+- C23 e C24: nessuna correzione.
