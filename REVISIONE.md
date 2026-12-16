@@ -33,9 +33,9 @@ Legenda: **Rivisto** = confronto frase per frase concluso; **Da rileggere** = an
 | C22 | chapter_xvi | 140 | 568 | Rivisto (16 dicembre 2026) |
 | C23 | chapter_xvii | 85 | 370 | Rivisto (16 dicembre 2026) |
 | C24 | chapter_xviii | 113 | 355 | Rivisto (16 dicembre 2026) |
-| C25 | chapter_xviii, chapter_xix | 111 | 417 | Da rileggere |
-| C26 | chapter_xx | 144 | 573 | Da rileggere |
-| C27 | chapter_xxi | 142 | 638 | Da rileggere |
+| C25 | chapter_xviii, chapter_xix | 111 | 417 | Rivisto (16 dicembre 2026) |
+| C26 | chapter_xx | 144 | 573 | Rivisto (16 dicembre 2026) |
+| C27 | chapter_xxi | 142 | 638 | Rivisto (16 dicembre 2026) |
 | C28 | chapter_xxii | 34 | 133 | Da rileggere |
 | C29 | chapter_xxii | 111 | 448 | Da rileggere |
 | C30 | chapter_xxiii | 102 | 448 | Da rileggere |
@@ -43,7 +43,7 @@ Legenda: **Rivisto** = confronto frase per frase concluso; **Da rileggere** = an
 | C32 | chapter_xxiv | 51 | 233 | Da rileggere |
 | C33 | chapter_xxiv | 214 | 740 | Da rileggere |
 
-Totale: 33 chunk, 3.357 frasi. Rivisti 24 chunk su 33; restano 9 chunk.
+Totale: 33 chunk, 3.357 frasi. Rivisti 27 chunk su 33; restano 6 chunk.
 
 ## Correzioni del primo blocco (C01–C03)
 
@@ -85,3 +85,7 @@ Totale: 33 chunk, 3.357 frasi. Rivisti 24 chunk su 33; restano 9 chunk.
 
 - C22: normalizzate le virgolette annidate: caporali « per il discorso esterno e apici singoli ‘ ’ per le battute interne; restano le virgolette doppie solo per il sussurro della fonte.
 - C23 e C24: nessuna correzione.
+
+## Correzioni del nono blocco (C25–C27)
+
+- Nessuna correzione: il «Vattene!» ripetuto in C26 è presente due volte nella fonte.
