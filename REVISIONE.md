@@ -21,9 +21,9 @@ Legenda: **Riletto frase per frase** = confronto riga per riga con la fonte ingl
 | C10 | chapter_v | 96 | 408 | Riletto frase per frase (16 dicembre 2026) |
 | C11 | chapter_vi | 68 | 354 | Riletto frase per frase (16 dicembre 2026) |
 | C12 | chapter_vi | 55 | 277 | Riletto frase per frase (16 dicembre 2026) |
-| C13 | chapter_vii | 194 | 666 | Solo scansioni automatiche |
-| C14 | chapter_viii | 151 | 627 | Solo scansioni automatiche |
-| C15 | chapter_ix | 96 | 443 | Solo scansioni automatiche |
+| C13 | chapter_vii | 194 | 666 | Riletto frase per frase (16 dicembre 2026) |
+| C14 | chapter_viii | 151 | 627 | Riletto frase per frase (16 dicembre 2026) |
+| C15 | chapter_ix | 96 | 443 | Riletto frase per frase (16 dicembre 2026) |
 | C16 | chapter_x | 117 | 506 | Solo scansioni automatiche |
 | C17 | chapter_xi | 112 | 608 | Solo scansioni automatiche |
 | C18 | chapter_xii | 89 | 276 | Solo scansioni automatiche |
@@ -43,7 +43,7 @@ Legenda: **Riletto frase per frase** = confronto riga per riga con la fonte ingl
 | C32 | chapter_xxiv | 51 | 233 | Solo scansioni automatiche |
 | C33 | chapter_xxiv | 214 | 740 | Solo scansioni automatiche |
 
-Totale: 33 chunk, 3.357 frasi. Riletti frase per frase: 12 chunk su 33. Solo scansioni automatiche: 21 chunk (C13–C33).
+Totale: 33 chunk, 3.357 frasi. Riletti frase per frase: 15 chunk su 33. Solo scansioni automatiche: 18 chunk (C16–C33).
 
 ## Correzioni del primo blocco (C01–C03)
 
@@ -72,7 +72,9 @@ Totale: 33 chunk, 3.357 frasi. Riletti frase per frase: 12 chunk su 33. Solo sca
 
 ## Correzioni del quinto blocco (C13–C15)
 
-- Nessuna correzione: il «Ahimè!» ripetuto in C13 è un'esclamazione doppia presente nella fonte.
+- C13: corretti «tradì il segreto con Elizabeth», «ultimo tesoro», «angelo madre», «V'indanno», «stabilii» e vari tempi verbali; aggiunte le virgole a dieci battute.
+- C14: corretti «uno un bambino», «era stato senza saperlo», «da sempre», «miseria senza mescolanza», «averti diffidato»; aggiunte le virgole a nove battute.
+- C15: corretti «disse,», «aborrimento», «Lo so, lo sento», «parole così», «membra svenute», «datavo», «di quella di Servox», «aghi», una concordanza e un'espressione letterale.
 
 ## Correzioni del sesto blocco (C16–C18)
 
