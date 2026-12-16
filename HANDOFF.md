@@ -26,7 +26,7 @@ I falsi positivi di `lint` (C14 s117) e di `measure` (C07 s69, C31 s93) sono sta
 
 1. Revisione umana dei capitoli vecchi, alla ricerca di scambi tra frasi di lunghezza simile.
    Lista dei 33 chunk e stato: [REVISIONE.md](REVISIONE.md).
-   Fatti il 16 dicembre: C01–C15. Restano 18 chunk.
+   Fatti il 16 dicembre: C01–C18. Restano 15 chunk.
 
 ## Revisione del testo base
 
@@ -36,6 +36,7 @@ Il secondo blocco C04–C06 è stato riletto il 16 dicembre: corretti punteggiat
 Il terzo blocco C07–C09 è stato riletto il 16 dicembre: C07 senza correzioni; C08 e C09 con ritocchi a lessico e punteggiatura.
 Il quarto blocco C10–C12 è stato riletto il 16 dicembre: nessuna correzione necessaria.
 Il quinto blocco C13–C15 è stato riletto il 16 dicembre: nessuna correzione necessaria.
+Il sesto blocco C16–C18 è stato riletto il 16 dicembre: nessuna correzione necessaria.
 
 ## Glosse dell'apparato
 
