@@ -5,45 +5,45 @@ Stato al 16 dicembre 2026.
 La traduzione è completa. Questa lista serve per la revisione umana della qualità.
 Per ogni chunk si confrontano le frasi italiane con quelle inglesi del 1831, una per una.
 
-Legenda: **Rivisto** = confronto frase per frase concluso; **Da rileggere** = ancora da fare.
+Legenda: **Riletto frase per frase** = confronto riga per riga con la fonte inglese; **Solo scansioni automatiche** = controlli automatici (conteggi, duplicati, numeri, lunghezze, virgolette) senza rilettura integrale.
 
 | Chunk | Unità | Frasi | Varianti | Stato |
 |---|---|---:|---:|---|
-| C01 | introduction_preface | 115 | 17 | Rivisto (16 dicembre 2026) |
-| C02 | introduction_preface, letter_i | 57 | 31 | Rivisto (16 dicembre 2026) |
-| C03 | letter_ii | 54 | 46 | Rivisto (16 dicembre 2026) |
-| C04 | letter_iii | 22 | 32 | Rivisto (16 dicembre 2026) |
-| C05 | letter_iv | 61 | 29 | Rivisto (16 dicembre 2026) |
-| C06 | letter_iv | 57 | 40 | Rivisto (16 dicembre 2026) |
-| C07 | chapter_i | 69 | 38 | Rivisto (16 dicembre 2026) |
-| C08 | chapter_ii, chapter_iii | 208 | 798 | Rivisto (16 dicembre 2026) |
-| C09 | chapter_iv | 86 | 439 | Rivisto (16 dicembre 2026) |
-| C10 | chapter_v | 96 | 408 | Rivisto (16 dicembre 2026) |
-| C11 | chapter_vi | 68 | 354 | Rivisto (16 dicembre 2026) |
-| C12 | chapter_vi | 55 | 277 | Rivisto (16 dicembre 2026) |
-| C13 | chapter_vii | 194 | 666 | Rivisto (16 dicembre 2026) |
-| C14 | chapter_viii | 151 | 627 | Rivisto (16 dicembre 2026) |
-| C15 | chapter_ix | 96 | 443 | Rivisto (16 dicembre 2026) |
-| C16 | chapter_x | 117 | 506 | Rivisto (16 dicembre 2026) |
-| C17 | chapter_xi | 112 | 608 | Rivisto (16 dicembre 2026) |
-| C18 | chapter_xii | 89 | 276 | Rivisto (16 dicembre 2026) |
-| C19 | chapter_xiii | 79 | 55 | Rivisto (16 dicembre 2026) |
-| C20 | chapter_xiv | 65 | 169 | Rivisto (16 dicembre 2026) |
-| C21 | chapter_xv | 145 | 603 | Rivisto (16 dicembre 2026) |
-| C22 | chapter_xvi | 140 | 568 | Rivisto (16 dicembre 2026) |
-| C23 | chapter_xvii | 85 | 370 | Rivisto (16 dicembre 2026) |
-| C24 | chapter_xviii | 113 | 355 | Rivisto (16 dicembre 2026) |
-| C25 | chapter_xviii, chapter_xix | 111 | 417 | Rivisto (16 dicembre 2026) |
-| C26 | chapter_xx | 144 | 573 | Rivisto (16 dicembre 2026) |
-| C27 | chapter_xxi | 142 | 638 | Rivisto (16 dicembre 2026) |
-| C28 | chapter_xxii | 34 | 133 | Rivisto (16 dicembre 2026) |
-| C29 | chapter_xxii | 111 | 448 | Rivisto (16 dicembre 2026) |
-| C30 | chapter_xxiii | 102 | 448 | Rivisto (16 dicembre 2026) |
-| C31 | chapter_xxiv | 114 | 585 | Rivisto (16 dicembre 2026) |
-| C32 | chapter_xxiv | 51 | 233 | Rivisto (16 dicembre 2026) |
-| C33 | chapter_xxiv | 214 | 740 | Rivisto (16 dicembre 2026) |
+| C01 | introduction_preface | 115 | 17 | Riletto frase per frase (16 dicembre 2026) |
+| C02 | introduction_preface, letter_i | 57 | 31 | Riletto frase per frase (16 dicembre 2026) |
+| C03 | letter_ii | 54 | 46 | Riletto frase per frase (16 dicembre 2026) |
+| C04 | letter_iii | 22 | 32 | Riletto frase per frase (16 dicembre 2026) |
+| C05 | letter_iv | 61 | 29 | Riletto frase per frase (16 dicembre 2026) |
+| C06 | letter_iv | 57 | 40 | Riletto frase per frase (16 dicembre 2026) |
+| C07 | chapter_i | 69 | 38 | Riletto frase per frase (16 dicembre 2026) |
+| C08 | chapter_ii, chapter_iii | 208 | 798 | Riletto frase per frase (16 dicembre 2026) |
+| C09 | chapter_iv | 86 | 439 | Riletto frase per frase (16 dicembre 2026) |
+| C10 | chapter_v | 96 | 408 | Solo scansioni automatiche |
+| C11 | chapter_vi | 68 | 354 | Solo scansioni automatiche |
+| C12 | chapter_vi | 55 | 277 | Solo scansioni automatiche |
+| C13 | chapter_vii | 194 | 666 | Solo scansioni automatiche |
+| C14 | chapter_viii | 151 | 627 | Solo scansioni automatiche |
+| C15 | chapter_ix | 96 | 443 | Solo scansioni automatiche |
+| C16 | chapter_x | 117 | 506 | Solo scansioni automatiche |
+| C17 | chapter_xi | 112 | 608 | Solo scansioni automatiche |
+| C18 | chapter_xii | 89 | 276 | Solo scansioni automatiche |
+| C19 | chapter_xiii | 79 | 55 | Solo scansioni automatiche |
+| C20 | chapter_xiv | 65 | 169 | Solo scansioni automatiche |
+| C21 | chapter_xv | 145 | 603 | Solo scansioni automatiche |
+| C22 | chapter_xvi | 140 | 568 | Solo scansioni automatiche |
+| C23 | chapter_xvii | 85 | 370 | Solo scansioni automatiche |
+| C24 | chapter_xviii | 113 | 355 | Solo scansioni automatiche |
+| C25 | chapter_xviii, chapter_xix | 111 | 417 | Solo scansioni automatiche |
+| C26 | chapter_xx | 144 | 573 | Solo scansioni automatiche |
+| C27 | chapter_xxi | 142 | 638 | Solo scansioni automatiche |
+| C28 | chapter_xxii | 34 | 133 | Solo scansioni automatiche |
+| C29 | chapter_xxii | 111 | 448 | Solo scansioni automatiche |
+| C30 | chapter_xxiii | 102 | 448 | Solo scansioni automatiche |
+| C31 | chapter_xxiv | 114 | 585 | Solo scansioni automatiche |
+| C32 | chapter_xxiv | 51 | 233 | Solo scansioni automatiche |
+| C33 | chapter_xxiv | 214 | 740 | Solo scansioni automatiche |
 
-Totale: 33 chunk, 3.357 frasi. Tutti i 33 chunk sono rivisti; restano 0 chunk.
+Totale: 33 chunk, 3.357 frasi. Riletti frase per frase: 9 chunk su 33. Solo scansioni automatiche: 24 chunk (C10–C33).
 
 ## Correzioni del primo blocco (C01–C03)
 

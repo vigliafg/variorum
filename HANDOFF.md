@@ -24,7 +24,7 @@ I falsi positivi di `lint` (C14 s117) e di `measure` (C07 s69, C31 s93) sono sta
 
 ## Cosa resta da fare
 
-1. Revisione del testo base conclusa il 16 dicembre: tutti i 33 chunk sono rivisti. Restano 0 chunk.
+1. Revisione del testo base: C01–C09 riletti frase per frase; C10–C33 solo con scansioni automatiche, rilettura integrale in corso.
    Lista e dettagli: [REVISIONE.md](REVISIONE.md).
 2. Rilettura umana finale, se richiesta.
 
