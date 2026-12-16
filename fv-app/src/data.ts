@@ -2,6 +2,42 @@ export type Edition = { id: string; label: string; sub: string; color: string };
 
 export type Unit = { id: string; label: string; chunks: string[] };
 
+/**
+ * The unit of another witness that best matches this unit. Chunk ids are shared
+ * across witnesses; unit names and boundaries are not. Prefer the same id, then
+ * the unit with more shared chunks and the larger Jaccard overlap. The optional
+ * `only` set restricts the choice to units that actually have text here.
+ */
+export function matchingUnit(
+  source: Unit | undefined,
+  units: Unit[],
+  preferId = true,
+  only?: ReadonlySet<string>,
+): Unit | null {
+  if (!source) return null;
+  if (preferId) {
+    const same = units.find((unit) => unit.id === source.id);
+    if (same && (!only || only.has(same.id))) return same;
+  }
+  const chunks = new Set(source.chunks);
+  let best: Unit | null = null;
+  let bestOverlap = 0;
+  let bestScore = -1;
+  for (const unit of units) {
+    if (only && !only.has(unit.id)) continue;
+    const overlap = unit.chunks.filter((chunk) => chunks.has(chunk)).length;
+    if (!overlap) continue;
+    const union = new Set([...source.chunks, ...unit.chunks]).size;
+    const score = overlap / union;
+    if (overlap > bestOverlap || (overlap === bestOverlap && score > bestScore)) {
+      best = unit;
+      bestOverlap = overlap;
+      bestScore = score;
+    }
+  }
+  return best;
+}
+
 export type Index = {
   built: string;
   editions: Edition[];
@@ -74,6 +110,32 @@ export async function loadUnitChunks(ids: string[], unit: string): Promise<Chunk
     }
   }
   return { id: ids.join('+'), texts, apparatus: parts.flatMap((part) => part.apparatus) };
+}
+
+/**
+ * Loads chunk files and keeps, for each witness in `unitsByWitness`, only the
+ * text of its own unit. `apparatusIds` limits which files add variants: the
+ * compare view takes them from the left unit only.
+ */
+export async function loadMappedChunks(
+  ids: string[],
+  unitsByWitness: Record<string, string>,
+  apparatusIds: string[] = ids,
+): Promise<Chunk> {
+  const parts = await Promise.all(ids.map(loadChunk));
+  const texts: Record<string, TextPiece[]> = {};
+  for (const part of parts) {
+    for (const [witness, pieces] of Object.entries(part.texts)) {
+      const unit = unitsByWitness[witness];
+      if (!unit) continue;
+      const kept = pieces.filter((piece) => piece.unit === unit);
+      if (!kept.length) continue;
+      (texts[witness] ??= []).push(...kept);
+    }
+  }
+  const appIds = new Set(apparatusIds);
+  const apparatus = parts.filter((part) => appIds.has(part.id)).flatMap((part) => part.apparatus);
+  return { id: ids.join('+'), texts, apparatus };
 }
 
 export function variantsById(chunk: Chunk | null): Map<string, Variant> {

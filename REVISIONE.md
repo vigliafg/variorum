@@ -45,6 +45,19 @@ Legenda: **Riletto frase per frase** = confronto riga per riga con la fonte ingl
 
 Totale: 33 chunk, 3.357 frasi. Riletti frase per frase: 33 chunk su 33. Solo scansioni automatiche: 0 chunk.
 
+## Correzioni end-to-end (16 dicembre 2026)
+
+Corretti i quattro difetti trovati dalla suite end-to-end dell'app.
+
+- **Riuso della traduzione sugli altri testimoni.** Le unità dei testimoni non base hanno nomi diversi da quelle del 1831. Ora l'app sceglie l'unità base che condivide più chunk e carica i blocchi tradotti di quell'unità. Su tutte le 117 unità di MS, 1818, Thomas e 1823 compaiono le frasi riusate o i segnali di divergenza, senza più «Nessuna frase per questa unità». Il 1831 resta a 3.357 frasi su 3.357, identiche ai chunk.
+- **Lettore vuoto con gli stessi chunk.** Il ritorno alla stessa unità dopo home, ricerca, info o revisione e il cambio di testimone svuotavano lo stato del lettore ma non la chiave dei chunk caricati. Ora la chiave include testimone e unità (o la coppia del confronto), lo stato si azzera sulle viste non di lettura e il caricamento mappa l'unità di ogni testimone. Lettore, ritorno, cambio testimone e clic sui risultati di ricerca mostrano subito il testo.
+- **Confronto tra edizioni con nomi unità diversi.** Il confronto caricava l'unità sinistra per entrambe le colonne. Ora carica l'unità propria di sinistra e l'unità mappata di destra, unisce i chunk necessari e prende l'apparato solo dalla sinistra. Funzionano 1818/1831, 1831/1818, 1818/1823, cambio destra, cambio capitolo, traduzione nella colonna giusta e deep link con variazione.
+- **Riapertura della stessa variante dopo Escape.** Dopo Escape la stessa variante non riapriva il pannello. Ora ogni scelta porta alla scheda Variazione e riapre il pannello; la variante si riapre con clic, Invio o Spazio.
+
+Verifica: `npm run typecheck` e `npm run build` superati; suite end-to-end intensiva rilanciata nel browser il 16 dicembre 2026 con 130 controlli superati e 0 falliti.
+
+Nota: resta noto che un pacchetto offline scaricato da zero contiene solo indice, ricerca e 33 chunk, senza traduzione, glosse e revisione. Non era nel perimetro di queste correzioni. Con cache riscaldata la navigazione offline funziona.
+
 ## Correzioni del primo blocco (C01–C03)
 
 - C01: aggiunto «occhi» nella frase 69; corretti «voli aerei» in «voli leggeri», «La notte invecchiava» in «La notte declinava» e la punteggiatura di due frasi.

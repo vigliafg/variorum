@@ -1,7 +1,8 @@
 import { LitElement, html, nothing } from 'lit';
 import {
   loadIndex,
-  loadUnitChunks,
+  loadMappedChunks,
+  matchingUnit,
   variantsById,
   levelMap,
   editionOf,
@@ -124,6 +125,8 @@ export class FvApp extends LitElement {
   tab: 'var' | 'tr' = 'var';
   panelOpen = false;
   trBusy = false;
+  /** key of the chunk currently loaded: witness/unit (or compare pair) */
+  private loadedKey = '';
   private lastApp: string | null = null;
   private focusTab = false;
   private focusToggle = false;
@@ -190,6 +193,10 @@ export class FvApp extends LitElement {
       await this.ensureChunk(route.left, route.unit, route.right);
     } else {
       this.chunk = null;
+      this.chunkIds = [];
+      this.unitId = '';
+      this.loadedKey = '';
+      this.trChunk = null;
       this.missingUnit = false;
       this.error = '';
     }
@@ -197,6 +204,7 @@ export class FvApp extends LitElement {
 
   private async ensureChunk(witness: string, unit: string, fallbackWitness?: string) {
     if (!this.index) return;
+    const route = this.route;
     const units = this.index.units[witness] ?? [];
     let target = units.find((u) => u.id === unit);
     if (!target && fallbackWitness) {
@@ -206,30 +214,70 @@ export class FvApp extends LitElement {
       const byChunk = units.find((u) => this.chunkIds.some((id) => u.chunks.includes(id)));
       if (byChunk) {
         target = byChunk;
-        if (this.route.kind === 'read') this.route = { ...this.route, unit: byChunk.id };
+        if (route.kind === 'read') this.route = { ...route, unit: byChunk.id };
       }
     }
     this.missingUnit = !target;
     if (!target) {
       this.chunk = null;
+      this.chunkIds = [];
+      this.unitId = '';
+      this.loadedKey = '';
       this.trChunk = null;
       this.error = '';
       return;
     }
-    const chunkIds = target.chunks;
+
+    // Each witness has its own unit names: load its own text, not the left one.
+    const unitIds: Record<string, string> = {};
+    const apparatusIds = target.chunks;
+    let chunkIds: string[];
+    let rightTarget: Unit | null = null;
+    if (route.kind === 'compare') {
+      rightTarget = matchingUnit(target, this.index.units[route.right] ?? [], true);
+      unitIds[route.left] = target.id;
+      if (rightTarget) unitIds[route.right] = rightTarget.id;
+      chunkIds = [...new Set([...target.chunks, ...(rightTarget?.chunks ?? [])])].sort();
+    } else {
+      unitIds[witness] = target.id;
+      chunkIds = target.chunks;
+    }
+    const key =
+      route.kind === 'compare'
+        ? `compare|${route.left}|${route.right}|${target.id}|${rightTarget?.id ?? ''}`
+        : `read|${witness}|${target.id}`;
     this.unitId = target.id;
-    if (this.chunkIds.join('+') !== chunkIds.join('+')) {
+    this.chunkIds = chunkIds;
+    if (!this.chunk || this.loadedKey !== key) {
       try {
-        this.chunk = await loadUnitChunks(chunkIds, target.id);
-        this.chunkIds = chunkIds;
+        this.chunk = await loadMappedChunks(chunkIds, unitIds, apparatusIds);
+        this.loadedKey = key;
         this.error = '';
       } catch (error) {
         this.chunk = null;
         this.chunkIds = [];
+        this.loadedKey = '';
         this.error = error instanceof Error ? error.message : String(error);
       }
     }
     if (this.trLang) await this.refreshTranslation();
+  }
+
+  /**
+   * The base unit whose translated sentences fit the unit on screen. The base
+   * has its own unit names; pick the base unit sharing the most chunks and,
+   * among those, only the units that have blocks in the loaded chunks.
+   */
+  private translationUnitId(plugin: Plugin, available: ReadonlySet<string>): string {
+    const base = plugin.base;
+    if (!base || !this.index) return this.unitId;
+    const route = this.route;
+    const witness = route.kind === 'read' ? route.witness : route.kind === 'compare' ? route.left : '';
+    if (!witness || witness === base) return this.unitId;
+    const source = (this.index.units[witness] ?? []).find((unit) => unit.id === this.unitId);
+    const units = this.index.units[base] ?? [];
+    const only = available.size ? available : undefined;
+    return matchingUnit(source, units, true, only)?.id ?? this.unitId;
   }
 
   private async refreshTranslation() {
@@ -251,9 +299,11 @@ export class FvApp extends LitElement {
         }
         glosses.push(...(part.glosses ?? []));
       }
-      // keep only the sentences of the unit on screen: a chunk shared with the
-      // next chapter would otherwise add its lines to this panel
-      const unit = this.unitId;
+      // keep only the sentences of the base unit that matches the screen unit:
+      // a chunk shared with the next chapter would add its lines otherwise
+      const base = plugin.base ?? '';
+      const available = new Set(base ? (witnesses[base] ?? []).map((block) => block.unit) : []);
+      const unit = this.translationUnitId(plugin, available);
       for (const [witness, blocks] of Object.entries(witnesses)) {
         witnesses[witness] = blocks.filter((block) => block.unit === unit);
       }
@@ -307,7 +357,9 @@ export class FvApp extends LitElement {
 
   private chapterCoverage(): { translated: number; total: number } | null {
     const plugin = this.plugins.find((item) => item.lang === this.trLang);
-    const perUnit = plugin?.coverage?.units?.[this.unitId];
+    if (!plugin) return null;
+    const baseUnit = this.translationUnitId(plugin, new Set());
+    const perUnit = plugin.coverage?.units?.[baseUnit] ?? plugin.coverage?.units?.[this.unitId];
     if (perUnit) return perUnit;
     const coverage = plugin?.coverage?.chunks;
     if (!coverage) return null;
@@ -526,7 +578,11 @@ export class FvApp extends LitElement {
   private onPick = (event: CustomEvent<{ id: string }>) => {
     const route = this.route;
     if (route.kind !== 'read' && route.kind !== 'compare') return;
-    this.route = { ...route, app: event.detail.id };
+    const id = event.detail.id;
+    this.route = { ...route, app: id };
+    this.lastApp = id;
+    this.tab = 'var';
+    this.panelOpen = true;
     this.syncHash();
   };
 
@@ -553,7 +609,7 @@ export class FvApp extends LitElement {
     if (changed.has('route')) {
       const route = this.route;
       const app = route.kind === 'read' || route.kind === 'compare' ? route.app : null;
-      if (app && app !== this.lastApp) {
+      if (app && (app !== this.lastApp || !this.panelOpen)) {
         this.lastApp = app;
         this.tab = 'var';
         this.panelOpen = true;

@@ -17,7 +17,7 @@ Qualità attesa: paragonabile a una traduzione umana.
 | `measure` | 0 sospette |
 | Capitoli rifatti a mano | 32 su 32 |
 | Glosse di apparato | 33 chunk su 33 (100%): 12.296 gruppi su 12.296; 9.444 testi italiani distinti |
-| Commit | tutto in `main` fino a `70de79b`; glosse e correzione della card delle varianti assenti fino a `8729f98`; vedi `git log` |
+| Commit | tutto in `main` fino a `70de79b`; glosse e correzione della card delle varianti assenti fino a `8729f98`; correzioni end-to-end in commit locale successivo, senza push; vedi `git log` |
 
 Gli ultimi tre capitoli vecchi, C07 (69 frasi), C19 (79) e C20 (65), sono stati rifatti a mano il 15 dicembre e verificati nell'app.
 I falsi positivi di `lint` (C14 s117) e di `measure` (C07 s69, C29 s31, C31 s93, C33 s92 e seguenti con caporale di chiusura a fine frase) sono stati corretti nei controlli.
@@ -27,6 +27,19 @@ I falsi positivi di `lint` (C14 s117) e di `measure` (C07 s69, C29 s31, C31 s93,
 1. Revisione del testo base: C01–C33 riletti frase per frase.
    Lista e dettagli: [REVISIONE.md](REVISIONE.md).
 2. Rilettura umana finale, se richiesta.
+
+## Correzioni end-to-end (16 dicembre 2026)
+
+Corretti quattro difetti dell'app trovati dalla suite end-to-end:
+
+- **Riuso traduzione altri testimoni**: mappatura delle unità tramite chunk condivisi e filtro dei blocchi sull'unità base mappata; tutte le 117 unità di MS, 1818, Thomas e 1823 mostrano traduzione o divergenze. Il 1831 resta a 3.357 frasi su 3.357 identiche ai chunk.
+- **Lettore vuoto con gli stessi chunk**: chiave di caricamento completa (testimone e unità, oppure coppia del confronto), svuotamento dello stato sulle viste non di lettura e caricamento dei testi per unità di ogni testimone; funzionano ritorno alla stessa unità, cambio testimone e apertura da ricerca.
+- **Confronto con nomi unità diversi**: ogni colonna carica la propria unità mappata, i chunk sono l'unione delle due unità e l'apparato viene solo dalla sinistra; funzionano 1818/1831, 1831/1818, 1818/1823, traduzione e deep link.
+- **Riapertura stessa variante dopo Escape**: la scelta apre sempre la scheda Variazione e il pannello; funziona con clic, Invio e Spazio.
+
+Verifica del 16 dicembre 2026: `npm run typecheck` e `npm run build` superati; suite end-to-end intensiva rilanciata nel browser con **130 controlli superati e 0 falliti**.
+
+Nota: il pacchetto offline scaricato da zero contiene solo indice, ricerca e chunk; traduzione, glosse e revisione offline restano non incluse. Non era nel perimetro delle correzioni. Con cache riscaldata la navigazione offline funziona.
 
 ## Revisione del testo base
 
