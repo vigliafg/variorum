@@ -236,9 +236,13 @@ body {
 }
 
 .wv.sel {
-  background: rgba(122, 46, 29, 0.18);
-  outline: 2px solid var(--accent);
-  outline-offset: 0;
+  background: #fde68a;
+  outline: 3px solid var(--accent);
+  outline-offset: 1px;
+  box-shadow: 0 0 0 5px rgba(122, 46, 29, 0.16);
+  border-radius: 3px;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 2px;
 }
 
 /* --------------------------------------------------------------- panel */
