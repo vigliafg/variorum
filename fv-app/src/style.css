@@ -1,7 +1,7 @@
 :root {
   --paper: #fdfcf9;
   --ink: #1b1a18;
-  --muted: #6b6760;
+  --muted: #4f4b44;
   --line: #e3ded4;
   --panel: #f6f3ec;
   --accent: #7a2e1d;
@@ -313,9 +313,9 @@ body {
   align-items: center;
   gap: 5px;
   font: inherit;
-  font-size: 0.72rem;
+  font-size: 0.78rem;
   letter-spacing: 0.03em;
-  padding: 2px 7px 2px 5px;
+  padding: 3px 8px 3px 6px;
   border: 1px solid var(--line);
   border-radius: 999px;
   background: #fff;
@@ -338,7 +338,6 @@ body {
 
 .wit.absent {
   border-style: dashed;
-  opacity: 0.75;
 }
 
 .wit.absent i {
