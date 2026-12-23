@@ -447,4 +447,21 @@ code {
   .field select {
     max-width: 11rem;
   }
+
+  .wits {
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+
+  .wit {
+    min-height: 44px;
+    gap: 7px;
+    padding: 8px 13px 8px 10px;
+    font-size: 0.85rem;
+  }
+
+  .wit i {
+    width: 10px;
+    height: 10px;
+  }
 }
