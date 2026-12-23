@@ -594,6 +594,11 @@ export class FvApp extends LitElement {
     const [unit, fragment] = target.split('#');
     const app = (fragment ?? '').match(/^(C\d+_app\d+)/)?.[1] ?? null;
     this.pendingScroll = fragment ?? null;
+    // A witness button always opens the reading of that witness with the
+    // variation selected, whatever tab or state the panel had before.
+    this.tab = 'var';
+    this.panelOpen = true;
+    this.lastApp = app;
     location.hash = hashOf({ kind: 'read', witness, unit, app });
   };
 
@@ -620,10 +625,11 @@ export class FvApp extends LitElement {
     }
     const fragment = this.pendingScroll;
     if (!fragment) return;
-    this.pendingScroll = null;
     requestAnimationFrame(() => {
       const el = this.querySelector<HTMLElement>(`[id="${CSS.escape(fragment)}"]`);
-      el?.scrollIntoView({ block: 'center', behavior: 'smooth' });
+      if (!el) return; // the new witness text may still be loading: retry on next render
+      this.pendingScroll = null;
+      el.scrollIntoView({ block: 'center', behavior: 'smooth' });
     });
   }
 
