@@ -520,13 +520,41 @@ code {
     border-top: 1px solid var(--line);
     border-radius: 16px 16px 0 0;
     box-shadow: 0 -10px 28px rgba(0, 0, 0, 0.13);
-    max-height: 56vh;
+    max-height: 72vh;
     padding: 10px 0 0;
     z-index: 40;
   }
 
   .field select {
     max-width: 11rem;
+  }
+
+  .column.panel .panel-scroll:has(> fv-apparatus) {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    overflow-x: hidden;
+    /* Auto only as a fallback on very short screens; normally the body scrolls. */
+    overflow-y: auto;
+  }
+
+  fv-apparatus {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+    min-height: 0;
+  }
+
+  fv-apparatus .panel-body {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+    min-height: 0;
+  }
+
+  fv-apparatus .panel-head,
+  fv-apparatus .status-key {
+    flex: none;
   }
 
   .status-key {
@@ -538,10 +566,24 @@ code {
   .groups {
     margin-top: 5px;
     gap: 5px;
+    flex: 1 1 auto;
+    min-height: 0;
   }
 
   .group {
     padding: 5px 8px;
+    flex: none;
+  }
+
+  .group:not(.is-collapsed) {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+    min-height: 0;
+  }
+
+  .card-head {
+    flex: none;
   }
 
   .card-head {
@@ -576,6 +618,11 @@ code {
 
   .group.is-collapsed .card-body {
     display: none;
+  }
+
+  .group:not(.is-collapsed) .card-body {
+    flex: 1 1 auto;
+    min-height: 0;
   }
 
   .card-body {
