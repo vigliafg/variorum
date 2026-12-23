@@ -1,5 +1,5 @@
 import { LitElement, html } from 'lit';
-import type { Edition, Variant } from './data.js';
+import type { Edition, Reading, Variant } from './data.js';
 
 /**
  * The critical apparatus of the selected variation.
@@ -33,23 +33,19 @@ export class FvApparatus extends LitElement {
     );
   }
 
-  private dots(group: Variant['groups'][number]) {
-    return html`<div class="wits">
-      ${Object.entries(group.readings).map(([id, reading]) => {
-        const ed = this.edition(id);
-        const label = ed?.label ?? id;
-        const cls = `wit ${id === this.current ? 'on' : ''} ${reading.absent ? 'absent' : ''}`;
-        const style = `--dot:${ed?.color ?? '#666'}`;
-        if (!reading.target) {
-          return html`<span class=${cls} style=${style} title=${reading.absent ? `Non presente in ${label}` : label}>
-            <i></i>${label}
-          </span>`;
-        }
-        return html`<button class=${cls} style=${style} @click=${() => this.goto(id, reading.target)} title=${`Vai a ${label}`}>
-          <i></i>${label}
-        </button>`;
-      })}
-    </div>`;
+  private pill(id: string, reading?: Reading) {
+    const ed = this.edition(id);
+    const label = ed?.label ?? id;
+    const cls = `wit ${id === this.current ? 'on' : ''} ${!reading || reading.absent ? 'absent' : ''}`;
+    const style = `--dot:${ed?.color ?? '#666'}`;
+    if (!reading?.target) {
+      return html`<span class=${cls} style=${style} title=${!reading || reading.absent ? `Non presente in ${label}` : label}>
+        <i></i>${label}
+      </span>`;
+    }
+    return html`<button class=${cls} style=${style} @click=${() => this.goto(id, reading.target)} title=${`Vai a ${label}`}>
+      <i></i>${label}
+    </button>`;
   }
 
   render() {
@@ -65,36 +61,28 @@ export class FvApparatus extends LitElement {
     return html`<div class="panel-body">
       <header class="panel-head">
         <h2>Variazione <code>${this.variant.id}</code></h2>
-        <p class="hint">${groups.length} gruppi di lettura · livello ${this.variant.level}</p>
+        <p class="hint">${this.editions.length} testimoni · ${groups.length} gruppi di lettura · livello ${this.variant.level}</p>
       </header>
       <ol class="groups">
-        ${groups.map((group) => {
-          const wits = Object.keys(group.readings);
-          if (!wits.length) return null;
-          const present = wits.filter((id) => !group.readings[id].absent);
-          const here = wits.includes(this.current);
-          const mine = present.includes(this.current);
-          const shown = mine && group.readings[this.current]?.text
-            ? this.current
-            : (present.find((id) => group.readings[id].text) ?? (mine ? this.current : present[0]));
-          const reading = shown ? group.readings[shown] : null;
-          // Every reading group stays visible, not only the current witness:
-          // the whole selected passage can be compared across all witnesses.
-          return html`<li class="group ${here ? 'is-current' : ''} ${present.length ? '' : 'is-empty'}">
-            ${this.dots(group)}
-            ${present.length === 0
-              ? html`<p class="reading omission">Non presente in ${wits
-                  .map((id) => this.edition(id)?.label ?? id)
-                  .join(', ')}.</p>`
+        ${this.editions.map((ed) => {
+          const group = groups.find((g) => g.readings[ed.id]);
+          const reading = group?.readings[ed.id];
+          const absent = !reading || reading.absent;
+          const here = ed.id === this.current;
+          const gloss = group && !absent ? this.glosses[`${this.variant?.id}|${group.rg}`] : null;
+          // One card per witness: every card shows only its own witness and
+          // reading, so all witnesses stay visible at the same time.
+          return html`<li class="group ${here ? 'is-current' : ''} ${absent ? 'is-empty' : ''}" data-witness=${ed.id}>
+            <div class="wits">${this.pill(ed.id, reading)}</div>
+            ${absent
+              ? html`<p class="reading omission">Non presente in ${ed.label}.</p>`
               : html`
-                  ${reading && reading.text
+                  ${reading?.text
                     ? html`<p class="reading">${reading.text}</p>`
-                    : reading && reading.unresolved
+                    : reading?.unresolved
                       ? html`<p class="reading omission">Testo non disponibile: il rimando dello spine non trova il segmento nel file del testimone.</p>`
                       : html`<p class="reading omission">Testo non disponibile.</p>`}
-                  ${this.glosses[`${this.variant?.id}|${group.rg}`]
-                    ? html`<p class="gloss" lang="it">↳ ${this.glosses[`${this.variant?.id}|${group.rg}`]}</p>`
-                    : null}
+                  ${gloss ? html`<p class="gloss" lang="it">↳ ${gloss}</p>` : null}
                 `}
           </li>`;
         })}
