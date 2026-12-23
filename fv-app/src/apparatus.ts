@@ -41,7 +41,7 @@ export class FvApparatus extends LitElement {
         const cls = `wit ${id === this.current ? 'on' : ''} ${reading.absent ? 'absent' : ''}`;
         const style = `--dot:${ed?.color ?? '#666'}`;
         if (!reading.target) {
-          return html`<span class=${cls} style=${style} title=${reading.absent ? 'Passaggio assente' : label}>
+          return html`<span class=${cls} style=${style} title=${reading.absent ? `Non presente in ${label}` : label}>
             <i></i>${label}
           </span>`;
         }
@@ -85,7 +85,7 @@ export class FvApparatus extends LitElement {
                     ? html`<p class="reading">${reading.text}</p>`
                     : reading && reading.unresolved
                       ? html`<p class="reading omission">Testo non disponibile: il rimando dello spine non trova il segmento nel file del testimone.</p>`
-                      : html`<p class="reading omission">Passaggio omesso${omitted ? ` in ${wits.map((id) => this.edition(id)?.label ?? id).join(', ')}` : ''}.</p>`}
+                      : html`<p class="reading omission">Non presente${omitted ? ` in ${wits.map((id) => this.edition(id)?.label ?? id).join(', ')}` : ''}.</p>`}
                   ${this.glosses[`${this.variant?.id}|${group.rg}`]
                     ? html`<p class="gloss" lang="it">↳ ${this.glosses[`${this.variant?.id}|${group.rg}`]}</p>`
                     : null}
