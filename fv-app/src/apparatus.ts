@@ -72,20 +72,26 @@ export class FvApparatus extends LitElement {
           const wits = Object.keys(group.readings);
           if (!wits.length) return null;
           const present = wits.filter((id) => !group.readings[id].absent);
+          const here = wits.includes(this.current);
           const mine = present.includes(this.current);
-          const reading = mine ? group.readings[this.current] : null;
-          const omitted = wits.filter((id) => group.readings[id].absent).length;
-          const missing = present.length > 0 && !mine;
-          return html`<li class="group ${mine ? 'is-current' : ''} ${present.length ? '' : 'is-empty'}">
+          const shown = mine && group.readings[this.current]?.text
+            ? this.current
+            : (present.find((id) => group.readings[id].text) ?? (mine ? this.current : present[0]));
+          const reading = shown ? group.readings[shown] : null;
+          // Every reading group stays visible, not only the current witness:
+          // the whole selected passage can be compared across all witnesses.
+          return html`<li class="group ${here ? 'is-current' : ''} ${present.length ? '' : 'is-empty'}">
             ${this.dots(group)}
-            ${missing
-              ? html`<p class="mine-missing">Non presente in ${this.edition(this.current)?.label ?? this.current}.</p>`
+            ${present.length === 0
+              ? html`<p class="reading omission">Non presente in ${wits
+                  .map((id) => this.edition(id)?.label ?? id)
+                  .join(', ')}.</p>`
               : html`
                   ${reading && reading.text
                     ? html`<p class="reading">${reading.text}</p>`
                     : reading && reading.unresolved
                       ? html`<p class="reading omission">Testo non disponibile: il rimando dello spine non trova il segmento nel file del testimone.</p>`
-                      : html`<p class="reading omission">Non presente${omitted ? ` in ${wits.map((id) => this.edition(id)?.label ?? id).join(', ')}` : ''}.</p>`}
+                      : html`<p class="reading omission">Testo non disponibile.</p>`}
                   ${this.glosses[`${this.variant?.id}|${group.rg}`]
                     ? html`<p class="gloss" lang="it">↳ ${this.glosses[`${this.variant?.id}|${group.rg}`]}</p>`
                     : null}

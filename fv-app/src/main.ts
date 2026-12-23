@@ -137,7 +137,12 @@ export class FvApp extends LitElement {
     this.closePanel();
   };
 
+  /** CSS selector of the element to bring into view above the panel */
   private pendingScroll: string | null = null;
+
+  private phone(): boolean {
+    return window.matchMedia('(max-width: 900px)').matches;
+  }
 
   createRenderRoot(): HTMLElement {
     return this;
@@ -170,6 +175,10 @@ export class FvApp extends LitElement {
         await this.refreshTranslation();
       }
       this.status = 'ready';
+      if (this.phone() && (this.route.kind === 'read' || this.route.kind === 'compare') && this.route.app) {
+        this.pendingScroll = '.wv.sel';
+        this.requestUpdate();
+      }
       await this.refreshPack();
     } catch (error) {
       this.error = error instanceof Error ? error.message : String(error);
@@ -586,6 +595,7 @@ export class FvApp extends LitElement {
     this.lastApp = id;
     this.tab = 'var';
     this.panelOpen = true;
+    if (this.phone()) this.pendingScroll = '.wv.sel';
     this.syncHash();
   };
 
@@ -593,7 +603,7 @@ export class FvApp extends LitElement {
     const { witness, target } = event.detail;
     const [unit, fragment] = target.split('#');
     const app = (fragment ?? '').match(/^(C\d+_app\d+)/)?.[1] ?? null;
-    this.pendingScroll = fragment ?? null;
+    this.pendingScroll = fragment ? `[id="${CSS.escape(fragment)}"]` : '.wv.sel';
     // A witness button always opens the reading of that witness with the
     // variation selected, whatever tab or state the panel had before.
     this.tab = 'var';
@@ -623,13 +633,17 @@ export class FvApp extends LitElement {
         this.panelOpen = true;
       }
     }
-    const fragment = this.pendingScroll;
-    if (!fragment) return;
+    const selector = this.pendingScroll;
+    if (!selector) return;
     requestAnimationFrame(() => {
-      const el = this.querySelector<HTMLElement>(`[id="${CSS.escape(fragment)}"]`);
+      const el = this.querySelector<HTMLElement>(selector);
       if (!el) return; // the new witness text may still be loading: retry on next render
       this.pendingScroll = null;
-      el.scrollIntoView({ block: 'center', behavior: 'smooth' });
+      const panel = this.querySelector<HTMLElement>('aside.panel');
+      const limit = this.phone() && panel ? panel.getBoundingClientRect().top : window.innerHeight;
+      const rect = el.getBoundingClientRect();
+      const top = window.scrollY + rect.top + rect.height / 2 - limit / 2;
+      window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
     });
   }
 
