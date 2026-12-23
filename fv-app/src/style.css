@@ -284,21 +284,57 @@ body {
   gap: 12px;
 }
 
+.status-key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px 10px;
+  margin: 8px 0 0;
+  font-size: 0.7rem;
+  color: var(--muted);
+}
+
+.status-key .key {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+}
+
+.status-key i {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--c);
+  flex: none;
+}
+
+.key-gray { --c: #6b7280; }
+.key-green { --c: #15803d; }
+.key-yellow { --c: #d9a400; }
+
 .group {
   background: #fff;
   border: 1px solid var(--line);
+  border-left: 4px solid var(--line);
   border-radius: 8px;
   padding: 10px 12px;
 }
 
+.group.status-gray { border-left-color: #6b7280; }
+.group.status-green { border-left-color: #15803d; }
+.group.status-yellow { border-left-color: #d9a400; }
+
 .group.is-current {
-  border-color: rgba(122, 46, 29, 0.35);
-  box-shadow: inset 3px 0 0 var(--accent);
+  border-top-color: var(--accent);
+  border-right-color: var(--accent);
+  border-bottom-color: var(--accent);
+  box-shadow: 0 0 0 2px rgba(122, 46, 29, 0.14);
 }
 
 .group.is-empty {
   background: transparent;
   border-style: dashed;
+  border-left-style: solid;
 }
 
 .wits {
@@ -309,13 +345,14 @@ body {
 }
 
 .wit {
+  position: relative;
   display: inline-flex;
   align-items: center;
   gap: 5px;
   font: inherit;
-  font-size: 0.78rem;
+  font-size: 0.72rem;
   letter-spacing: 0.03em;
-  padding: 3px 8px 3px 6px;
+  padding: 2px 7px 2px 6px;
   border: 1px solid var(--line);
   border-radius: 999px;
   background: #fff;
@@ -360,8 +397,8 @@ body {
 .group .reading {
   margin: 0;
   font-family: Georgia, 'Iowan Old Style', serif;
-  font-size: 0.95rem;
-  line-height: 1.5;
+  font-size: 0.88rem;
+  line-height: 1.45;
 }
 
 .mine-missing {
@@ -448,22 +485,28 @@ code {
     max-width: 11rem;
   }
 
-  .groups {
+  .status-key {
     margin-top: 6px;
-    gap: 6px;
+    gap: 2px 9px;
+    font-size: 0.67rem;
+  }
+
+  .groups {
+    margin-top: 5px;
+    gap: 5px;
   }
 
   .group {
     display: grid;
     grid-template-columns: auto minmax(0, 1fr);
-    column-gap: 9px;
+    column-gap: 8px;
     align-items: start;
-    padding: 6px 8px;
+    padding: 5px 8px;
   }
 
   .group .wits {
     grid-column: 1;
-    gap: 8px;
+    gap: 6px;
     margin-bottom: 0;
   }
 
@@ -473,23 +516,30 @@ code {
   }
 
   .group .reading {
-    line-height: 1.42;
+    font-size: 0.84rem;
+    line-height: 1.36;
   }
 
   .group .gloss {
-    margin-top: 4px;
-    font-size: 0.84rem;
+    margin-top: 3px;
+    font-size: 0.78rem;
   }
 
   .wit {
-    min-height: 44px;
-    gap: 7px;
-    padding: 8px 13px 8px 10px;
-    font-size: 0.85rem;
+    min-height: 34px;
+    gap: 5px;
+    padding: 4px 9px 4px 7px;
+    font-size: 0.76rem;
+  }
+
+  .wit::after {
+    content: '';
+    position: absolute;
+    inset: -5px 0;
   }
 
   .wit i {
-    width: 10px;
-    height: 10px;
+    width: 8px;
+    height: 8px;
   }
 }

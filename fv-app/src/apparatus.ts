@@ -58,21 +58,42 @@ export class FvApparatus extends LitElement {
     }
 
     const groups = this.variant.groups;
+    const baseEdition = this.edition(this.current);
+    const baseLabel = baseEdition?.label ?? this.current;
+    const readingOf = (id: string) => {
+      const group = groups.find((g) => g.readings[id]);
+      return { group, reading: group?.readings[id] };
+    };
+    const hasText = (r?: Reading): r is Reading =>
+      Boolean(r && !r.absent && !r.unresolved && r.text);
+    const baseReading = readingOf(this.current).reading;
+    const baseText = hasText(baseReading) ? baseReading.text : null;
+    // Compare each card with the witness shown in the main window: the reading
+    // witness, or the left column of the comparison.
+    const statusOf = (reading?: Reading): 'gray' | 'green' | 'yellow' => {
+      if (!baseText) return hasText(reading) ? 'yellow' : 'gray';
+      return hasText(reading) && reading.text === baseText ? 'green' : 'yellow';
+    };
     return html`<div class="panel-body">
       <header class="panel-head">
         <h2>Variazione <code>${this.variant.id}</code></h2>
         <p class="hint">${this.editions.length} testimoni · ${groups.length} gruppi di lettura · livello ${this.variant.level}</p>
       </header>
+      <div class="status-key" aria-label=${`Confronto con il testo del ${baseLabel}`}>
+        <span class="key key-gray"><i></i>Non presente in ${baseLabel}</span>
+        <span class="key key-green"><i></i>Uguale a ${baseLabel}</span>
+        <span class="key key-yellow"><i></i>Variato rispetto a ${baseLabel}</span>
+      </div>
       <ol class="groups">
         ${this.editions.map((ed) => {
-          const group = groups.find((g) => g.readings[ed.id]);
-          const reading = group?.readings[ed.id];
+          const { group, reading } = readingOf(ed.id);
           const absent = !reading || reading.absent;
           const here = ed.id === this.current;
+          const status = statusOf(reading);
           const gloss = group && !absent ? this.glosses[`${this.variant?.id}|${group.rg}`] : null;
           // One card per witness: every card shows only its own witness and
           // reading, so all witnesses stay visible at the same time.
-          return html`<li class="group ${here ? 'is-current' : ''} ${absent ? 'is-empty' : ''}" data-witness=${ed.id}>
+          return html`<li class="group status-${status} ${here ? 'is-current' : ''} ${absent ? 'is-empty' : ''}" data-witness=${ed.id} data-status=${status}>
             <div class="wits">${this.pill(ed.id, reading)}</div>
             ${absent
               ? html`<p class="reading omission">Non presente in ${ed.label}.</p>`
