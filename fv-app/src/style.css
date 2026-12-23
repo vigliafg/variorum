@@ -320,6 +320,50 @@ body {
   padding: 10px 12px;
 }
 
+.card-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.card-head .wits {
+  margin-bottom: 0;
+  flex: none;
+}
+
+.card-body {
+  margin-top: 6px;
+}
+
+.preview {
+  display: none;
+}
+
+.acc-toggle {
+  display: none;
+  position: relative;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #fff;
+  color: var(--muted);
+  cursor: pointer;
+  flex: none;
+}
+
+.acc-toggle svg {
+  display: block;
+  transition: transform 0.15s ease;
+}
+
+.group:not(.is-collapsed) .acc-toggle svg {
+  transform: rotate(180deg);
+}
+
 .group.status-gray { border-left-color: #6b7280; }
 .group.status-green { border-left-color: #15803d; }
 .group.status-yellow { border-left-color: #d9a400; }
@@ -497,22 +541,61 @@ code {
   }
 
   .group {
-    display: grid;
-    grid-template-columns: auto minmax(0, 1fr);
-    column-gap: 8px;
-    align-items: start;
     padding: 5px 8px;
   }
 
-  .group .wits {
-    grid-column: 1;
-    gap: 6px;
-    margin-bottom: 0;
+  .card-head {
+    min-height: 34px;
+    gap: 8px;
+    cursor: pointer;
   }
 
-  .group .reading,
-  .group .gloss {
-    grid-column: 2;
+  .card-head .wits {
+    gap: 6px;
+  }
+
+  .preview {
+    flex: 1 1 auto;
+    min-width: 0;
+    font-family: Georgia, 'Iowan Old Style', serif;
+    font-size: 0.78rem;
+    line-height: 1.3;
+    color: var(--muted);
+    overflow: hidden;
+  }
+
+  .group.is-collapsed .preview {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+  }
+
+  .group:not(.is-collapsed) .preview {
+    display: none;
+  }
+
+  .group.is-collapsed .card-body {
+    display: none;
+  }
+
+  .card-body {
+    margin-top: 4px;
+    max-height: 22vh;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding-right: 2px;
+  }
+
+  .acc-toggle {
+    display: inline-flex;
+    width: 34px;
+    height: 34px;
+  }
+
+  .acc-toggle::after {
+    content: '';
+    position: absolute;
+    inset: -5px;
   }
 
   .group .reading {

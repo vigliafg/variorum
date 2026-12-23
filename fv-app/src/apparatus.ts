@@ -1,4 +1,4 @@
-import { LitElement, html } from 'lit';
+import { LitElement, html, type PropertyValues } from 'lit';
 import type { Edition, Reading, Variant } from './data.js';
 
 /**
@@ -18,8 +18,28 @@ export class FvApparatus extends LitElement {
   current = '';
   glosses: Record<string, string> = {};
 
+  /** Witness card open on phone; null means all cards closed. */
+  private openWitness: string | null = null;
+
   createRenderRoot(): HTMLElement {
     return this;
+  }
+
+  protected willUpdate(changed: PropertyValues) {
+    // A new variation or a new displayed witness starts with that witness open.
+    if (changed.has('current') || changed.has('variant')) this.openWitness = this.current;
+  }
+
+  private toggle(id: string) {
+    this.openWitness = this.openWitness === id ? null : id;
+    this.requestUpdate();
+  }
+
+  private headClick(id: string, event: Event) {
+    if (!window.matchMedia('(max-width: 900px)').matches) return;
+    const target = event.target as Element | null;
+    if (target?.closest('button')) return;
+    this.toggle(id);
   }
 
   private edition(id: string): Edition | undefined {
@@ -57,7 +77,8 @@ export class FvApparatus extends LitElement {
       </div>`;
     }
 
-    const groups = this.variant.groups;
+    const variant = this.variant;
+    const groups = variant.groups;
     const baseEdition = this.edition(this.current);
     const baseLabel = baseEdition?.label ?? this.current;
     const readingOf = (id: string) => {
@@ -74,10 +95,18 @@ export class FvApparatus extends LitElement {
       if (!baseText) return hasText(reading) ? 'yellow' : 'gray';
       return hasText(reading) && reading.text === baseText ? 'green' : 'yellow';
     };
+    const previewOf = (reading: Reading | undefined, absent: boolean, label: string): string => {
+      if (absent) return `Non presente in ${label}.`;
+      if (reading?.text) {
+        const text = reading.text.replace(/\s+/g, ' ').trim();
+        return text.length > 80 ? `${text.slice(0, 80).trimEnd()}…` : text;
+      }
+      return 'Testo non disponibile.';
+    };
     return html`<div class="panel-body">
       <header class="panel-head">
-        <h2>Variazione <code>${this.variant.id}</code></h2>
-        <p class="hint">${this.editions.length} testimoni · ${groups.length} gruppi di lettura · livello ${this.variant.level}</p>
+        <h2>Variazione <code>${variant.id}</code></h2>
+        <p class="hint">${this.editions.length} testimoni · ${groups.length} gruppi di lettura · livello ${variant.level}</p>
       </header>
       <div class="status-key" aria-label=${`Confronto con il testo del ${baseLabel}`}>
         <span class="key key-gray"><i></i>Non presente in ${baseLabel}</span>
@@ -87,24 +116,44 @@ export class FvApparatus extends LitElement {
       <ol class="groups">
         ${this.editions.map((ed) => {
           const { group, reading } = readingOf(ed.id);
-          const absent = !reading || reading.absent;
+          const absent = !reading || Boolean(reading.absent);
           const here = ed.id === this.current;
           const status = statusOf(reading);
-          const gloss = group && !absent ? this.glosses[`${this.variant?.id}|${group.rg}`] : null;
-          // One card per witness: every card shows only its own witness and
-          // reading, so all witnesses stay visible at the same time.
-          return html`<li class="group status-${status} ${here ? 'is-current' : ''} ${absent ? 'is-empty' : ''}" data-witness=${ed.id} data-status=${status}>
-            <div class="wits">${this.pill(ed.id, reading)}</div>
-            ${absent
-              ? html`<p class="reading omission">Non presente in ${ed.label}.</p>`
-              : html`
-                  ${reading?.text
-                    ? html`<p class="reading">${reading.text}</p>`
-                    : reading?.unresolved
-                      ? html`<p class="reading omission">Testo non disponibile: il rimando dello spine non trova il segmento nel file del testimone.</p>`
-                      : html`<p class="reading omission">Testo non disponibile.</p>`}
-                  ${gloss ? html`<p class="gloss" lang="it">↳ ${gloss}</p>` : null}
-                `}
+          const gloss = group && !absent ? this.glosses[`${variant.id}|${group.rg}`] : null;
+          const open = this.openWitness === ed.id;
+          const bodyId = `card-${variant.id}-${ed.id}`;
+          // One card per witness: on phone each card is an accordion panel,
+          // while on desktop all cards stay open.
+          return html`<li class="group status-${status} ${here ? 'is-current' : ''} ${absent ? 'is-empty' : ''} ${open ? '' : 'is-collapsed'}" data-witness=${ed.id} data-status=${status}>
+            <div class="card-head" @click=${(e: Event) => this.headClick(ed.id, e)}>
+              <div class="wits">${this.pill(ed.id, reading)}</div>
+              <span class="preview" aria-hidden="true">${previewOf(reading, absent, ed.label)}</span>
+              <button
+                class="acc-toggle"
+                type="button"
+                aria-expanded=${open ? 'true' : 'false'}
+                aria-controls=${bodyId}
+                aria-label=${`${open ? 'Chiudi' : 'Apri'} la lettura di ${ed.label}`}
+                title=${open ? 'Chiudi lettura' : 'Apri lettura'}
+                @click=${() => this.toggle(ed.id)}
+              >
+                <svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true">
+                  <path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+              </button>
+            </div>
+            <div class="card-body" id=${bodyId}>
+              ${absent
+                ? html`<p class="reading omission">Non presente in ${ed.label}.</p>`
+                : html`
+                    ${reading?.text
+                      ? html`<p class="reading">${reading.text}</p>`
+                      : reading?.unresolved
+                        ? html`<p class="reading omission">Testo non disponibile: il rimando dello spine non trova il segmento nel file del testimone.</p>`
+                        : html`<p class="reading omission">Testo non disponibile.</p>`}
+                    ${gloss ? html`<p class="gloss" lang="it">↳ ${gloss}</p>` : null}
+                  `}
+            </div>
           </li>`;
         })}
       </ol>
